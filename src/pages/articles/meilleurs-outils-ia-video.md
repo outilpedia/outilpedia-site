@@ -19,6 +19,11 @@ Créer une vidéo de qualité demandait autrefois une caméra, un micro, des heu
 <p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Profiter de l'offre ElevenLabs →</a></p>
 </div>
 
+<figure class="video">
+<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ZKp1w-ZDmaY" title="Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption>En vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise</figcaption>
+</figure>
+
 ## La chaîne de production d'une vidéo IA
 
 Une vidéo se fabrique en cinq étapes, et chacune a son outil :

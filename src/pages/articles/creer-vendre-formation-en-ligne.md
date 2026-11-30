@@ -14,6 +14,11 @@ Vendre une formation en ligne est l'un des moyens les plus accessibles de gagner
 <p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Profiter de l'offre ElevenLabs →</a></p>
 </div>
 
+<figure class="video">
+<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ptS0n3-gyUw" title="Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption>En vidéo : Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?</figcaption>
+</figure>
+
 ## Étape 1 : choisir un sujet qui se vend
 
 Une formation qui se vend résout **un problème précis** pour **un public précis**. « Apprendre Excel » est trop vague ; « Créer son budget mensuel sur Excel en une soirée » est vendable.

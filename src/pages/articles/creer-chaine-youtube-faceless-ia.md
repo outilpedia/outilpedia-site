@@ -21,6 +21,11 @@ Vous voulez lancer une chaîne YouTube, mais vous ne voulez pas montrer votre vi
 
 Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode complète, étape par étape, avec les outils qu'on utilise vraiment, ce qu'ils font bien, ce qui coince, et ce que ça coûte.
 
+<figure class="video">
+<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ZKp1w-ZDmaY" title="Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption>En vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise</figcaption>
+</figure>
+
 ## En bref : le kit d'une chaîne sans visage
 
 | Étape | Outil | Notre avis en une phrase | Prix de départ |

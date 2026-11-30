@@ -11,6 +11,11 @@ Vous avez une compétence à transmettre et vous voulez **vendre vos cours en li
 
 Nous utilisons Systeme.io. Les autres plateformes, nous les avons étudiées à partir de leurs offres et de leur documentation officielles. On vous le précise pour que vous sachiez d'où vient chaque avis.
 
+<figure class="video">
+<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ptS0n3-gyUw" title="Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption>En vidéo : Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?</figcaption>
+</figure>
+
 ## Ce qui compte vraiment quand on choisit
 
 Avant de regarder les noms, posez-vous 4 questions :

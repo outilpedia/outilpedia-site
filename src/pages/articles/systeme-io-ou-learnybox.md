@@ -11,6 +11,11 @@ Vous voulez vendre une formation en ligne et vous hésitez entre les deux grande
 
 Nous utilisons Systeme.io. LearnyBox, nous l'avons étudié en détail à partir de ses offres et de sa documentation officielles. On vous le précise pour que vous sachiez d'où vient chaque avis.
 
+<figure class="video">
+<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ptS0n3-gyUw" title="Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<figcaption>En vidéo : Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?</figcaption>
+</figure>
+
 ## La différence en une phrase
 
 - **Systeme.io** : le moins cher pour démarrer, avec une offre gratuite, idéal pour lancer son premier produit.
