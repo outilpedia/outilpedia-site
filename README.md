@@ -25,6 +25,19 @@ Catégories possibles (fichier `src/data/site.js`) : `creer-son-site`, `video-et
 
 L'article apparaît automatiquement sur l'accueil, dans sa catégorie et dans la Boîte à outils. `draft: true` le garde hors ligne.
 
+## Ajouter une vidéo YouTube dans un article
+
+Coller ce bloc juste avant le premier titre `##` de l'article, en remplaçant `ID` (l'identifiant après `watch?v=`) et `TITRE` :
+
+```html
+<figure class="video">
+<div class="video-frame" data-yt="ID"><a class="video-play" href="https://www.youtube.com/watch?v=ID" title="Lire la vidéo" aria-label="Lire la vidéo : TITRE"><img src="https://i.ytimg.com/vi/ID/hqdefault.jpg" alt="TITRE" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : TITRE</figcaption>
+</figure>
+```
+
+Seule la miniature se charge ; le lecteur YouTube (youtube-nocookie) n'est chargé qu'au clic, par le script de `src/layouts/Article.astro`. Ne pas mettre d'iframe directement : la page serait plus lourde.
+
 ## Règles éditoriales
 
 - Signature : « La rédaction Outilpedia ». Aucun nom personnel.
