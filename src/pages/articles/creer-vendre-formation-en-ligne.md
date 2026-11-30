@@ -15,7 +15,7 @@ Vendre une formation en ligne est l'un des moyens les plus accessibles de gagner
 </div>
 
 <figure class="video">
-<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ptS0n3-gyUw" title="Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video-frame" data-yt="ptS0n3-gyUw"><a class="video-play" href="https://www.youtube.com/watch?v=ptS0n3-gyUw" title="Lire la vidéo" aria-label="Lire la vidéo : Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?"><img src="https://i.ytimg.com/vi/ptS0n3-gyUw/hqdefault.jpg" alt="Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
 <figcaption>En vidéo : Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?</figcaption>
 </figure>
 

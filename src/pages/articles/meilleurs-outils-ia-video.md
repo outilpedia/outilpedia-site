@@ -20,7 +20,7 @@ Créer une vidéo de qualité demandait autrefois une caméra, un micro, des heu
 </div>
 
 <figure class="video">
-<div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ZKp1w-ZDmaY" title="Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="video-frame" data-yt="ZKp1w-ZDmaY"><a class="video-play" href="https://www.youtube.com/watch?v=ZKp1w-ZDmaY" title="Lire la vidéo" aria-label="Lire la vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise"><img src="https://i.ytimg.com/vi/ZKp1w-ZDmaY/hqdefault.jpg" alt="Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
 <figcaption>En vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise</figcaption>
 </figure>
 

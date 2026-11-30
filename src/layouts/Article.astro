@@ -33,5 +33,19 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
     document.querySelectorAll('.promo[data-end]').forEach(function (el) {
       if (Date.now() > Date.parse(el.dataset.end)) el.remove();
     });
+    // Vidéos YouTube : une simple image s'affiche, le lecteur ne se charge qu'au clic (page plus légère).
+    document.addEventListener('click', function (e) {
+      var link = e.target.closest('.video-frame[data-yt] .video-play');
+      if (!link) return;
+      e.preventDefault();
+      var frame = link.parentElement, id = frame.dataset.yt;
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+      f.title = link.querySelector('img').alt;
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      frame.replaceChildren(f);
+    });
   </script>
 </Base>
