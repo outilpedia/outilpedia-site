@@ -73,6 +73,27 @@ Nos avis : [Avis Pictory](/articles/avis-pictory/), [Avis InVideo AI](/articles/
 
 La miniature décide en grande partie si l'on clique sur votre vidéo. Un générateur d'images IA permet de créer un fond ou un visuel original, que l'on termine ensuite dans Canva avec un texte court et très lisible (deux à quatre mots maximum).
 
+## Quelle IA choisir selon votre besoin ?
+
+| Votre besoin | L'outil qu'on recommande |
+|---|---|
+| Une IA pour créer une vidéo complète à partir de mon texte | **Pictory** |
+| Une IA qui écrit aussi le script à ma place | **InVideo AI** |
+| Une IA pour le montage vidéo (scènes, sous-titres, images) | **Pictory** |
+| Une IA pour la voix off en français | **ElevenLabs** |
+| Une IA pour trouver des idées de vidéos | **vidIQ** |
+| Une IA pour la miniature | Un générateur d'images IA, puis Canva |
+
+Le tutoriel complet du montage : [Transformer un texte en vidéo avec Pictory](/articles/tutoriel-pictory-texte-en-video/).
+
+## Automatiser sa chaîne YouTube avec l'IA : jusqu'où aller ?
+
+L'IA peut automatiser une grande partie de la production : idées, script, voix, montage. Mais **automatiser entièrement, sans rien ajouter de personnel, est risqué** : YouTube pénalise les contenus produits en masse et répétitifs, et ne les monétise pas. La bonne approche est d'automatiser les tâches longues (montage, voix) tout en gardant votre propre regard : le choix du sujet, vos exemples, votre façon de parler. Notre guide : [Créer une chaîne YouTube sans montrer son visage](/articles/creer-chaine-youtube-faceless-ia/).
+
+## Existe-t-il des outils IA vidéo gratuits ?
+
+Oui, pour tester : vidIQ a une offre gratuite, ElevenLabs aussi, InVideo AI propose une offre gratuite avec filigrane, et Pictory un essai gratuit de 14 jours. Pour une chaîne monétisée, vérifiez que votre offre inclut la **licence commerciale** et l'export sans filigrane, ce qui demande en général une offre payante.
+
 ## Notre méthode, de l'idée à la vidéo publiée
 
 1. **vidIQ** pour choisir un sujet recherché.

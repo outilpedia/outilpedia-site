@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Serveur cloud pour WordPress : lequel choisir en 2026 ?"
-description: "Serveur cloud dédié, VPS à gérer soi-même ou cloud géré (Cloudways, Kinsta) : comparatif des prix et du travail demandé pour héberger un site WordPress."
+description: "Serveur dédié, cloud, VPS ou Google Cloud pour WordPress : différences, prix et solution la plus simple (cloud géré Cloudways, Kinsta) pour héberger son site."
 category: creer-son-site
 date: 2026-11-26
 draft: false
@@ -71,6 +71,42 @@ Kinsta est un hébergeur WordPress géré haut de gamme, réputé pour ses perfo
 ## Le « cloud » des hébergeurs mutualisés
 
 Plusieurs hébergeurs grand public proposent des offres « cloud » à prix promotionnel, à condition de payer 1 à 4 ans d'avance. C'est un bon pas au-dessus du mutualisé de base, mais le prix augmente nettement au renouvellement, et les ressources restent plus limitées qu'un vrai serveur.
+
+## Serveur dédié, VPS ou cloud : quelle différence ?
+
+On cherche souvent un « serveur dédié WordPress », mais ce n'est presque jamais ce dont un site a besoin.
+
+- **Un serveur dédié** est une machine physique louée en entier, pour vous seul. Il est puissant, mais cher, et largement surdimensionné pour un site WordPress, même très visité. Il demande aussi de tout administrer soi-même.
+- **Un VPS ou un serveur cloud** est une portion de serveur réservée à vous, créée en quelques minutes et agrandie en quelques clics. C'est le bon format pour WordPress.
+- **Un cloud géré** (Cloudways, Kinsta) ajoute par-dessus la gestion technique : sécurité, sauvegardes, mises à jour, cache.
+
+**À retenir :** pour un site WordPress, un cloud géré remplace avantageusement un serveur dédié, pour une fraction du prix et sans compétences techniques.
+
+## WordPress sur Google Cloud : faut-il le faire soi-même ?
+
+Google Cloud est l'un des plus grands fournisseurs de serveurs au monde, et beaucoup de gens cherchent à y installer WordPress. C'est possible, mais la configuration est celle d'un VPS : vous créez le serveur, installez WordPress, configurez la sécurité, les sauvegardes et le cache, puis surveillez les mises à jour. L'interface de Google Cloud est aussi pensée pour des équipes techniques.
+
+La solution la plus simple pour profiter de l'infrastructure de Google sans la complexité : **passer par Cloudways**, qui propose Google Cloud parmi les fournisseurs au moment de créer votre serveur. Vous choisissez « Google Cloud » dans la liste, et Cloudways gère tout le reste.
+
+<p><a class="btn" href="https://cloudways.pxf.io/GbWQoB" rel="sponsored nofollow" target="_blank">Créer un serveur WordPress (Google Cloud, DigitalOcean…) →</a></p>
+
+## Quelle taille de serveur choisir ?
+
+Pour un site qui démarre, **le plus petit serveur suffit**. Chez un cloud géré, vous pouvez l'agrandir en quelques clics quand le trafic augmente, sans refaire votre site. Commencez petit, surveillez la vitesse de vos pages, et montez en gamme seulement si le site ralentit.
+
+## Questions fréquentes
+
+**Quelle est la différence entre un serveur cloud et un hébergement mutualisé ?**
+Sur un mutualisé, votre site partage les ressources d'un serveur avec des centaines d'autres. Sur un serveur cloud, les ressources vous sont réservées, ce qui rend le site plus rapide et plus stable.
+
+**Faut-il un serveur dédié pour WordPress ?**
+Non, sauf cas exceptionnel de très gros trafic. Un serveur cloud géré suffit dans la grande majorité des cas.
+
+**Peut-on héberger WordPress sur Google Cloud ?**
+Oui, soit en administrant soi-même le serveur, soit plus simplement via un service géré comme Cloudways.
+
+**Combien coûte un serveur cloud pour WordPress ?**
+Comptez environ 6 $ par mois pour un VPS à gérer soi-même, environ 11 à 14 $ pour un cloud géré comme Cloudways, et 35 $ pour Kinsta (un seul site).
 
 ## Notre recommandation
 

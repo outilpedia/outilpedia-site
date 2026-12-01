@@ -73,6 +73,38 @@ Wix permet de créer un **site au design libre** et d'y ajouter une boutique : f
 
 <p><a class="btn" href="https://fr.wix.com" rel="nofollow" target="_blank">Créer une boutique avec Wix →</a></p>
 
+## Wix site marchand : ce qu'il faut savoir avant de se lancer
+
+Créer un **site marchand avec Wix**, c'est ajouter une boutique à un site au design libre : fiches produits, panier, paiement en ligne et suivi des commandes. Trois points à connaître :
+
+- **Il faut une offre payante qui accepte les paiements.** L'offre gratuite et l'offre Light n'encaissent rien : le premier palier pour vendre est l'offre Core (appelée Essentiel en français), environ 30 € par mois en abonnement annuel.
+- **Le catalogue conseillé est de petite taille.** Wix convient très bien à quelques dizaines de produits. Au-delà, ou avec du dropshipping, Shopify est plus à l'aise.
+- **Vous restez locataire de votre boutique.** Vous ne pouvez pas déménager votre site Wix ailleurs. Pour mesurer la différence entre louer et posséder son site, lisez [Hostinger ou Wix](/articles/hostinger-ou-wix/).
+
+## Ouvrir sa boutique Wix en 6 étapes
+
+1. **Choisissez un modèle** de boutique et personnalisez-le avec l'éditeur visuel.
+2. **Ajoutez vos produits** : photos, descriptions, prix, variantes.
+3. **Passez sur une offre qui permet de vendre** (Core ou supérieure).
+4. **Activez les moyens de paiement** : carte bancaire et autres options proposées.
+5. **Réglez la livraison et les taxes** selon votre pays et vos produits.
+6. **Connectez votre nom de domaine** et publiez la boutique.
+
+## Une boutique Wix gratuite, est-ce possible ?
+
+Pas pour encaisser des paiements. Vous pouvez en revanche **construire et tester gratuitement** votre site avec l'offre gratuite de Wix (avec publicités Wix et adresse Wix), puis passer sur l'offre payante au moment d'ouvrir la boutique. C'est la meilleure façon de vérifier que l'outil vous convient avant de payer.
+
+## Questions fréquentes
+
+**Wix est-il bon pour le e-commerce ?**
+Oui pour une petite boutique soignée. Pour un gros catalogue ou du dropshipping, Shopify est mieux adapté.
+
+**Quel est le prix minimum pour vendre avec Wix ?**
+Environ 30 € par mois en abonnement annuel, avec l'offre Core (Essentiel).
+
+**Puis-je passer de Wix à Shopify plus tard ?**
+Vous pouvez recréer votre boutique sur Shopify, mais il faudra la reconstruire : un site Wix ne se déplace pas tel quel.
+
 ## Et si vous vendez des produits numériques ?
 
 Formations, ebooks, coaching : ni Shopify ni Wix ne sont les plus adaptés. **Systeme.io** permet de vendre des produits numériques **dès son offre gratuite**, avec 0 % de commission, l'emailing et l'espace de formation inclus.
