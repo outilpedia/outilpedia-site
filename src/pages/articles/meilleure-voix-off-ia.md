@@ -14,6 +14,11 @@ Une bonne **voix off IA** peut faire toute la différence pour une vidéo YouTub
 <p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Profiter de l'offre ElevenLabs →</a></p>
 </div>
 
+<figure class="video">
+<div class="video-frame" data-yt="iT6TH-J9NBE"><a class="video-play" href="https://www.youtube.com/watch?v=iT6TH-J9NBE" title="Lire la vidéo" aria-label="Lire la vidéo : Créer une voix off IA indétectable en français tuto ElevenLabs"><img src="https://i.ytimg.com/vi/iT6TH-J9NBE/hqdefault.jpg" alt="Créer une voix off IA indétectable en français tuto ElevenLabs" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Créer une voix off IA indétectable en français tuto ElevenLabs</figcaption>
+</figure>
+
 ## Notre classement en bref
 
 | Outil | Qualité en français | Offre gratuite | Prix de départ | Usage commercial | Idéal pour |
