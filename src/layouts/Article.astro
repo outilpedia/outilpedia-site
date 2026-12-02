@@ -9,9 +9,31 @@ const { frontmatter } = Astro.props;
 const cat = getCategory(frontmatter.category);
 const slug = Astro.url.pathname.split('/').filter(Boolean).pop();
 const tool = TOOLS[ARTICLE_TOOL[slug]];
+const site = Astro.site;
+const url = new URL(Astro.url.pathname, site).href;
+const img = cat && hasImg(cat.img) ? cat.img : '/img/hero.webp';
+const jsonld = [
+  {
+    '@context': 'https://schema.org', '@type': 'Article',
+    headline: frontmatter.title, description: frontmatter.description,
+    image: new URL(img, site).href, mainEntityOfPage: url, inLanguage: 'fr-FR',
+    datePublished: frontmatter.date ? new Date(frontmatter.date).toISOString() : undefined,
+    dateModified: new Date(frontmatter.updated || frontmatter.date || Date.now()).toISOString(),
+    author: { '@type': 'Organization', name: 'Rédaction Outilpedia', url: new URL('/a-propos/', site).href },
+    publisher: { '@type': 'Organization', name: 'Outilpedia', url: site.href },
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: site.href },
+      ...(cat ? [{ '@type': 'ListItem', position: 2, name: cat.name, item: new URL(`/categorie/${cat.slug}/`, site).href }] : []),
+      { '@type': 'ListItem', position: cat ? 3 : 2, name: frontmatter.title, item: url },
+    ],
+  },
+];
 const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title={frontmatter.title} description={frontmatter.description}>
+<Base title={frontmatter.title} description={frontmatter.description} image={img} type="article" jsonld={jsonld}>
   <div class="wrap read">
     <p class="breadcrumb">
       <a href="/">Accueil</a>
