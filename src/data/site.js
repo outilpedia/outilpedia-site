@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs';
+
 export const SITE = {
   name: 'Outilpedia',
   tagline: 'Les bons outils pour créer et gagner en ligne',
@@ -9,6 +11,10 @@ export const SITE = {
 export const CATEGORIES = [
   {
     slug: 'creer-son-site',
+    emoji: '🌐',
+    color: '#2f80ed',
+    tint: '#e8f1fe',
+    img: '/img/cat-creer-son-site.webp',
     name: 'Créer son site',
     short: 'Créateurs de sites, hébergement, boutiques en ligne',
     intro:
@@ -17,6 +23,10 @@ export const CATEGORIES = [
   },
   {
     slug: 'video-et-ia',
+    emoji: '🎬',
+    color: '#e8573f',
+    tint: '#fdece8',
+    img: '/img/cat-video-et-ia.webp',
     name: 'Vidéo et IA',
     short: 'Générateurs de vidéos, voix off IA, outils YouTube',
     intro:
@@ -25,6 +35,10 @@ export const CATEGORIES = [
   },
   {
     slug: 'vendre-en-ligne',
+    emoji: '💰',
+    color: '#0f9d6e',
+    tint: '#e3f6ee',
+    img: '/img/cat-vendre-en-ligne.webp',
     name: 'Vendre en ligne',
     short: 'Tunnels de vente, formations, emailing',
     intro:
@@ -33,6 +47,10 @@ export const CATEGORIES = [
   },
   {
     slug: 'marketing-et-seo',
+    emoji: '📈',
+    color: '#8b5cf6',
+    tint: '#f1ebfe',
+    img: '/img/cat-marketing-et-seo.webp',
     name: 'Marketing et SEO',
     short: 'Référencement, mots-clés, analyse de la concurrence',
     intro:
@@ -41,6 +59,10 @@ export const CATEGORIES = [
   },
   {
     slug: 'securite-et-outils-pratiques',
+    emoji: '🛡️',
+    color: '#d48a00',
+    tint: '#fdf3dc',
+    img: '/img/cat-securite-et-outils-pratiques.webp',
     name: 'Sécurité et outils pratiques',
     short: 'VPN et outils du quotidien',
     intro:
@@ -50,3 +72,6 @@ export const CATEGORIES = [
 ];
 
 export const getCategory = (slug) => CATEGORIES.find((c) => c.slug === slug);
+
+// Vrai si l'image existe dans public/ (sinon on affiche un visuel de secours coloré).
+export const hasImg = (src) => !!src && existsSync(process.cwd() + '/public' + src);

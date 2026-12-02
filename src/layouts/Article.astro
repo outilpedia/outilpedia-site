@@ -2,7 +2,7 @@
 // Mise en page des articles écrits en Markdown dans src/pages/articles/.
 // Champs attendus dans l'en-tête : title, description, category (slug), date (AAAA-MM-JJ), updated (facultatif).
 import Base from './Base.astro';
-import { getCategory } from '../data/site.js';
+import { getCategory, hasImg } from '../data/site.js';
 
 const { frontmatter } = Astro.props;
 const cat = getCategory(frontmatter.category);
@@ -15,12 +15,14 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
       {cat && <> › <a href={`/categorie/${cat.slug}/`}>{cat.name}</a></>}
     </p>
     <article class="prose">
+      {cat && <a class="pill" href={`/categorie/${cat.slug}/`} style={`--c:${cat.color};--t:${cat.tint}`}>{cat.emoji} {cat.name}</a>}
       <h1>{frontmatter.title}</h1>
       <p class="article-meta">
         Par la rédaction Outilpedia
         {frontmatter.date && <> · publié le {fmt(frontmatter.date)}</>}
         {frontmatter.updated && <> · mis à jour le {fmt(frontmatter.updated)}</>}
       </p>
+      {cat && hasImg(cat.img) && <div class="article-cover"><img src={cat.img} alt="" width="1200" height="800" decoding="async" /></div>}
       <p class="disclosure">
         Cet article contient des liens affiliés : si vous achetez via ces liens, nous touchons une commission, sans surcoût pour vous.
         Cela ne change pas nos avis. <a href="/mention-affiliation/">Comment nous travaillons</a>.

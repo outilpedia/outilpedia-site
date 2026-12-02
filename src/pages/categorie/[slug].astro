@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ArticleList from '../../components/ArticleList.astro';
-import { CATEGORIES } from '../../data/site.js';
+import { CATEGORIES, hasImg } from '../../data/site.js';
 
 export function getStaticPaths() {
   return CATEGORIES.map((c) => ({ params: { slug: c.slug }, props: { cat: c } }));
@@ -10,11 +10,18 @@ export function getStaticPaths() {
 const { cat } = Astro.props;
 ---
 <Base title={`${cat.name} : tests et comparatifs`} description={cat.intro}>
+  <div class="cat-hero" style={`--c:${cat.color};--t:${cat.tint}`}>
+    <div class="wrap cat-hero-grid">
+      <div>
+        <p class="breadcrumb"><a href="/">Accueil</a> › {cat.name}</p>
+        <h1><span aria-hidden="true">{cat.emoji}</span> {cat.name}</h1>
+        <p class="lead">{cat.intro}</p>
+        <p class="tools"><strong>Outils suivis :</strong> {cat.tools.join(', ')}</p>
+      </div>
+      {hasImg(cat.img) ? <div class="cat-hero-img"><img src={cat.img} alt="" width="1200" height="800" decoding="async" /></div> : <div class="cat-hero-img"><span class="img-fallback big" aria-hidden="true">{cat.emoji}</span></div>}
+    </div>
+  </div>
   <div class="wrap">
-    <p class="breadcrumb"><a href="/">Accueil</a> › {cat.name}</p>
-    <h1>{cat.name}</h1>
-    <p class="lead read">{cat.intro}</p>
-    <p class="tools"><strong>Outils suivis :</strong> {cat.tools.join(', ')}</p>
     <section>
       <h2>Tests, comparatifs et guides</h2>
       <ArticleList category={cat.slug} />

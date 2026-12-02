@@ -1,5 +1,6 @@
 ---
 // Liste des articles publiés, éventuellement filtrés par catégorie.
+import { getCategory, hasImg } from '../data/site.js';
 const { category, limit } = Astro.props;
 
 const modules = Object.values(import.meta.glob('../pages/articles/*.md', { eager: true }));
@@ -11,12 +12,20 @@ if (limit) articles = articles.slice(0, limit);
 ---
 {articles.length > 0 ? (
   <div class="grid">
-    {articles.map((a) => (
-      <a class="card" href={a.url + '/'}>
-        <h3>{a.frontmatter.title}</h3>
-        <p>{a.frontmatter.description}</p>
-      </a>
-    ))}
+    {articles.map((a) => {
+      const c = getCategory(a.frontmatter.category);
+      return (
+        <a class="card" href={a.url + '/'} style={c ? `--c:${c.color};--t:${c.tint}` : undefined}>
+          {c && <div class="card-img">{hasImg(c.img) ? <img src={c.img} alt="" width="600" height="400" loading="lazy" decoding="async" /> : <span class="img-fallback" aria-hidden="true">{c.emoji}</span>}</div>}
+          <div class="card-body">
+            {c && <span class="pill">{c.emoji} {c.name}</span>}
+            <h3>{a.frontmatter.title}</h3>
+            <p>{a.frontmatter.description}</p>
+            <span class="more">Lire le guide →</span>
+          </div>
+        </a>
+      );
+    })}
   </div>
 ) : (
   <p class="empty">Les premiers tests arrivent très bientôt dans cette rubrique.</p>

@@ -1,39 +1,109 @@
 ---
 import Base from '../layouts/Base.astro';
 import ArticleList from '../components/ArticleList.astro';
-import { SITE, CATEGORIES } from '../data/site.js';
+import { SITE, CATEGORIES, getCategory, hasImg } from '../data/site.js';
+const heroImg = hasImg('/img/hero.webp');
+import { VIDEOS, GOALS, PICKS } from '../data/videos.js';
 ---
 <Base>
-  <div class="hero">
-    <div class="wrap">
-      <h1>Les bons outils pour créer et gagner en ligne</h1>
-      <p>Des tests concrets et des comparatifs honnêtes, défauts compris, pour choisir le bon outil du premier coup et ne pas payer pour rien.</p>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="kicker">Créer · Vendre · Gagner en ligne</p>
+        <h1>Votre projet en ligne mérite <span class="hl">les bons outils</span></h1>
+        <p class="hero-lead">Chaîne YouTube, formation, site, boutique : nous testons les outils pour vous et vous disons franchement lesquels valent leur prix, et pour qui.</p>
+        <div class="hero-cta">
+          <a class="btn btn-big" href="#commencer">Trouver mon outil</a>
+          <a class="btn btn-ghost btn-big" href="#videos">▶ Voir nos tutos vidéo</a>
+        </div>
+        <ul class="trust">
+          <li>✔ Testé en conditions réelles</li>
+          <li>✔ Défauts compris</li>
+          <li>✔ Essais gratuits signalés</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        {heroImg ? <img src="/img/hero.webp" alt="Des créateurs de tous âges travaillent ensemble sur leurs projets en ligne" width="1200" height="800" fetchpriority="high" decoding="async" /> : (
+          <div class="hero-collage" aria-hidden="true">{CATEGORIES.map((c) => <span style={`--c:${c.color};--t:${c.tint}`}>{c.emoji}<small>{c.name}</small></span>)}</div>
+        )}
+      </div>
     </div>
-  </div>
+  </section>
 
   <div class="wrap">
+    <section id="commencer">
+      <h2 class="section-title">Par où commencer ?</h2>
+      <p class="section-sub">Choisissez votre objectif, on vous montre le chemin le plus simple.</p>
+      <div class="goals">
+        {GOALS.map((g) => {
+          const c = getCategory(g.cat);
+          return (
+            <a class="goal" href={g.href} style={`--c:${c.color};--t:${c.tint}`}>
+              <div class="goal-img">{hasImg(c.img) ? <img src={c.img} alt="" width="600" height="400" loading="lazy" decoding="async" /> : <span class="img-fallback" aria-hidden="true">{c.emoji}</span>}</div>
+              <div class="goal-body">
+                <h3>{g.title} <span aria-hidden="true">→</span></h3>
+                <p>{g.text}</p>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+
+    <section class="picks-band">
+      <h2 class="section-title">⭐ Nos coups de cœur du moment</h2>
+      <p class="section-sub">Les outils que nous recommandons le plus souvent, avec un essai gratuit pour vous faire votre idée.</p>
+      <div class="picks">
+        {PICKS.map((p) => (
+          <div class="pick">
+            <span class="pick-badge">{p.badge}</span>
+            <span class="pick-icon" aria-hidden="true">{p.emoji}</span>
+            <h3>{p.name}</h3>
+            <p>{p.text}</p>
+            <a class="btn" href={p.href} rel="sponsored nofollow" target="_blank">{p.cta} →</a>
+            <a class="pick-review" href={p.review}>Lire notre avis</a>
+          </div>
+        ))}
+      </div>
+      <p class="picks-note">Liens affiliés : nous touchons une commission si vous vous abonnez, sans surcoût pour vous.</p>
+    </section>
+
     <section>
-      <h2>Explorer par besoin</h2>
-      <div class="grid">
+      <h2 class="section-title">Explorer par thème</h2>
+      <div class="topics">
         {CATEGORIES.map((c) => (
-          <a class="card" href={`/categorie/${c.slug}/`}>
-            <h3>{c.name}</h3>
-            <p>{c.short}</p>
-            <p class="tools">{c.tools.join(' · ')}</p>
+          <a class="topic" href={`/categorie/${c.slug}/`} style={`--c:${c.color};--t:${c.tint}`}>
+            <span class="topic-icon" aria-hidden="true">{c.emoji}</span>
+            <span><strong>{c.name}</strong><small>{c.tools.join(' · ')}</small></span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section id="videos" class="videos-band">
+      <h2 class="section-title">Nos tutos en vidéo</h2>
+      <p class="section-sub">Courts, concrets, en français. <a href="https://www.youtube.com/@outilpedia?sub_confirmation=1" rel="me">Abonnez-vous à la chaîne</a>.</p>
+      <div class="video-grid">
+        {VIDEOS.map((v) => (
+          <a class="video-card" href={v.article}>
+            <span class="video-thumb"><img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" /><span class="video-btn" aria-hidden="true"></span></span>
+            <span class="video-title">{v.title}</span>
           </a>
         ))}
       </div>
     </section>
 
     <section>
-      <h2>Derniers articles</h2>
+      <h2 class="section-title">Derniers guides et comparatifs</h2>
       <ArticleList limit={6} />
     </section>
 
-    <section class="read">
-      <h2>Pourquoi nous faire confiance</h2>
-      <p>Chaque outil présenté sur {SITE.name} est utilisé en conditions réelles avant d'être recommandé. Nous montrons ce qu'il fait bien, ce qu'il fait mal, et pour qui il n'est pas adapté.</p>
-      <p>Le site est financé par l'affiliation : quand vous achetez via nos liens, nous touchons une commission, sans surcoût pour vous. <a href="/a-propos/">Découvrir notre méthode de test</a>.</p>
+    <section class="promise">
+      <div>
+        <h2>Pourquoi nous faire confiance ?</h2>
+        <p>Chaque outil présenté sur {SITE.name} est essayé avant d'être recommandé. Nous montrons ce qu'il fait bien, ce qu'il fait mal, et pour qui il n'est pas fait.</p>
+        <p>Le site vit grâce à l'affiliation : quand vous passez par nos liens, nous touchons une commission, sans surcoût pour vous. <a href="/a-propos/">Découvrir notre méthode</a>.</p>
+      </div>
     </section>
   </div>
 </Base>

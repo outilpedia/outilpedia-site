@@ -1,4 +1,5 @@
 ---
+import '@fontsource-variable/plus-jakarta-sans/wght.css';
 import '../styles/global.css';
 import { SITE, CATEGORIES } from '../data/site.js';
 
@@ -25,6 +26,8 @@ const path = Astro.url.pathname;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="fr_FR" />
+    <meta property="og:image" content={new URL('/img/hero.webp', Astro.site)} />
+    <meta name="theme-color" content="#fff8f0" />
     {noindex && <meta name="robots" content="noindex" />}
   </head>
   <body>
@@ -35,7 +38,7 @@ const path = Astro.url.pathname;
           {CATEGORIES.map((c) => (
             <a href={`/categorie/${c.slug}/`} aria-current={path.startsWith(`/categorie/${c.slug}`) ? 'page' : undefined}>{c.name}</a>
           ))}
-          <a href="/boite-a-outils/" aria-current={path.startsWith('/boite-a-outils') ? 'page' : undefined}>Boîte à outils</a>
+          <a class="nav-cta" href="/boite-a-outils/" aria-current={path.startsWith('/boite-a-outils') ? 'page' : undefined}>🧰 Boîte à outils</a>
         </nav>
       </div>
     </header>

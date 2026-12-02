@@ -1,0 +1,24 @@
+// Vidéos de la chaîne YouTube Outilpedia, de la plus récente à la plus ancienne.
+// Pour en ajouter une : copier une ligne, mettre l'identifiant YouTube, le titre et l'article associé.
+export const VIDEOS = [
+  { id: '1LYv-WURBrY', title: 'Créer un site WordPress ultra rapide en 15 minutes', article: '/articles/avis-cloudways/' },
+  { id: 'iT6TH-J9NBE', title: 'Créer une voix off IA indétectable en français', article: '/articles/tutoriel-voix-off-elevenlabs/' },
+  { id: 'ptS0n3-gyUw', title: 'Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?', article: '/articles/systeme-io-ou-learnybox/' },
+  { id: 'ZKp1w-ZDmaY', title: 'Chaîne YouTube sans montrer son visage : les 4 outils IA', article: '/articles/creer-chaine-youtube-faceless-ia/' },
+];
+
+// Les objectifs proposés sur l'accueil (« Par où commencer ? »).
+export const GOALS = [
+  { title: 'Lancer ma chaîne YouTube', text: 'Sans caméra ni montage compliqué, avec l’IA.', href: '/articles/creer-chaine-youtube-faceless-ia/', cat: 'video-et-ia' },
+  { title: 'Vendre ma formation', text: 'Transformer ce que vous savez en revenus.', href: '/articles/creer-vendre-formation-en-ligne/', cat: 'vendre-en-ligne' },
+  { title: 'Créer mon site', text: 'Le bon outil selon votre projet et votre budget.', href: '/articles/meilleur-createur-site-internet/', cat: 'creer-son-site' },
+  { title: 'Travailler en sécurité', text: 'Protéger vos comptes et vos connexions.', href: '/articles/vpn-travailler-en-ligne/', cat: 'securite-et-outils-pratiques' },
+];
+
+// « Nos coups de cœur » sur l'accueil : liens affiliés directs + lien vers notre avis.
+export const PICKS = [
+  { name: 'Systeme.io', emoji: '💰', badge: 'Offre gratuite', text: 'Tunnels de vente, formations et e-mails au même endroit. Le plus simple pour vendre en ligne.', cta: 'Créer mon compte gratuit', href: 'https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64', review: '/articles/avis-systeme-io/' },
+  { name: 'ElevenLabs', emoji: '🎙️', badge: 'Essai gratuit', text: 'Des voix off IA naturelles en français, pour vos vidéos sans montrer votre visage.', cta: 'Essayer ElevenLabs', href: 'https://try.elevenlabs.io/deimrkt38ka3', review: '/articles/avis-elevenlabs/' },
+  { name: 'Cloudways', emoji: '⚡', badge: '3 jours offerts', text: 'Un site WordPress ultra rapide, sans gérer de serveur. Sans carte bancaire pour l’essai.', cta: 'Tester gratuitement', href: 'https://cloudways.pxf.io/GbWQoB', review: '/articles/avis-cloudways/' },
+  { name: 'Pictory', emoji: '🎬', badge: 'Essai gratuit', text: 'Transformez un simple texte en vidéo YouTube en quelques minutes grâce à l’IA.', cta: 'Essayer Pictory', href: 'https://pictory.ai?fpr=francis-8680e6', review: '/articles/avis-pictory/' },
+];
