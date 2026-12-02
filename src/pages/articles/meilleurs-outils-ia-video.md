@@ -1,9 +1,10 @@
 ---
 layout: ../../layouts/Article.astro
-title: "Les meilleurs outils IA pour créer des vidéos en 2026 (YouTube, Shorts, formations)"
-description: "Script, voix off, montage, miniatures, idées de vidéos : les meilleurs outils IA pour créer des vidéos sans être devant la caméra, avec leurs prix réels et notre méthode."
+title: "Quelle IA pour créer des vidéos ? Les meilleurs outils IA en 2026 (YouTube, Shorts)"
+description: "Quelle IA choisir pour faire des vidéos ? Script, voix off, montage, idées de vidéos : les meilleurs outils IA, leurs prix réels et notre méthode sans caméra."
 category: video-et-ia
 date: 2026-11-24
+updated: 2026-12-02
 draft: false
 ---
 

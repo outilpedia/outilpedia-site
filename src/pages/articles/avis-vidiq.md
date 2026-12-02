@@ -1,9 +1,10 @@
 ---
 layout: ../../layouts/Article.astro
-title: "Avis vidIQ : l'outil pour faire grandir sa chaîne YouTube vaut-il le coup ?"
-description: "Notre avis sur vidIQ après usage : recherche de mots-clés, idées de vidéos, version gratuite, prix réels, points forts et défauts."
+title: "vidIQ, c'est quoi ? Notre avis sur l'outil pour faire grandir sa chaîne YouTube"
+description: "vidIQ, c'est quoi et ça sert à quoi ? Notre avis après usage : idées de vidéos, mots-clés, version gratuite, prix réels, points forts et défauts."
 category: video-et-ia
 date: 2026-11-21
+updated: 2026-12-02
 draft: false
 ---
 
@@ -21,7 +22,7 @@ draft: false
 
 <p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Essayer vidIQ gratuitement →</a></p>
 
-## À quoi sert vidIQ
+## vidIQ, c'est quoi et à quoi ça sert ?
 
 La première erreur des nouvelles chaînes, c'est de faire des vidéos que personne ne cherche. vidIQ répond à une question simple : **« quel sujet a des chances d'être vu ? »**
 
