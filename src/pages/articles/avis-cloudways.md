@@ -16,6 +16,11 @@ Votre site WordPress commence à ralentir sur un hébergement à 3 € par mois 
 
 Précision sur notre méthode : cet avis s'appuie sur l'offre officielle de Cloudways, sa documentation et les retours d'utilisateurs publiés en 2026. On vous le dit pour que vous sachiez d'où vient chaque information.
 
+<figure class="video">
+<div class="video-frame" data-yt="1LYv-WURBrY"><a class="video-play" href="https://www.youtube.com/watch?v=1LYv-WURBrY" title="Lire la vidéo" aria-label="Lire la vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways"><img src="https://i.ytimg.com/vi/1LYv-WURBrY/hqdefault.jpg" alt="Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways</figcaption>
+</figure>
+
 ## Notre avis en bref
 
 | | |

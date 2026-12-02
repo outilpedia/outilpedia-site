@@ -14,6 +14,11 @@ Votre site WordPress devient lent, ou vous voulez partir sur de bonnes bases dè
 <p><a class="btn" href="https://cloudways.pxf.io/GbWQoB" rel="sponsored nofollow" target="_blank">Profiter de l'offre Cloudways →</a></p>
 </div>
 
+<figure class="video">
+<div class="video-frame" data-yt="1LYv-WURBrY"><a class="video-play" href="https://www.youtube.com/watch?v=1LYv-WURBrY" title="Lire la vidéo" aria-label="Lire la vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways"><img src="https://i.ytimg.com/vi/1LYv-WURBrY/hqdefault.jpg" alt="Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways</figcaption>
+</figure>
+
 ## Mutualisé, cloud « dédié », cloud géré : de quoi parle-t-on ?
 
 - **L'hébergement mutualisé** : votre site partage un serveur avec des centaines d'autres. Pas cher, mais les ressources sont partagées. On le compare en détail ici : [mutualisé ou cloud géré](/articles/hebergement-wordpress-mutualise-ou-cloud/).

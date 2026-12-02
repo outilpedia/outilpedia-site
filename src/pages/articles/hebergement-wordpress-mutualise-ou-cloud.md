@@ -14,6 +14,11 @@ Vous voulez lancer un site **WordPress** (blog, site d'affiliation, boutique Woo
 <p><a class="btn" href="https://cloudways.pxf.io/GbWQoB" rel="sponsored nofollow" target="_blank">Profiter de l'offre Cloudways →</a></p>
 </div>
 
+<figure class="video">
+<div class="video-frame" data-yt="1LYv-WURBrY"><a class="video-play" href="https://www.youtube.com/watch?v=1LYv-WURBrY" title="Lire la vidéo" aria-label="Lire la vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways"><img src="https://i.ytimg.com/vi/1LYv-WURBrY/hqdefault.jpg" alt="Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways</figcaption>
+</figure>
+
 ## La différence en une image
 
 - **Hébergement mutualisé** : votre site partage un serveur avec des centaines d'autres. C'est comme une colocation : pas cher, tout est prêt, mais si un voisin fait la fête, vous l'entendez.
