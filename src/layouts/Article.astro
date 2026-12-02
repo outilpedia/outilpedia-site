@@ -3,9 +3,12 @@
 // Champs attendus dans l'en-tête : title, description, category (slug), date (AAAA-MM-JJ), updated (facultatif).
 import Base from './Base.astro';
 import { getCategory, hasImg } from '../data/site.js';
+import { TOOLS, ARTICLE_TOOL, TOOL_LABEL } from '../data/ctas.js';
 
 const { frontmatter } = Astro.props;
 const cat = getCategory(frontmatter.category);
+const slug = Astro.url.pathname.split('/').filter(Boolean).pop();
+const tool = TOOLS[ARTICLE_TOOL[slug]];
 const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <Base title={frontmatter.title} description={frontmatter.description}>
@@ -27,14 +30,49 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
         Cet article contient des liens affiliés : si vous achetez via ces liens, nous touchons une commission, sans surcoût pour vous.
         Cela ne change pas nos avis. <a href="/mention-affiliation/">Comment nous travaillons</a>.
       </p>
+      {tool && (
+        <aside class="quick-pick">
+          <span class="qp-icon" aria-hidden="true">{tool.emoji}</span>
+          <div class="qp-text"><strong>{TOOL_LABEL[slug] || 'Notre recommandation'} : {tool.name}</strong><span>✔ {tool.offer}</span></div>
+          <a class="btn" href={tool.href} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
+        </aside>
+      )}
       <slot />
+      {tool && (
+        <aside class="final-cta" id="final-cta">
+          <p class="fc-kicker">Prêt à passer à l'action ?</p>
+          <h2>Lancez-vous avec {tool.name} {tool.emoji}</h2>
+          <p>✔ {tool.offer}<br />✔ Inscription en quelques minutes<br />✔ Même prix pour vous en passant par notre lien</p>
+          <a class="btn btn-big" href={tool.href} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
+        </aside>
+      )}
     </article>
   </div>
+  {tool && (
+    <div class="sticky-cta" id="sticky-cta" hidden>
+      <span class="sc-text"><span aria-hidden="true">{tool.emoji}</span> <strong>{tool.name}</strong><small>{tool.offer}</small></span>
+      <a class="btn" href={tool.href} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
+      <button type="button" class="sc-close" aria-label="Fermer">×</button>
+    </div>
+  )}
   <script is:inline>
     // Masque les encadrés d'offres limitées (class="note promo" data-end="AAAA-MM-JJTHH:MM:SSZ") une fois l'offre terminée.
     document.querySelectorAll('.promo[data-end]').forEach(function (el) {
       if (Date.now() > Date.parse(el.dataset.end)) el.remove();
     });
+    // Barre de recommandation : apparaît après le début de la lecture, se cache près de l'encadré final.
+    (function () {
+      var bar = document.getElementById('sticky-cta'); if (!bar) return;
+      var end = document.getElementById('final-cta'), closed = false;
+      bar.querySelector('.sc-close').addEventListener('click', function () { closed = true; bar.hidden = true; });
+      function upd() {
+        if (closed) return;
+        var past = window.scrollY > 700;
+        var nearEnd = end && end.getBoundingClientRect().top < window.innerHeight;
+        bar.hidden = !(past && !nearEnd);
+      }
+      window.addEventListener('scroll', upd, { passive: true }); upd();
+    })();
     // Vidéos YouTube : une simple image s'affiche, le lecteur ne se charge qu'au clic (page plus légère).
     document.addEventListener('click', function (e) {
       var link = e.target.closest('.video-frame[data-yt] .video-play');
