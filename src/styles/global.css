@@ -231,3 +231,12 @@ body { overflow-x: hidden; }
 .picks-note { margin: 16px 0 0; font-size: 13px; color: var(--ink-soft); }
 @media (max-width: 980px) { .picks { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .picks { grid-template-columns: 1fr; } }
+
+/* Visuel texte des cartes d'articles (nom du comparatif) */
+.card-tile { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 8px; aspect-ratio: 16 / 8; padding: 18px 22px; overflow: hidden;
+  background: radial-gradient(circle at 92% 12%, rgba(255,255,255,.7) 0, transparent 34%), radial-gradient(circle at 8% 100%, rgba(255,255,255,.45) 0, transparent 40%), var(--t, var(--bg-soft)); }
+.card-tile::after { content: ""; position: absolute; right: -30px; bottom: -30px; width: 120px; height: 120px; border-radius: 50%; background: var(--c, var(--accent)); opacity: .12; }
+.tile-kind { align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #fff; background: var(--c, var(--accent)); padding: 4px 10px; border-radius: 999px; }
+.tile-label { position: relative; font-size: clamp(22px, 2.3vw, 28px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.tile-label em { font-style: normal; color: var(--coral); }
+.card:hover .card-tile::after { transform: scale(1.15); transition: transform .3s; }

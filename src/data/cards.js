@@ -1,0 +1,31 @@
+// Visuel texte des cartes d'articles : type (badge) + nom du comparatif.
+// Pour un nouvel article, ajouter une ligne avec son nom de fichier (sans .md).
+// Dans le libellé, « vs » est mis en couleur automatiquement.
+export const CARD_LABELS = {
+  'alternatives-clickfunnels': ['Alternatives', 'ClickFunnels'],
+  'avis-cloudways': ['Avis', 'Cloudways'],
+  'avis-elevenlabs': ['Avis', 'ElevenLabs'],
+  'avis-invideo-ai': ['Avis', 'InVideo AI'],
+  'avis-pictory': ['Avis', 'Pictory'],
+  'avis-systeme-io': ['Avis', 'Systeme.io'],
+  'avis-vidiq': ['Avis', 'vidIQ'],
+  'creer-chaine-youtube-faceless-ia': ['Guide', 'Chaîne YouTube sans visage'],
+  'creer-vendre-formation-en-ligne': ['Guide', 'Vendre sa formation'],
+  'hebergement-wordpress-mutualise-ou-cloud': ['Comparatif', 'Mutualisé vs Cloud'],
+  'hostinger-ou-wix': ['Comparatif', 'Hostinger vs Wix'],
+  'invideo-ou-pictory': ['Comparatif', 'InVideo vs Pictory'],
+  'meilleur-createur-site-internet': ['Comparatif', 'Wix vs Hostinger vs Systeme.io'],
+  'meilleure-plateforme-vendre-formation-en-ligne': ['Top 2026', 'Plateformes de formation'],
+  'meilleure-voix-off-ia': ['Top 2026', 'Voix off IA'],
+  'meilleurs-outils-ia-video': ['Top 2026', 'Outils IA vidéo'],
+  'nordvpn-ou-nordpass': ['Comparatif', 'NordVPN vs NordPass'],
+  'seo-debutant-attirer-visiteurs-google': ['Guide', 'SEO débutant'],
+  'serveur-cloud-wordpress': ['Comparatif', 'Serveurs cloud WordPress'],
+  'shopify-ou-wix-boutique-en-ligne': ['Comparatif', 'Shopify vs Wix'],
+  'systeme-io-ou-learnybox': ['Comparatif', 'Systeme.io vs LearnyBox'],
+  'tutoriel-pictory-texte-en-video': ['Tuto', 'Pictory : texte → vidéo'],
+  'tutoriel-tunnel-vente-systeme-io': ['Tuto', 'Tunnel de vente Systeme.io'],
+  'tutoriel-voix-off-elevenlabs': ['Tuto', 'Voix off ElevenLabs'],
+  'vpn-travailler-en-ligne': ['Guide', 'VPN pour travailler en ligne'],
+  'wix-ou-wordpress': ['Comparatif', 'Wix vs WordPress'],
+};
