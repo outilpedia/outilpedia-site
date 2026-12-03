@@ -4,6 +4,7 @@
 import Base from './Base.astro';
 import { getCategory, hasImg } from '../data/site.js';
 import { TOOLS, ARTICLE_TOOL, TOOL_LABEL } from '../data/ctas.js';
+import { ARTICLE_IMG } from '../data/images.js';
 
 const { frontmatter } = Astro.props;
 const cat = getCategory(frontmatter.category);
@@ -11,7 +12,8 @@ const slug = Astro.url.pathname.split('/').filter(Boolean).pop();
 const tool = TOOLS[ARTICLE_TOOL[slug]];
 const site = Astro.site;
 const url = new URL(Astro.url.pathname, site).href;
-const img = cat && hasImg(cat.img) ? cat.img : '/img/hero.webp';
+const own = hasImg(ARTICLE_IMG[slug]) ? ARTICLE_IMG[slug] : null;
+const img = own || (cat && hasImg(cat.img) ? cat.img : '/img/hero.webp');
 const jsonld = [
   {
     '@context': 'https://schema.org', '@type': 'Article',
@@ -47,7 +49,7 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
         {frontmatter.date && <> · publié le {fmt(frontmatter.date)}</>}
         {frontmatter.updated && <> · mis à jour le {fmt(frontmatter.updated)}</>}
       </p>
-      {cat && hasImg(cat.img) && <div class="article-cover"><img src={cat.img} alt="" width="1200" height="800" decoding="async" /></div>}
+      {(own || (cat && hasImg(cat.img))) && <div class="article-cover"><img src={img} alt="" width="1200" height="800" decoding="async" style={own ? "object-position: 50% 30%" : undefined} /></div>}
       <p class="disclosure">
         Cet article contient des liens affiliés : si vous achetez via ces liens, nous touchons une commission, sans surcoût pour vous.
         Cela ne change pas nos avis. <a href="/mention-affiliation/">Comment nous travaillons</a>.
