@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Wix, Hostinger ou Systeme.io : quel outil choisir pour créer son site internet ?"
+seoTitle: "Wix, Hostinger ou Systeme.io : quel créateur de site ?"
 description: "Comparatif des créateurs de sites pour débutants : Wix, Hostinger et Systeme.io. Facilité, prix réels, limites et pour quel projet choisir chacun."
 category: creer-son-site
 date: 2026-11-21

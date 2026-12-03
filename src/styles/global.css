@@ -271,3 +271,16 @@ body { overflow-x: hidden; }
   .quick-pick .btn { width: 100%; text-align: center; }
   .site-footer { padding-bottom: 90px; }
 }
+
+/* Pas de mot seul en fin de ligne (complété par integrations/typographie.mjs) */
+h1, h2, h3, h4, .tile-label, .btn, .goal h3, .pick h3 { text-wrap: balance; }
+p, li, figcaption, .lead, .section-sub { text-wrap: pretty; }
+
+/* Encadré du milieu d'article */
+.quick-pick.mid-cta { border-left-color: var(--sun); background: #fffdf6; }
+
+/* Liens affiliés dans le texte : bien visibles */
+.prose a[rel~="sponsored"]:not(.btn) { color: var(--coral-dark); font-weight: 700; text-decoration-color: rgba(242, 96, 61, .45); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.prose a[rel~="sponsored"]:not(.btn)::after { content: " ↗"; font-size: .85em; }
+.prose a[rel~="sponsored"]:not(.btn):hover { text-decoration-color: var(--coral); }
+@media (max-width: 600px) { .sc-text > span[aria-hidden] { display: none; } }

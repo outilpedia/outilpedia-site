@@ -1,7 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Avis InVideo AI : créer une vidéo complète avec une seule consigne, ça vaut le coup ?"
-description: "Notre avis sur InVideo AI : comment il fonctionne, ce qu'il fait bien, ses limites, ses prix réels et pour qui il est fait, notamment pour les chaînes YouTube sans visage."
+seoTitle: "Avis InVideo AI 2026 : ça vaut le coup ? Notre test"
+description: "Notre avis sur InVideo AI : fonctionnement, points forts, limites, prix réels et pour qui c'est fait, notamment les chaînes sans visage."
 category: video-et-ia
 date: 2026-11-23
 draft: false

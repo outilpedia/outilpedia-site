@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Avis ElevenLabs : la meilleure voix off IA en français ?"
+seoTitle: "Avis ElevenLabs : la meilleure voix off IA en français ?"
 description: "Notre avis sur ElevenLabs après usage : qualité des voix françaises, prise en main, offre gratuite, prix réels et usage commercial."
 category: video-et-ia
 date: 2026-11-21

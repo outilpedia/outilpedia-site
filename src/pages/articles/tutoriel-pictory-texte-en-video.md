@@ -1,7 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Transformer un texte en vidéo YouTube avec Pictory : le tutoriel pas à pas"
-description: "Comment créer une vidéo YouTube à partir d'un texte avec Pictory : script, voix off, scènes, sous-titres, export et format vertical pour les Shorts. Tutoriel complet."
+seoTitle: "Tuto Pictory : transformer un texte en vidéo YouTube"
+description: "Créer une vidéo YouTube à partir d'un texte avec Pictory : script, voix off, scènes, sous-titres, export et Shorts. Tutoriel complet."
 category: video-et-ia
 date: 2026-12-01
 draft: false

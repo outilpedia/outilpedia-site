@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Wix ou WordPress : lequel choisir pour créer son site en 2026 ?"
+seoTitle: "Wix ou WordPress : lequel choisir en 2026 ?"
 description: "Wix ou WordPress ? Facilité, prix réels, liberté, référencement, vente en ligne : le comparatif honnête pour choisir selon votre projet et votre niveau."
 category: creer-son-site
 date: 2026-11-24

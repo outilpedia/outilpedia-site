@@ -33,7 +33,7 @@ const jsonld = [
 ];
 const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title={frontmatter.title} description={frontmatter.description} image={img} type="article" jsonld={jsonld}>
+<Base title={frontmatter.seoTitle || frontmatter.title} description={frontmatter.description} image={img} type="article" jsonld={jsonld}>
   <div class="wrap read">
     <p class="breadcrumb">
       <a href="/">Accueil</a>
@@ -60,6 +60,13 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
         </aside>
       )}
       <slot />
+      {tool && (
+        <aside class="quick-pick mid-cta" hidden>
+          <span class="qp-icon" aria-hidden="true">👉</span>
+          <div class="qp-text"><strong>Envie de tester {tool.name} par vous-même ?</strong><span>✔ {tool.offer}</span></div>
+          <a class="btn" href={tool.href} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
+        </aside>
+      )}
       {tool && (
         <aside class="final-cta" id="final-cta">
           <p class="fc-kicker">Prêt à passer à l'action ?</p>
@@ -89,7 +96,7 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
       bar.querySelector('.sc-close').addEventListener('click', function () { closed = true; bar.hidden = true; });
       function upd() {
         if (closed) return;
-        var past = window.scrollY > 700;
+        var past = window.scrollY > 450;
         var nearEnd = end && end.getBoundingClientRect().top < window.innerHeight;
         bar.hidden = !(past && !nearEnd);
       }

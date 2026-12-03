@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "InVideo AI ou Pictory : lequel choisir pour créer vos vidéos avec l'IA ?"
+seoTitle: "InVideo AI ou Pictory : lequel choisir en 2026 ?"
 description: "InVideo AI ou Pictory ? Fonctionnement, points forts, défauts et prix réels des deux outils pour choisir le bon selon votre façon de travailler."
 category: video-et-ia
 date: 2026-11-19

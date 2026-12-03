@@ -1,7 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Alternatives à ClickFunnels : les solutions moins chères (et en français) en 2026"
-description: "ClickFunnels coûte au moins 97 $ par mois. Voici les meilleures alternatives moins chères pour créer vos tunnels de vente, dont une gratuite, avec leurs prix réels et pour qui elles sont faites."
+seoTitle: "Alternatives à ClickFunnels : 5 options moins chères (2026)"
+description: "ClickFunnels coûte au moins 97 $ par mois. Les meilleures alternatives moins chères, dont une gratuite, avec leurs prix réels et pour qui."
 category: vendre-en-ligne
 date: 2026-11-24
 draft: false

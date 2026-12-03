@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Créer une boutique en ligne : Shopify ou Wix ?"
+seoTitle: "Shopify ou Wix pour créer sa boutique en ligne ?"
 description: "Shopify ou Wix pour créer sa boutique en ligne ? Comparatif des fonctions, des prix réels et des frais de vente pour choisir selon votre projet."
 category: creer-son-site
 date: 2026-11-21

@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Créer une chaîne YouTube sans montrer son visage : les 4 outils IA qu'on utilise"
+seoTitle: "Chaîne YouTube sans montrer son visage : 4 outils IA"
 description: "La méthode complète pour une chaîne YouTube faceless : sujets, voix off IA, montage automatique, miniatures. Outils testés, prix réels et budget."
 category: video-et-ia
 date: 2026-11-19

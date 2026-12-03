@@ -1,7 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Créer sa voix off avec ElevenLabs : le tutoriel pas à pas (2026)"
-description: "Tutoriel ElevenLabs en français : choisir une voix, régler le rendu, bien préparer son texte, télécharger l'audio et l'utiliser dans vos vidéos YouTube. Avec les erreurs à éviter."
+seoTitle: "Tuto ElevenLabs : créer sa voix off IA pas à pas (2026)"
+description: "Tuto ElevenLabs en français : choisir une voix, régler le rendu, préparer son texte et l'utiliser dans vos vidéos YouTube."
 category: video-et-ia
 date: 2026-11-23
 draft: false

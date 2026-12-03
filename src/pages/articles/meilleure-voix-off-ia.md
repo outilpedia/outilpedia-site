@@ -1,7 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Meilleure voix off IA en français : gratuite et payante (comparatif 2026)"
-description: "Quelle est la meilleure voix off IA en français ? Comparatif d'ElevenLabs, Murf, Fliki, des voix intégrées à Pictory et des options gratuites : qualité, prix, usage commercial."
+seoTitle: "Meilleure voix off IA en français : gratuite et payante"
+description: "Quelle est la meilleure voix off IA en français ? ElevenLabs, Murf, Fliki et options gratuites comparés : qualité, prix, usage commercial."
 category: video-et-ia
 date: 2026-11-24
 draft: false

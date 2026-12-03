@@ -4,7 +4,8 @@ import '../styles/global.css';
 import { SITE, CATEGORIES } from '../data/site.js';
 
 const { title, description = SITE.description, noindex = false, image = '/img/hero.webp', type = 'website', jsonld = null } = Astro.props;
-const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
+// Le nom du site n'est ajouté que si le titre reste court (Google coupe vers 60 caractères).
+const fullTitle = title ? (title.length <= 48 ? `${title} | ${SITE.name}` : title) : `${SITE.name} — ${SITE.tagline}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname;
 ---

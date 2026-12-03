@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Meilleure plateforme pour vendre ses formations en ligne : le comparatif 2026"
+seoTitle: "Meilleure plateforme pour vendre ses cours en ligne (2026)"
 description: "Systeme.io, LearnyBox, Podia, Teachable ou Kajabi ? Prix réels, commissions sur les ventes et pour qui : la bonne plateforme pour vendre vos cours."
 category: vendre-en-ligne
 date: 2026-11-26

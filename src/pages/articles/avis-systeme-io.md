@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Avis Systeme.io : l'outil tout-en-un gratuit pour vendre en ligne vaut-il le coup ?"
+seoTitle: "Avis Systeme.io 2026 : l'outil gratuit vaut-il le coup ?"
 description: "Notre avis sur Systeme.io après usage : tunnels de vente, emailing, formations, offre gratuite, prix réels, points forts et défauts."
 category: vendre-en-ligne
 date: 2026-11-21

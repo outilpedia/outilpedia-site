@@ -1,7 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "VPN : faut-il en utiliser un quand on travaille en ligne ?"
-description: "Wi-Fi public, comptes clients, paiements, voyages : à quoi sert vraiment un VPN quand on travaille sur Internet, ses limites, et pourquoi NordVPN est un bon choix."
+seoTitle: "VPN pour travailler en ligne : utile ou pas ? (2026)"
+description: "Wi-Fi public, comptes clients, paiements : à quoi sert vraiment un VPN quand on travaille en ligne, ses limites, et notre choix."
 category: securite-et-outils-pratiques
 date: 2026-11-22
 draft: false

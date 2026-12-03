@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "vidIQ, c'est quoi ? Notre avis sur l'outil pour faire grandir sa chaîne YouTube"
+seoTitle: "vidIQ, c'est quoi ? Notre avis et la version gratuite"
 description: "vidIQ, c'est quoi et ça sert à quoi ? Notre avis après usage : idées de vidéos, mots-clés, version gratuite, prix réels, points forts et défauts."
 category: video-et-ia
 date: 2026-11-21

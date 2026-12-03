@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Hébergement WordPress : mutualisé ou cloud géré, lequel choisir ?"
+seoTitle: "Hébergement WordPress : mutualisé ou cloud, que choisir ?"
 description: "Hébergement mutualisé (Hostinger) ou cloud géré (Cloudways) pour un site WordPress : différences, prix réels, avantages et pour qui."
 category: creer-son-site
 date: 2026-11-22

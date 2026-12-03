@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Systeme.io ou LearnyBox : quelle plateforme choisir pour vendre vos formations ?"
+seoTitle: "Systeme.io ou LearnyBox : quelle plateforme choisir ?"
 description: "Systeme.io ou LearnyBox ? Comparatif des deux outils français pour vendre des formations en ligne : fonctions, prix réels et pour qui."
 category: vendre-en-ligne
 date: 2026-11-21

@@ -1,7 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Serveur cloud WordPress : dédié, mutualisé ou géré, lequel choisir en 2026 ?"
-description: "Serveur cloud dédié ou mutualisé pour WordPress ? Différences, vrais prix, VPS, Google Cloud et la solution la plus simple (Cloudways, essai gratuit de 3 jours)."
+seoTitle: "Serveur cloud WordPress : dédié, mutualisé ou géré ?"
+description: "Serveur cloud dédié ou mutualisé pour WordPress ? Différences, vrais prix, VPS, Google Cloud et la solution la plus simple (Cloudways)."
 category: creer-son-site
 date: 2026-11-26
 updated: 2026-12-02

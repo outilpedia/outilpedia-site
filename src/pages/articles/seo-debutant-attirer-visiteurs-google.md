@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "SEO pour débutants : comment attirer des visiteurs depuis Google (et avec quels outils)"
+seoTitle: "SEO pour débutants : attirer des visiteurs depuis Google"
 description: "La méthode SEO simple pour faire venir des visiteurs depuis Google : mots-clés, contenu, technique, liens. Outils gratuits et Semrush : prix et pour qui."
 category: marketing-et-seo
 date: 2026-11-21

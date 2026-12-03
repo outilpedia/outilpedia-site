@@ -1,6 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Avis Cloudways : l'hébergement cloud géré pour WordPress vaut-il son prix ?"
+seoTitle: "Avis Cloudways 2026 : vaut-il son prix ? (essai 3 jours)"
 description: "Notre avis sur Cloudways : fonctionnement, performances, prix à l'usage, essai gratuit de 3 jours, points forts, défauts et pour qui c'est le bon choix."
 category: creer-son-site
 date: 2026-11-24
