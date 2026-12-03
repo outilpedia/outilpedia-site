@@ -10,8 +10,8 @@ draft: false
 
 Vous voulez lancer une chaîne YouTube, mais vous ne voulez pas montrer votre visage, vous n'aimez pas votre voix, et le montage vous fait peur ? Bonne nouvelle : ces trois obstacles se contournent aujourd'hui avec quelques outils d'intelligence artificielle. C'est ce qu'on appelle une **chaîne « faceless »**, une chaîne sans visage.
 
-<div class="note promo" data-end="2026-12-05T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>jusqu'à 70 % d'économie</strong> sur les abonnements annuels (par rapport au tarif mensuel) et <strong>-50 %</strong> sur les mensuels, réduction appliquée automatiquement (sans code). <strong>Dernière chance : jusqu'au 4 décembre 2026.</strong></p>
+<div class="note promo" data-end="2026-12-11T08:00:00Z">
+<p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>-50 %</strong> sur les abonnements mensuels et annuels, réduction appliquée automatiquement (sans code). <strong>Prolongée jusqu'au 10 décembre 2026.</strong></p>
 <p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
 </div>
 

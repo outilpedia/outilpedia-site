@@ -10,8 +10,8 @@ draft: false
 
 **Pictory** est l'outil que nous utilisons pour monter nos vidéos YouTube sans visage. On colle un script, et l'outil fabrique une vidéo complète : scènes, images, voix off, sous-titres et musique. Après des dizaines de vidéos, voici notre avis honnête, avec ses forces et ses limites.
 
-<div class="note promo" data-end="2026-12-05T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>jusqu'à 70 % d'économie</strong> sur les abonnements annuels (par rapport au tarif mensuel) et <strong>-50 %</strong> sur les mensuels, réduction appliquée automatiquement (sans code). <strong>Dernière chance : jusqu'au 4 décembre 2026.</strong></p>
+<div class="note promo" data-end="2026-12-11T08:00:00Z">
+<p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>-50 %</strong> sur les abonnements mensuels et annuels, réduction appliquée automatiquement (sans code). <strong>Prolongée jusqu'au 10 décembre 2026.</strong></p>
 <p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
 </div>
 
