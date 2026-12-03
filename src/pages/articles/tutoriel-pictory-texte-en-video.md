@@ -12,6 +12,11 @@ Vous avez un texte, un article ou un script, et vous voulez en faire une vidéo 
 
 <p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
 
+<div class="note promo" data-end="2026-12-05T08:00:00Z">
+<p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>jusqu'à 70 % d'économie</strong> sur les abonnements annuels (par rapport au tarif mensuel) et <strong>-50 %</strong> sur les mensuels, réduction appliquée automatiquement (sans code). <strong>Dernière chance : jusqu'au 4 décembre 2026.</strong></p>
+<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
+</div>
+
 ## Ce qu'il vous faut avant de commencer
 
 - **Un script**, ou un article déjà écrit.
