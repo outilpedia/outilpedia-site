@@ -24,6 +24,11 @@ Voici ce qui change exactement, qui est concerné, et ce qu'on vous conseille de
 
 Ces changements ont été annoncés par YouTube le 10 août 2026. Les nouvelles conditions s'appliquent aux **nouvelles candidatures** au partage des revenus publicitaires et YouTube Premium.
 
+<div class="note">
+<p>🎁 <strong>Guide gratuit :</strong> les 7 erreurs qui bloquent la monétisation d'une chaîne sans visage en 2027, avec une check-list de démarrage. PDF de 6 pages, envoyé par e-mail.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/guide-gratuit-youtube-2027" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
+</div>
+
 ## Les nouveaux seuils du Programme Partenaire YouTube
 
 Pour toucher une part des revenus publicitaires, une chaîne doit entrer dans le Programme Partenaire YouTube (YPP). À partir du 1er février 2027, une nouvelle chaîne devra réunir :

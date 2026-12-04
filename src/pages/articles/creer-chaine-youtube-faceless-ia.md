@@ -40,6 +40,11 @@ Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode compl
 
 **Budget minimum : moins de 40 $ par mois**, et vous pouvez tout tester gratuitement avant de payer. Les prix ont été vérifiés le 19 novembre 2026 ; ils changent souvent, on tient cet article à jour.
 
+<div class="note">
+<p>🎁 <strong>Guide gratuit :</strong> les 7 erreurs qui bloquent la monétisation d'une chaîne sans visage en 2027, avec une check-list de démarrage. PDF de 6 pages, envoyé par e-mail.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/guide-gratuit-youtube-2027" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
+</div>
+
 ## Étape 1 : trouver des sujets que les gens cherchent, avec vidIQ
 
 La première erreur des chaînes faceless, c'est de faire des vidéos sur des sujets que personne ne cherche. Avant d'écrire une ligne, on vérifie la demande avec **vidIQ**.
