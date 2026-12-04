@@ -1,0 +1,53 @@
+---
+import Base from '../layouts/Base.astro';
+
+const guides = [
+  { href: '/formation-chaine-youtube-sans-visage/', img: '/img/formation/couverture.webp', badge: 'Vidéo et IA', title: 'Créer une chaîne YouTube sans montrer son visage', text: "La méthode faceless complète, à jour des règles de monétisation YouTube 2027 : niche, script IA, voix off, miniatures, revenus.", meta: '57 pages · 20 prompts · plan sur 90 jours', prix: '49 €' },
+  { href: '/formation-creer-vendre-formation-en-ligne/', img: '/img/formation2/couverture.webp', badge: 'Vendre en ligne', title: 'Créer et vendre sa première formation en ligne, sans budget', text: "Sujet, validation, production sans studio, tunnel Systeme.io gratuit, e-mails, page de vente et lancement en 7 jours.", meta: "37 pages · 5 modèles d'e-mails · plan sur 30 jours", prix: '39 €' },
+  { href: '/formation-site-affiliation/', img: '/img/formation3/couverture.webp', badge: 'Gagner en ligne', title: "Créer un site d'affiliation rentable, de zéro", text: "Produits à 50 € par client, site à petit prix, articles qui convertissent, référencement et trafic sans publicité.", meta: "31 pages · modèles d'articles · plan sur 90 jours", prix: '39 €' },
+];
+---
+<Base title="Nos formations : guides PDF pour créer et gagner en ligne" description="Les guides Outilpedia pour lancer une chaîne YouTube sans visage, vendre sa formation en ligne ou créer un site d'affiliation. Méthodes pas à pas, à jour 2027.">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="/">Accueil</a> › Formations</p>
+    <h1>Nos formations</h1>
+    <p class="lead read">Des guides pratiques, en français, pour passer à l'action : chaque chapitre se termine par une mission concrète. Nous y mettons ce que nous appliquons nous-mêmes, sans promesse de revenus.</p>
+
+    <div class="fm-grid">
+      {guides.map((g) => (
+        <a class="fm-card" href={g.href}>
+          <img src={g.img} alt={g.title} width="1280" height="720" loading="lazy" />
+          <div class="fm-body">
+            <span class="fm-badge">{g.badge}</span>
+            <h2>{g.title}</h2>
+            <p>{g.text}</p>
+            <p class="fm-meta">{g.meta}</p>
+            <p class="fm-price">{g.prix} <span>Découvrir →</span></p>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <div class="note read">
+      <p>🎁 <strong>Pas encore prêt ?</strong> Commencez par notre guide gratuit : les 7 erreurs qui bloquent la monétisation d'une chaîne YouTube sans visage en 2027.</p>
+      <p><a class="btn" href="https://outilpedia.gumroad.com/l/guide-gratuit-youtube-2027" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
+    </div>
+    <p class="read fm-small">Paiement sécurisé par Gumroad (carte ou PayPal), téléchargement immédiat, satisfait ou remboursé 30 jours.</p>
+  </div>
+</Base>
+
+<style>
+  .fm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 28px 0 36px; }
+  .fm-card { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; text-decoration: none; color: var(--ink); display: flex; flex-direction: column; transition: transform .15s, box-shadow .15s; }
+  .fm-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-up); }
+  .fm-card img { width: 100%; height: auto; display: block; }
+  .fm-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .fm-badge { align-self: flex-start; background: var(--bg-soft); color: var(--accent); font-weight: 800; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; }
+  .fm-body h2 { font-size: 21px; line-height: 1.25; margin: 12px 0 8px; }
+  .fm-body p { margin: 0 0 10px; color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
+  .fm-meta { font-size: 13px !important; font-weight: 600; }
+  .fm-price { margin-top: auto !important; font-size: 24px !important; font-weight: 800; color: var(--coral) !important; display: flex; justify-content: space-between; align-items: baseline; }
+  .fm-price span { font-size: 15px; color: var(--ink); }
+  .fm-small { font-size: 14px; color: var(--ink-soft); }
+  @media (max-width: 960px) { .fm-grid { grid-template-columns: 1fr; max-width: 560px; } }
+</style>

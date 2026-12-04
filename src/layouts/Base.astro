@@ -42,6 +42,7 @@ const path = Astro.url.pathname;
           {CATEGORIES.map((c) => (
             <a href={`/categorie/${c.slug}/`} aria-current={path.startsWith(`/categorie/${c.slug}`) ? 'page' : undefined}>{c.name}</a>
           ))}
+          <a class="nav-formations" href="/formations/" aria-current={path.startsWith('/formation') ? 'page' : undefined}>📘 Formations</a>
           <a class="nav-cta" href="/boite-a-outils/" aria-current={path.startsWith('/boite-a-outils') ? 'page' : undefined}>🧰 Boîte à outils</a>
         </nav>
       </div>

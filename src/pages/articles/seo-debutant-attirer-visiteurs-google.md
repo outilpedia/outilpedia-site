@@ -115,6 +115,11 @@ Un **essai gratuit** permet de tester les offres payantes avant de s'engager.
 6. **Analysez les résultats chaque mois** et améliorez les pages qui approchent de la première page.
 7. **Passez à un outil comme Semrush** quand le SEO devient un levier important de votre activité.
 
+<div class="note">
+<p>📘 <strong>Vous voulez créer votre propre site d'affiliation ?</strong> Notre guide pas à pas : produits à 50 € par client, site à petit prix, articles qui convertissent et trafic sans publicité. 31 pages, modèles d'articles et plan sur 90 jours.</p>
+<p><a class="btn" href="/formation-site-affiliation/">Découvrir le guide (39 €) →</a></p>
+</div>
+
 ## Notre verdict
 
 Le SEO n'a rien de magique : c'est **choisir les bons sujets, écrire le meilleur contenu possible et être patient**. Les outils gratuits suffisent pour démarrer. Quand votre site commence à décoller et que chaque visiteur compte, un outil professionnel comme Semrush fait gagner un temps considérable dans le choix des sujets et l'analyse des concurrents.

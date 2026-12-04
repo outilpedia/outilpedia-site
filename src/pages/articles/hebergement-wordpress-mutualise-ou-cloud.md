@@ -86,6 +86,11 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 - **Vous lancez une boutique WooCommerce :** partez directement sur du cloud géré, la vitesse de chargement influence directement les ventes.
 - **Vous ne voulez pas du tout gérer d'hébergement :** regardez plutôt un créateur de site tout compris, comparé dans notre guide [des meilleurs créateurs de sites](/articles/meilleur-createur-site-internet/).
 
+<div class="note">
+<p>📘 <strong>Vous voulez créer votre propre site d'affiliation ?</strong> Notre guide pas à pas : produits à 50 € par client, site à petit prix, articles qui convertissent et trafic sans publicité. 31 pages, modèles d'articles et plan sur 90 jours.</p>
+<p><a class="btn" href="/formation-site-affiliation/">Découvrir le guide (39 €) →</a></p>
+</div>
+
 ## Les 4 vérifications avant de payer un hébergeur
 
 1. **Le prix au renouvellement**, pas seulement le prix promotionnel de la première période.

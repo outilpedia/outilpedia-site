@@ -46,6 +46,8 @@ img { max-width: 100%; height: auto; }
 .nav a { color: var(--ink-soft); text-decoration: none; padding: 6px 12px; border-radius: 999px; transition: background .15s, color .15s; }
 .nav a:hover, .nav a[aria-current='page'] { background: var(--bg-soft); color: var(--ink); }
 .nav .nav-cta { background: var(--ink); color: #fff; }
+.nav .nav-formations { background: #fff0e6; color: var(--coral); }
+.nav .nav-formations:hover, .nav .nav-formations[aria-current='page'] { background: var(--coral); color: #fff; }
 .nav .nav-cta:hover, .nav .nav-cta[aria-current='page'] { background: var(--coral); color: #fff; }
 
 /* Boutons */
