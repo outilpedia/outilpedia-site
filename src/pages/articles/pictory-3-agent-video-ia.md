@@ -64,6 +64,11 @@ C'est intéressant si vous écrivez déjà vos scripts avec une IA : tout se pas
 
 Pictory a annoncé son lancement du 4 décembre sous le nom « Pictory 3 avec Max Mode », avec la possibilité de créer une vidéo à partir d'un lien, d'un document ou d'une simple consigne, puis de l'affiner scène par scène. Au moment où nous écrivons, **Pictory n'a pas encore publié le détail de ce mode** (ce qu'il change exactement, ni sur quelles offres il est disponible). Nous mettrons cet article à jour dès que l'information sera officielle.
 
+<figure class="video">
+<div class="video-frame" data-yt="Sgvk437ojcg"><a class="video-play" href="https://www.youtube.com/watch?v=Sgvk437ojcg" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)"><img src="https://i.ytimg.com/vi/Sgvk437ojcg/hqdefault.jpg" alt="Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)</figcaption>
+</figure>
+
 ## Comment créer une vidéo avec Pictory 3, en 7 étapes
 
 1. **Décrivez la vidéo** et ajoutez vos sources (script, lien, document…).

@@ -26,8 +26,8 @@ Vous voulez lancer un site **WordPress** (blog, site d'affiliation, boutique Woo
 - **Cloud géré** : vous avez votre propre petit serveur dans le cloud (DigitalOcean, Vultr, Google Cloud…), et un service s'occupe de la partie technique pour vous. C'est un appartement à vous, avec un concierge.
 
 <div class="note">
-<p>🎁 <strong>Guide gratuit :</strong> les 12 programmes d'affiliation qui rapportent 50 € ou plus par client, avec la formule pour calculer ce que rapporte un programme. PDF envoyé par e-mail.</p>
-<p><a class="btn" href="https://outilpedia.gumroad.com/l/programmes-affiliation-50-euros" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
+<p>🎁 <strong>Guide gratuit :</strong> la check-list sécurité WordPress en 25 points, pour un site qui ne se fait pas pirater, avec les 5 erreurs à éviter.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/check-list-securite-wordpress" target="_blank" rel="noopener">Recevoir la check-list gratuite →</a></p>
 </div>
 
 ## Tableau comparatif
@@ -90,11 +90,6 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 - **Votre site commence à recevoir du trafic, ou vous gérez plusieurs sites :** le cloud géré devient plus rentable et plus rapide.
 - **Vous lancez une boutique WooCommerce :** partez directement sur du cloud géré, la vitesse de chargement influence directement les ventes.
 - **Vous ne voulez pas du tout gérer d'hébergement :** regardez plutôt un créateur de site tout compris, comparé dans notre guide [des meilleurs créateurs de sites](/articles/meilleur-createur-site-internet/).
-
-<div class="note">
-<p>📘 <strong>Vous voulez créer votre propre site d'affiliation ?</strong> Notre guide pas à pas : produits à 50 € par client, site à petit prix, articles qui convertissent et trafic sans publicité. 31 pages, modèles d'articles et plan sur 90 jours.</p>
-<p><a class="btn" href="/formation-site-affiliation/">Découvrir le guide (39 €) →</a></p>
-</div>
 
 ## Les 4 vérifications avant de payer un hébergeur
 

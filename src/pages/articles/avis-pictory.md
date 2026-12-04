@@ -29,6 +29,11 @@ draft: false
 
 <p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
 
+<figure class="video">
+<div class="video-frame" data-yt="Sgvk437ojcg"><a class="video-play" href="https://www.youtube.com/watch?v=Sgvk437ojcg" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)"><img src="https://i.ytimg.com/vi/Sgvk437ojcg/hqdefault.jpg" alt="Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)</figcaption>
+</figure>
+
 ## Comment fonctionne Pictory ?
 
 1. **Vous collez votre script** (ou une URL d'article, ou une présentation).

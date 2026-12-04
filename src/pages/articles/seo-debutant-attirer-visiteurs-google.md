@@ -23,8 +23,8 @@ Pour simplifier, Google cherche la page qui répond **le mieux** à la question 
 Tout le travail SEO consiste à améliorer ces trois points.
 
 <div class="note">
-<p>🎁 <strong>Guide gratuit :</strong> les 12 programmes d'affiliation qui rapportent 50 € ou plus par client, avec la formule pour calculer ce que rapporte un programme. PDF envoyé par e-mail.</p>
-<p><a class="btn" href="https://outilpedia.gumroad.com/l/programmes-affiliation-50-euros" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
+<p>🎁 <strong>Guide gratuit :</strong> la check-list SEO d'une page en 20 points, à vérifier avant chaque publication, avec les 5 erreurs qui empêchent une page d'être trouvée.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/check-list-seo-page" target="_blank" rel="noopener">Recevoir la check-list gratuite →</a></p>
 </div>
 
 ## Étape 1 : trouver les bons mots-clés
@@ -119,11 +119,6 @@ Un **essai gratuit** permet de tester les offres payantes avant de s'engager.
 5. **Partagez chaque article** sur vos réseaux et, si possible, en vidéo sur YouTube.
 6. **Analysez les résultats chaque mois** et améliorez les pages qui approchent de la première page.
 7. **Passez à un outil comme Semrush** quand le SEO devient un levier important de votre activité.
-
-<div class="note">
-<p>📘 <strong>Vous voulez créer votre propre site d'affiliation ?</strong> Notre guide pas à pas : produits à 50 € par client, site à petit prix, articles qui convertissent et trafic sans publicité. 31 pages, modèles d'articles et plan sur 90 jours.</p>
-<p><a class="btn" href="/formation-site-affiliation/">Découvrir le guide (39 €) →</a></p>
-</div>
 
 
 <div class="note">

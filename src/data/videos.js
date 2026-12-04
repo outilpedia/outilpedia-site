@@ -1,6 +1,7 @@
 // Vidéos de la chaîne YouTube Outilpedia, de la plus récente à la plus ancienne.
 // Pour en ajouter une : copier une ligne, mettre l'identifiant YouTube, le titre et l'article associé.
 export const VIDEOS = [
+  { id: 'Sgvk437ojcg', title: 'Transformer un texte en vidéo YouTube en 10 minutes avec Pictory', article: '/articles/tutoriel-pictory-texte-en-video/' },
   { id: '1LYv-WURBrY', title: 'Créer un site WordPress ultra rapide en 15 minutes', article: '/articles/avis-cloudways/' },
   { id: 'iT6TH-J9NBE', title: 'Créer une voix off IA indétectable en français', article: '/articles/tutoriel-voix-off-elevenlabs/' },
   { id: 'ptS0n3-gyUw', title: 'Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?', article: '/articles/systeme-io-ou-learnybox/' },
