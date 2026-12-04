@@ -91,6 +91,11 @@ Une formation ne se vend pas toute seule. Le circuit qui marche le mieux :
 
 Toutes ces étapes se font dans Systeme.io ou LearnyBox, sans autre outil.
 
+<div class="note">
+<p>📘 <strong>Notre guide complet pour passer à l'action.</strong> Sujet, validation, production, prix, tunnel Systeme.io gratuit, 5 modèles d'e-mails, page de vente et lancement en 7 jours : toute la méthode dans un guide PDF de 37 pages, avec un plan sur 30 jours.</p>
+<p><a class="btn" href="/formation-creer-vendre-formation-en-ligne/">Découvrir le guide (39 €) →</a></p>
+</div>
+
 ## Le budget pour démarrer
 
 | Poste | Option économique | Coût |

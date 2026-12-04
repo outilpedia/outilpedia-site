@@ -78,6 +78,11 @@ Kajabi est très complète (site, tunnels, e-mails, communauté, coaching, appli
 
 **Pour qui :** un formateur qui génère déjà plusieurs milliers d'euros par mois et veut tout centraliser. Pour démarrer, c'est beaucoup trop cher.
 
+<div class="note">
+<p>📘 <strong>Notre guide complet pour passer à l'action.</strong> Sujet, validation, production, prix, tunnel Systeme.io gratuit, 5 modèles d'e-mails, page de vente et lancement en 7 jours : toute la méthode dans un guide PDF de 37 pages, avec un plan sur 30 jours.</p>
+<p><a class="btn" href="/formation-creer-vendre-formation-en-ligne/">Découvrir le guide (39 €) →</a></p>
+</div>
+
 ## Alors, quelle plateforme choisir ?
 
 - **Vous débutez et vous vendez en français :** **Systeme.io**. Vous lancez votre première formation gratuitement, sans commission, et vous ne payez que lorsque vous grandissez.

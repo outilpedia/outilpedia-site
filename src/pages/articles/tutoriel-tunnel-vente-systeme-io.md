@@ -100,6 +100,11 @@ Avant de partager vos liens :
 
 Vous pouvez ensuite relier votre propre nom de domaine pour un rendu plus professionnel.
 
+<div class="note">
+<p>📘 <strong>Notre guide complet pour passer à l'action.</strong> Sujet, validation, production, prix, tunnel Systeme.io gratuit, 5 modèles d'e-mails, page de vente et lancement en 7 jours : toute la méthode dans un guide PDF de 37 pages, avec un plan sur 30 jours.</p>
+<p><a class="btn" href="/formation-creer-vendre-formation-en-ligne/">Découvrir le guide (39 €) →</a></p>
+</div>
+
 ## Les 5 erreurs à éviter
 
 1. **Un cadeau trop vague** : « ma newsletter » ne donne envie à personne ; « la checklist en 7 étapes », si.

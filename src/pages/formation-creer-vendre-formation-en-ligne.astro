@@ -1,0 +1,215 @@
+---
+import Base from '../layouts/Base.astro';
+
+// Page de vente de la formation n° 2. Achat via Gumroad (vendeur officiel = Gumroad, TVA gérée).
+const GUMROAD = 'https://outilpedia.gumroad.com/l/creer-vendre-formation-en-ligne';
+const PRIX = '39 €';
+
+const chapitres = [
+  ['1', 'Trouver un sujet de formation qui se vend'],
+  ['2', 'Valider votre idée avant de produire quoi que ce soit'],
+  ['3', 'Construire un programme clair et motivant'],
+  ['4', 'Produire vos leçons sans studio (et sans montrer votre visage)'],
+  ['5', 'Fixer le bon prix'],
+  ['6', 'Mettre en place Systeme.io gratuitement'],
+  ['7', 'La page de capture et le cadeau gratuit'],
+  ['8', "La séquence d'e-mails qui vend pour vous"],
+  ['9', 'Écrire une page de vente qui convertit'],
+  ['10', 'Attirer vos premiers visiteurs sans publicité'],
+  ['11', 'Votre lancement en 7 jours'],
+  ['12', 'Les règles à respecter : paiements, TVA, mentions légales'],
+];
+
+const faq = [
+  ["Je n'ai jamais vendu en ligne, est-ce pour moi ?", "Oui. Le guide part de zéro : pas besoin de liste d'e-mails, de site ou de budget publicitaire. Chaque chapitre se termine par une mission concrète, et la check-list finale vous permet de suivre votre avancement."],
+  ["Faut-il payer des outils ?", "Non pour démarrer. Toute la méthode est construite sur l'offre gratuite de Systeme.io (pages, e-mails, paiement, espace de formation, sans commission de Systeme.io sur vos ventes) et sur des logiciels gratuits. Le seul achat conseillé est un micro USB d'entrée de gamme (30 à 50 €)."],
+  ["Faut-il montrer son visage ?", "Non. Le chapitre 4 présente trois formats sans visage : écran et voix, diapositives commentées, gestes filmés. Vous pouvez même utiliser une voix de synthèse si vous ne voulez pas utiliser la vôtre."],
+  ["Combien vais-je gagner ?", "Personne ne peut le garantir, et nous ne le ferons pas. Le guide vous donne une méthode, des modèles et un plan d'action ; les résultats dépendent de votre sujet, de votre travail et de votre régularité."],
+  ["Le guide parle-t-il de la TVA et des aspects légaux ?", "Oui, le chapitre 12 donne les grandes règles à connaître avant de vendre (statut, TVA sur les services numériques, droit de rétractation, mentions légales, e-mails). Ce sont des repères généraux, pas un conseil juridique : le guide vous indique quand consulter un professionnel."],
+  ["Comment je reçois le guide ?", "Immédiatement après le paiement, par e-mail et sur la page de confirmation : vous téléchargez le PDF de 37 pages, lisible sur ordinateur, tablette et téléphone."],
+  ["Et si le guide ne me convient pas ?", "Vous bénéficiez d'une garantie « satisfait ou remboursé » de 30 jours. Écrivez-nous à contact@outilpedia.com."],
+];
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: 'Créer et vendre sa première formation en ligne, sans budget — Guide 2027',
+    description: "Guide PDF de 37 pages pour créer et vendre sa première formation en ligne : sujet, validation, production, prix, tunnel Systeme.io gratuit, e-mails, page de vente, lancement.",
+    image: 'https://outilpedia.com/img/formation2/couverture.webp',
+    brand: { '@type': 'Brand', name: 'Outilpedia' },
+    offers: { '@type': 'Offer', price: '39.00', priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: 'https://outilpedia.com/formation-creer-vendre-formation-en-ligne/' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  },
+];
+---
+<Base
+  title="Créer et vendre sa formation en ligne, sans budget (Guide)"
+  description="La méthode pas à pas pour créer et vendre votre première formation en ligne : sujet, production, tunnel Systeme.io gratuit, e-mails, page de vente. Guide PDF."
+  image="/img/formation2/couverture.webp"
+  type="product"
+  jsonld={jsonld}
+>
+  <section class="fp-hero">
+    <div class="wrap fp-hero-grid">
+      <div>
+        <span class="fp-badge">Nouveau · Édition 2027</span>
+        <h1>Créer et vendre sa <em>première formation en ligne</em>, sans budget</h1>
+        <p class="fp-lead">Vous savez faire quelque chose que d'autres veulent apprendre ? Ce guide vous montre comment en faire une formation, la mettre en vente et trouver vos premiers clients, avec des <strong>outils gratuits</strong>.</p>
+        <ul class="fp-ticks">
+          <li><strong>37 pages</strong>, 12 chapitres, en français</li>
+          <li><strong>5 modèles d'e-mails</strong> et un modèle de page de vente à copier</li>
+          <li><strong>15 prompts IA</strong>, check-list et <strong>plan sur 30 jours</strong></li>
+        </ul>
+        <div class="fp-buy">
+          <a class="btn btn-big gumroad-button" href={GUMROAD} data-gumroad-overlay-checkout="true">Obtenir le guide · {PRIX}</a>
+          <span class="fp-small">PDF téléchargeable immédiatement · Satisfait ou remboursé 30 jours</span>
+        </div>
+      </div>
+      <div class="fp-book">
+        <img src="/img/formation2/guide-a4.webp" alt="Couverture du guide « Créer et vendre sa première formation en ligne, sans budget »" width="600" height="849" />
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap fp-section fp-read">
+    <h2>Pourquoi la plupart des formations ne se vendent jamais</h2>
+    <p>Ce n'est presque jamais une question de talent. Les formations qui ne se vendent pas échouent pour les mêmes trois raisons : <strong>un sujet trop vague</strong>, une production qui traîne pendant des mois, et <strong>personne pour acheter</strong> le jour de la sortie.</p>
+    <p>Ce guide prend le problème dans le bon ordre. On vérifie d'abord que des gens veulent votre formation, on produit ensuite le strict nécessaire, puis on construit le système qui la vend chaque jour : une page de capture, des e-mails automatiques et une page de vente.</p>
+    <p>Tout est construit sur l'offre gratuite de <strong>Systeme.io</strong>, l'outil que nous utilisons nous-mêmes. Il demande une vraie prise en main : le guide vous indique exactement quoi régler, dans quel ordre, et ce que vous pouvez ignorer. <a href="/articles/creer-vendre-formation-en-ligne/">Lire notre article gratuit sur le sujet</a>.</p>
+    <div class="fp-stats">
+      <div><b>0 €</b>d'outils pour démarrer : pages, e-mails, paiement et espace élève</div>
+      <div><b>12</b>chapitres, chacun avec une mission concrète</div>
+      <div><b>30 jours</b>pour passer de l'idée au lancement, semaine par semaine</div>
+    </div>
+  </section>
+
+  <section class="fp-band">
+    <div class="wrap fp-section">
+      <h2>Ce que vous allez apprendre</h2>
+      <ol class="fp-chapters">
+        {chapitres.map(([n, t]) => <li><span>{n}</span>{t}</li>)}
+      </ol>
+      <p class="fp-small">Plus 3 annexes : 15 prompts IA prêts à l'emploi, les modèles à copier (page de vente, e-mails, plan de leçon), la check-list complète et le plan sur 30 jours.</p>
+    </div>
+  </section>
+
+  <section class="wrap fp-section">
+    <h2>Un aperçu du guide</h2>
+    <div class="fp-pages">
+      <figure><img src="/img/formation2/page-sujet.webp" alt="Page du guide : trouver un sujet de formation qui se vend" loading="lazy" width="744" height="1053" /><figcaption>La formule pour un sujet qui se vend</figcaption></figure>
+      <figure><img src="/img/formation2/page-emails.webp" alt="Page du guide : les modèles d'e-mails de la séquence de vente" loading="lazy" width="744" height="1053" /><figcaption>5 e-mails prêts à adapter</figcaption></figure>
+      <figure><img src="/img/formation2/page-prompts.webp" alt="Page du guide : 15 prompts IA prêts à l'emploi" loading="lazy" width="744" height="1053" /><figcaption>15 prompts IA prêts à copier</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap fp-section fp-read">
+    <h2>Pour qui est ce guide ?</h2>
+    <div class="fp-two">
+      <div class="fp-yes">
+        <h3>✅ Pour vous si…</h3>
+        <ul>
+          <li>vous avez un métier, une passion ou une compétence que vous pourriez enseigner ;</li>
+          <li>vous partez de zéro : pas de liste d'e-mails, pas de site, pas de budget publicitaire ;</li>
+          <li>vous voulez une méthode concrète avec des modèles à recopier ;</li>
+          <li>vous préférez ne pas montrer votre visage (c'est possible).</li>
+        </ul>
+      </div>
+      <div class="fp-no">
+        <h3>❌ Pas pour vous si…</h3>
+        <ul>
+          <li>vous cherchez à gagner de l'argent sans travail ni régularité ;</li>
+          <li>vous vendez déjà des formations avec succès et cherchez des techniques avancées ;</li>
+          <li>vous attendez une promesse de revenus : personne ne peut honnêtement vous en faire.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="fp-offer" id="acheter">
+    <div class="wrap fp-offer-grid">
+      <img src="/img/formation2/couverture.webp" alt="Le guide PDF Créer et vendre sa première formation en ligne, sans budget" loading="lazy" width="1280" height="720" />
+      <div>
+        <h2>Le guide complet, de l'idée au lancement</h2>
+        <ul class="fp-ticks">
+          <li>Guide PDF de 37 pages, 12 chapitres</li>
+          <li>5 modèles d'e-mails de vente à adapter</li>
+          <li>Modèle de page de vente en 10 blocs</li>
+          <li>15 prompts IA prêts à copier</li>
+          <li>Check-list complète et plan sur 30 jours</li>
+        </ul>
+        <p class="fp-price">{PRIX} <span>paiement unique</span></p>
+        <a class="btn btn-big gumroad-button" href={GUMROAD} data-gumroad-overlay-checkout="true">Obtenir le guide maintenant</a>
+        <p class="fp-small">Paiement sécurisé par Gumroad (carte ou PayPal) · Téléchargement immédiat · Satisfait ou remboursé 30 jours</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap fp-section fp-read">
+    <h2>Questions fréquentes</h2>
+    {faq.map(([q, a]) => (
+      <details class="fp-faq"><summary>{q}</summary><p>{a}</p></details>
+    ))}
+    <p class="fp-small">Informations vérifiées en décembre 2026. Ce guide n'est ni affilié ni approuvé par Systeme.io. Certains liens du guide sont des liens partenaires : <a href="/mention-affiliation/">en savoir plus</a>.</p>
+  </section>
+
+  <script src="https://gumroad.com/js/gumroad.js" is:inline defer></script>
+</Base>
+
+<style>
+  .fp-hero { background: radial-gradient(circle at 85% 20%, #ffe0c2 0, transparent 45%), radial-gradient(circle at 5% 90%, #d9f2ec 0, transparent 40%), var(--bg-soft); padding: 56px 0 64px; }
+  .fp-hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .fp-hero-grid > * { min-width: 0; }
+  .fp-badge { display: inline-block; background: var(--sun); color: var(--ink); font-weight: 800; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; }
+  .fp-hero h1 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -0.035em; font-weight: 800; margin: 16px 0 16px; }
+  .fp-hero h1 em { font-style: normal; color: var(--coral); }
+  .fp-lead { font-size: 19px; color: var(--ink-soft); margin: 0 0 18px; }
+  .fp-ticks { list-style: none; padding: 0; margin: 0 0 24px; }
+  .fp-ticks li { position: relative; padding-left: 30px; margin: 8px 0; font-size: 17px; }
+  .fp-ticks li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .fp-buy { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .fp-small { font-size: 14px; color: var(--ink-soft); }
+  .fp-book img { display: block; width: 100%; max-width: 420px; margin: 0 auto; border-radius: 10px; box-shadow: 0 30px 60px rgba(29, 33, 48, .35); transform: rotate(2.5deg); }
+  .fp-section { padding: 56px 20px; }
+  .fp-read { max-width: var(--read); }
+  .fp-section h2 { font-size: clamp(26px, 3.2vw, 34px); line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 18px; }
+  .fp-section p { font-size: 17px; line-height: 1.7; }
+  .fp-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 26px; }
+  .fp-stats div { background: var(--ink); color: #dfe2ec; border-radius: var(--radius); padding: 18px; font-size: 14px; line-height: 1.45; }
+  .fp-stats b { display: block; color: var(--sun); font-size: 30px; line-height: 1.1; margin-bottom: 4px; }
+  .fp-band { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .fp-chapters { list-style: none; padding: 0; margin: 0 0 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 26px; }
+  .fp-chapters li { display: flex; gap: 12px; align-items: baseline; font-weight: 600; font-size: 16px; line-height: 1.4; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .fp-chapters span { flex: 0 0 30px; height: 30px; border-radius: 50%; background: var(--coral); color: #fff; font-weight: 800; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; }
+  .fp-pages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .fp-pages figure { margin: 0; }
+  .fp-pages img { width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: var(--shadow-up); border: 1px solid var(--line); }
+  .fp-pages figcaption { font-size: 14px; color: var(--ink-soft); text-align: center; margin-top: 10px; font-weight: 600; }
+  .fp-two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .fp-yes, .fp-no { background: #fff; border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+  .fp-yes { border-top: 5px solid var(--accent); } .fp-no { border-top: 5px solid var(--coral); }
+  .fp-two h3 { margin: 0 0 8px; font-size: 18px; }
+  .fp-two ul { margin: 0; padding-left: 18px; } .fp-two li { margin: 6px 0; line-height: 1.5; }
+  .fp-offer { background: var(--ink); color: #fff; padding: 64px 0; }
+  .fp-offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  .fp-offer-grid > * { min-width: 0; }
+  .fp-offer img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 24px 50px rgba(0, 0, 0, .45); }
+  .fp-offer h2 { font-size: 32px; margin: 0 0 14px; }
+  .fp-offer .fp-ticks li { font-size: 16px; }
+  .fp-offer .fp-small { color: #b9bdcc; }
+  .fp-price { font-size: 44px; font-weight: 800; margin: 6px 0 16px; color: var(--sun); }
+  .fp-price span { font-size: 15px; font-weight: 600; color: #b9bdcc; margin-left: 8px; }
+  .fp-faq { background: #fff; border-radius: 14px; box-shadow: var(--shadow); margin: 10px 0; padding: 0 20px; }
+  .fp-faq summary { cursor: pointer; font-weight: 700; padding: 16px 0; font-size: 17px; }
+  .fp-faq p { margin: 0 0 16px; color: var(--ink-soft); font-size: 16px; }
+  @media (max-width: 860px) {
+    .fp-hero-grid, .fp-offer-grid, .fp-two, .fp-chapters { grid-template-columns: 1fr; }
+    .fp-book { order: -1; } .fp-book img { max-width: 260px; }
+    .fp-stats, .fp-pages { grid-template-columns: 1fr; }
+    .fp-pages figure:nth-child(n+2) { display: none; }
+  }
+</style>

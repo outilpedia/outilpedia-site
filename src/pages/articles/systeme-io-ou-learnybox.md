@@ -82,6 +82,11 @@ LearnyBox se positionne sur la **formation en ligne haut de gamme** : académie 
 
 <p><a class="btn" href="https://learnybox.com/aff/redaction-outilpedia/" rel="sponsored nofollow" target="_blank">Essayer LearnyBox gratuitement →</a></p>
 
+<div class="note">
+<p>📘 <strong>Notre guide complet pour passer à l'action.</strong> Sujet, validation, production, prix, tunnel Systeme.io gratuit, 5 modèles d'e-mails, page de vente et lancement en 7 jours : toute la méthode dans un guide PDF de 37 pages, avec un plan sur 30 jours.</p>
+<p><a class="btn" href="/formation-creer-vendre-formation-en-ligne/">Découvrir le guide (39 €) →</a></p>
+</div>
+
 ## Alors, lequel choisir ?
 
 - **Vous débutez, avec peu ou pas de budget :** Systeme.io, sans hésiter. Vous démarrez gratuitement et vous ne payez que lorsque vous grandissez.
