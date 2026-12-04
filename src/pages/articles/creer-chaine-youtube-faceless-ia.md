@@ -27,6 +27,11 @@ Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode compl
 <figcaption>En vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise</figcaption>
 </figure>
 
+<figure class="video">
+<div class="video-frame" data-yt="Sgvk437ojcg"><a class="video-play" href="https://www.youtube.com/watch?v=Sgvk437ojcg" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)"><img src="https://i.ytimg.com/vi/Sgvk437ojcg/hqdefault.jpg" alt="Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)</figcaption>
+</figure>
+
 ## En bref : le kit d'une chaîne sans visage
 
 | Étape | Outil | Notre avis en une phrase | Prix de départ |

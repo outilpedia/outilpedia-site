@@ -22,6 +22,11 @@ draft: false
 
 On utilise Pictory au quotidien pour nos vidéos. InVideo AI, on l'a étudié en détail à partir de sa documentation et de ses offres officielles ; un test complet en production arrive sur Outilpedia. On vous le précise pour que vous sachiez d'où vient chaque avis.
 
+<figure class="video">
+<div class="video-frame" data-yt="Sgvk437ojcg"><a class="video-play" href="https://www.youtube.com/watch?v=Sgvk437ojcg" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)"><img src="https://i.ytimg.com/vi/Sgvk437ojcg/hqdefault.jpg" alt="Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)</figcaption>
+</figure>
+
 ## La différence en une phrase
 
 - **Pictory part de VOTRE texte** : vous écrivez le script, l'outil le met en images, scène par scène.
