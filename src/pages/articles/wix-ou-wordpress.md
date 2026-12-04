@@ -107,6 +107,7 @@ Si vous hésitez encore, posez-vous une seule question : **voulez-vous louer ou 
 
 ## À lire aussi
 
+- [Les meilleures extensions WordPress en 2027 : les 9 indispensables](/articles/meilleures-extensions-wordpress/)
 - [Quel est le meilleur créateur de site internet ?](/articles/meilleur-createur-site-internet/)
 - [Avis Cloudways : l'hébergement cloud géré pour WordPress](/articles/avis-cloudways/)
 - [SEO pour débutant : attirer des visiteurs depuis Google](/articles/seo-debutant-attirer-visiteurs-google/)

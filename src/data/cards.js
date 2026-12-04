@@ -8,6 +8,7 @@ export const CARD_LABELS = {
   'avis-invideo-ai': ['Avis', 'InVideo AI'],
   'avis-pictory': ['Avis', 'Pictory'],
   'pictory-3-agent-video-ia': ['Nouveauté', 'Pictory 3'],
+  'meilleures-extensions-wordpress': ['Top 2027', 'Extensions WordPress'],
   'avis-systeme-io': ['Avis', 'Systeme.io'],
   'avis-vidiq': ['Avis', 'vidIQ'],
   'creer-chaine-youtube-faceless-ia': ['Guide', 'Chaîne YouTube sans visage'],
