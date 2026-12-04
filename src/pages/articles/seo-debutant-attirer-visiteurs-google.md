@@ -136,3 +136,7 @@ Le SEO n'a rien de magique : c'est **choisir les bons sujets, écrire le meilleu
 - [Wix, Hostinger ou Systeme.io : quel outil pour créer son site ?](/articles/meilleur-createur-site-internet/)
 - [Créer une chaîne YouTube sans montrer son visage](/articles/creer-chaine-youtube-faceless-ia/) : YouTube fonctionne aussi comme un moteur de recherche.
 - [Avis vidIQ](/articles/avis-vidiq/) : le SEO appliqué à YouTube.
+
+## À lire aussi
+
+- [Google Search Console pour débutants : le guide pas à pas](/articles/google-search-console-debutant/)

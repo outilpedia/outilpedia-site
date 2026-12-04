@@ -134,3 +134,4 @@ Et si votre site reste lent malgré tout, regardez du côté de l'hébergement :
 - [Serveur cloud dédié ou mutualisé pour WordPress](/articles/serveur-cloud-wordpress/)
 - [Wix ou WordPress : lequel choisir pour créer son site ?](/articles/wix-ou-wordpress/)
 - [SEO pour débutants : attirer des visiteurs depuis Google](/articles/seo-debutant-attirer-visiteurs-google/)
+- [Google Search Console pour débutants](/articles/google-search-console-debutant/)

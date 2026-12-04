@@ -23,6 +23,7 @@ export const CARD_LABELS = {
   'monetisation-youtube-2027': ['Guide', 'Monétisation YouTube 2027'],
   'nordvpn-ou-nordpass': ['Comparatif', 'NordVPN vs NordPass'],
   'seo-debutant-attirer-visiteurs-google': ['Guide', 'SEO débutant'],
+  'google-search-console-debutant': ['Guide', 'Search Console'],
   'serveur-cloud-wordpress': ['Comparatif', 'Serveurs cloud WordPress'],
   'shopify-ou-wix-boutique-en-ligne': ['Comparatif', 'Shopify vs Wix'],
   'systeme-io-ou-learnybox': ['Comparatif', 'Systeme.io vs LearnyBox'],
