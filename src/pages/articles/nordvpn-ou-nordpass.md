@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "NordVPN ou NordPass : lequel choisir pour protéger vos comptes en ligne ?"
-seoTitle: "NordVPN ou NordPass : lequel choisir (ou les deux) ?"
-description: "NordVPN protège vos connexions, NordPass vos mots de passe. Différences, prix, et la formule qui réunit les deux pour moins cher."
+seoTitle: "NordVPN ou NordPass : différences, prix et pack (2027)"
+description: "NordVPN et NordPass : l'un protège vos connexions, l'autre vos mots de passe. Différences, prix 2027 et le pack qui réunit les deux pour moins cher."
 category: securite-et-outils-pratiques
 date: 2026-11-26
 updated: 2026-12-03

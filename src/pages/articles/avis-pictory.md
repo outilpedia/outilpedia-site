@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Avis Pictory : notre test après des dizaines de vidéos (2026)"
-seoTitle: "Avis Pictory 2026 : notre test après des dizaines de vidéos"
-description: "Notre avis sur Pictory après usage réel : du script à la vidéo, banque d'images, voix, prix 2026, points forts et défauts."
+seoTitle: "Avis Pictory 2027 : notre test après des dizaines de vidéos"
+description: "Notre avis sur Pictory après des dizaines de vidéos : du script à la vidéo, voix, banque d'images, prix réels, points forts et défauts. Vaut-il le coup ?"
 category: video-et-ia
 date: 2026-11-24
 draft: false

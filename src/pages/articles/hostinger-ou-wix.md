@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Hostinger ou Wix : lequel choisir pour créer son site en 2026 ?"
-seoTitle: "Hostinger ou Wix : lequel choisir en 2026 ?"
-description: "Hostinger ou Wix ? Prix réels, facilité, liberté, référencement et renouvellement : le comparatif honnête pour choisir selon votre projet."
+seoTitle: "Hostinger ou Wix : lequel choisir en 2027 ? Vrais prix"
+description: "Hostinger ou Wix ? Prix au renouvellement, facilité, référencement, liberté : notre comparatif honnête pour choisir selon votre projet en 2027."
 category: creer-son-site
 date: 2026-12-01
 draft: false
