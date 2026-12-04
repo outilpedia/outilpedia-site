@@ -15,6 +15,8 @@ draft: false
 <p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
 </div>
 
+**Nouveau :** Pictory passe à la version 3, avec un agent vidéo IA. Voir [Pictory 3 : nouveautés et avis](/articles/pictory-3-agent-video-ia/).
+
 ## Notre avis en bref
 
 | | |

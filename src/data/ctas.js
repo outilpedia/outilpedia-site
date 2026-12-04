@@ -16,6 +16,7 @@ export const ARTICLE_TOOL = {
   'avis-elevenlabs': 'elevenlabs',
   'avis-invideo-ai': 'pictory',
   'avis-pictory': 'pictory',
+  'pictory-3-agent-video-ia': 'pictory',
   'avis-systeme-io': 'systeme',
   'avis-vidiq': 'vidiq',
   'creer-chaine-youtube-faceless-ia': 'pictory',
