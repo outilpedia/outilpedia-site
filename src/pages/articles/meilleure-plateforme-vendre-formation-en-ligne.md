@@ -26,6 +26,11 @@ Avant de regarder les noms, posez-vous 4 questions :
 3. **Est-elle en français ?** Pour vous, mais surtout pour vos élèves : pages de vente, e-mails, espace de formation.
 4. **A-t-elle ce qu'il faut pour vendre, pas seulement pour héberger ?** Pages de vente, e-mails automatiques, codes promo, paiement en plusieurs fois.
 
+<div class="note">
+<p>🎁 <strong>Guide gratuit :</strong> la check-list de 30 points pour lancer votre formation en ligne, de l'idée à la première vente, et les 5 erreurs qui font échouer la plupart des formations. PDF envoyé par e-mail.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/check-list-formation-en-ligne" target="_blank" rel="noopener">Recevoir la check-list gratuite →</a></p>
+</div>
+
 ## Le tableau comparatif
 
 | Plateforme | Offre gratuite | Premier prix payant | Commission sur vos ventes | En français | Idéal pour |

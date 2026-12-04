@@ -22,6 +22,11 @@ Pour simplifier, Google cherche la page qui répond **le mieux** à la question 
 
 Tout le travail SEO consiste à améliorer ces trois points.
 
+<div class="note">
+<p>🎁 <strong>Guide gratuit :</strong> les 12 programmes d'affiliation qui rapportent 50 € ou plus par client, avec la formule pour calculer ce que rapporte un programme. PDF envoyé par e-mail.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/programmes-affiliation-50-euros" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
+</div>
+
 ## Étape 1 : trouver les bons mots-clés
 
 Un **mot-clé**, c'est ce que les gens tapent dans Google : « créer un site gratuit », « meilleure voix off ia », « comment vendre une formation ». Avant d'écrire, il faut savoir :

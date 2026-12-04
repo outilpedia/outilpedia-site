@@ -30,6 +30,11 @@ Trois questions pour valider votre sujet :
 2. **Est-ce que des gens cherchent déjà ce sujet ?** Regardez YouTube, les forums, les groupes Facebook. Un outil comme <a href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">vidIQ</a> montre ce que les gens cherchent sur YouTube.
 3. **Est-ce que des formations similaires se vendent ?** C'est une bonne nouvelle : il y a un marché.
 
+<div class="note">
+<p>🎁 <strong>Guide gratuit :</strong> la check-list de 30 points pour lancer votre formation en ligne, de l'idée à la première vente, et les 5 erreurs qui font échouer la plupart des formations. PDF envoyé par e-mail.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/check-list-formation-en-ligne" target="_blank" rel="noopener">Recevoir la check-list gratuite →</a></p>
+</div>
+
 ## Étape 2 : valider avant de tout produire
 
 Erreur classique : passer trois mois à enregistrer une formation que personne n'achète. Validez d'abord :

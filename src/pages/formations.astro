@@ -28,9 +28,11 @@ const guides = [
       ))}
     </div>
 
-    <div class="note read">
-      <p>🎁 <strong>Pas encore prêt ?</strong> Commencez par notre guide gratuit : les 7 erreurs qui bloquent la monétisation d'une chaîne YouTube sans visage en 2027.</p>
-      <p><a class="btn" href="https://outilpedia.gumroad.com/l/guide-gratuit-youtube-2027" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
+    <h2 class="fm-h2">Pas encore prêt ? Commencez par un guide gratuit</h2>
+    <div class="fm-free">
+      <a href="https://outilpedia.gumroad.com/l/guide-gratuit-youtube-2027" target="_blank" rel="noopener"><b>🎁 YouTube sans visage</b>Les 7 erreurs qui bloquent la monétisation en 2027</a>
+      <a href="https://outilpedia.gumroad.com/l/check-list-formation-en-ligne" target="_blank" rel="noopener"><b>🎁 Formation en ligne</b>La check-list de 30 points pour lancer sa formation</a>
+      <a href="https://outilpedia.gumroad.com/l/programmes-affiliation-50-euros" target="_blank" rel="noopener"><b>🎁 Affiliation</b>Les 12 programmes qui rapportent 50 € ou plus par client</a>
     </div>
     <p class="read fm-small">Paiement sécurisé par Gumroad (carte ou PayPal), téléchargement immédiat, satisfait ou remboursé 30 jours.</p>
   </div>
@@ -48,6 +50,11 @@ const guides = [
   .fm-meta { font-size: 13px !important; font-weight: 600; }
   .fm-price { margin-top: auto !important; font-size: 24px !important; font-weight: 800; color: var(--coral) !important; display: flex; justify-content: space-between; align-items: baseline; }
   .fm-price span { font-size: 15px; color: var(--ink); }
+  .fm-h2 { font-size: 24px; margin: 8px 0 14px; }
+  .fm-free { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+  .fm-free a { background: #e8f4f2; border-left: 5px solid var(--accent); border-radius: 14px; padding: 16px 18px; text-decoration: none; color: var(--ink); font-size: 15px; line-height: 1.45; }
+  .fm-free a:hover { background: #d9efeb; }
+  .fm-free b { display: block; margin-bottom: 4px; color: var(--accent); }
   .fm-small { font-size: 14px; color: var(--ink-soft); }
-  @media (max-width: 960px) { .fm-grid { grid-template-columns: 1fr; max-width: 560px; } }
+  @media (max-width: 960px) { .fm-free { grid-template-columns: 1fr; } .fm-grid { grid-template-columns: 1fr; max-width: 560px; } }
 </style>

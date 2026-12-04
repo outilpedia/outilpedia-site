@@ -25,6 +25,11 @@ Vous voulez lancer un site **WordPress** (blog, site d'affiliation, boutique Woo
 - **Hébergement mutualisé** : votre site partage un serveur avec des centaines d'autres. C'est comme une colocation : pas cher, tout est prêt, mais si un voisin fait la fête, vous l'entendez.
 - **Cloud géré** : vous avez votre propre petit serveur dans le cloud (DigitalOcean, Vultr, Google Cloud…), et un service s'occupe de la partie technique pour vous. C'est un appartement à vous, avec un concierge.
 
+<div class="note">
+<p>🎁 <strong>Guide gratuit :</strong> les 12 programmes d'affiliation qui rapportent 50 € ou plus par client, avec la formule pour calculer ce que rapporte un programme. PDF envoyé par e-mail.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/programmes-affiliation-50-euros" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
+</div>
+
 ## Tableau comparatif
 
 | Critère | Mutualisé (ex. Hostinger) | Cloud géré (ex. Cloudways) |

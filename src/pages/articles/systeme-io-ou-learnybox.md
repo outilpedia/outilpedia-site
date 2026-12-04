@@ -22,6 +22,11 @@ Nous utilisons Systeme.io. LearnyBox, nous l'avons étudié en détail à partir
 - **Systeme.io** : le moins cher pour démarrer, avec une offre gratuite, idéal pour lancer son premier produit.
 - **LearnyBox** : plus complet et plus « pro » sur la formation, pensé pour les formateurs et organismes de formation qui veulent une académie soignée.
 
+<div class="note">
+<p>🎁 <strong>Guide gratuit :</strong> la check-list de 30 points pour lancer votre formation en ligne, de l'idée à la première vente, et les 5 erreurs qui font échouer la plupart des formations. PDF envoyé par e-mail.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/check-list-formation-en-ligne" target="_blank" rel="noopener">Recevoir la check-list gratuite →</a></p>
+</div>
+
 ## Tableau comparatif
 
 | Critère | Systeme.io | LearnyBox |
