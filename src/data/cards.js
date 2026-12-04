@@ -18,6 +18,7 @@ export const CARD_LABELS = {
   'meilleure-plateforme-vendre-formation-en-ligne': ['Top 2026', 'Plateformes de formation'],
   'meilleure-voix-off-ia': ['Top 2026', 'Voix off IA'],
   'meilleurs-outils-ia-video': ['Top 2026', 'Outils IA vidéo'],
+  'monetisation-youtube-2027': ['Guide', 'Monétisation YouTube 2027'],
   'nordvpn-ou-nordpass': ['Comparatif', 'NordVPN vs NordPass'],
   'seo-debutant-attirer-visiteurs-google': ['Guide', 'SEO débutant'],
   'serveur-cloud-wordpress': ['Comparatif', 'Serveurs cloud WordPress'],

@@ -26,6 +26,7 @@ export const ARTICLE_TOOL = {
   'meilleure-plateforme-vendre-formation-en-ligne': 'systeme',
   'meilleure-voix-off-ia': 'elevenlabs',
   'meilleurs-outils-ia-video': 'pictory',
+  'monetisation-youtube-2027': 'vidiq',
   'nordvpn-ou-nordpass': 'nordvpn',
   'serveur-cloud-wordpress': 'cloudways',
   'shopify-ou-wix-boutique-en-ligne': 'systeme',
