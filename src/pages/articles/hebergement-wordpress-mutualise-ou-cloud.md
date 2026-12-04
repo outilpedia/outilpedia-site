@@ -103,6 +103,12 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 3. **Le certificat SSL gratuit** (le petit cadenas dans le navigateur), indispensable aujourd'hui.
 4. **Le support** : disponible 24 h/24 et, si possible, en français.
 
+
+<div class="note">
+<p>📘 <strong>Vous voulez un site WordPress rapide et sécurisé, sans coder ?</strong> Notre guide pas à pas : hébergement sans piège, thème léger, extensions indispensables, vitesse, sécurité et sauvegardes. 23 pages, check-list et plan sur 14 jours.</p>
+<p><a class="btn" href="/formation-site-wordpress/">Découvrir le guide (29 €) →</a></p>
+</div>
+
 ## À lire aussi
 
 - [Avis Cloudways : l'hébergement cloud géré pour WordPress vaut-il son prix ?](/articles/avis-cloudways/)

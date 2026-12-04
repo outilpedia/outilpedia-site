@@ -103,6 +103,12 @@ Notre comparatif détaillé : [Hébergement WordPress : mutualisé ou cloud gér
 
 Posez-vous une seule question : **voulez-vous louer ou posséder votre site ?** Pour louer un site simple et ne jamais vous soucier de la technique, Wix est parfait. Pour posséder votre site, payer peu et le faire grandir, Hostinger avec WordPress est un excellent point de départ. Dans les deux cas, regardez le prix de renouvellement avant de vous engager.
 
+
+<div class="note">
+<p>📘 <strong>Vous voulez un site WordPress rapide et sécurisé, sans coder ?</strong> Notre guide pas à pas : hébergement sans piège, thème léger, extensions indispensables, vitesse, sécurité et sauvegardes. 23 pages, check-list et plan sur 14 jours.</p>
+<p><a class="btn" href="/formation-site-wordpress/">Découvrir le guide (29 €) →</a></p>
+</div>
+
 ## À lire aussi
 
 - [Wix ou WordPress : lequel choisir pour créer son site ?](/articles/wix-ou-wordpress/)

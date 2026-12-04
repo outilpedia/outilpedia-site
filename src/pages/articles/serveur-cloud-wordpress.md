@@ -101,6 +101,12 @@ La solution la plus simple pour profiter de l'infrastructure de Google sans la c
 
 Pour un site qui démarre, **le plus petit serveur suffit**. Chez un cloud géré, vous pouvez l'agrandir en quelques clics quand le trafic augmente, sans refaire votre site. Commencez petit, surveillez la vitesse de vos pages, et montez en gamme seulement si le site ralentit.
 
+
+<div class="note">
+<p>📘 <strong>Vous voulez un site WordPress rapide et sécurisé, sans coder ?</strong> Notre guide pas à pas : hébergement sans piège, thème léger, extensions indispensables, vitesse, sécurité et sauvegardes. 23 pages, check-list et plan sur 14 jours.</p>
+<p><a class="btn" href="/formation-site-wordpress/">Découvrir le guide (29 €) →</a></p>
+</div>
+
 ## Questions fréquentes
 
 **Quelle est la différence entre un serveur cloud et un hébergement mutualisé ?**

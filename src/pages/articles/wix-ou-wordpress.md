@@ -98,6 +98,12 @@ Notre comparatif détaillé : [Hébergement WordPress : mutualisé ou cloud gér
 
 Si vous hésitez encore, posez-vous une seule question : **voulez-vous louer ou posséder votre site ?** Pour louer un site simple et ne jamais vous soucier de technique, Wix est parfait. Pour construire un actif qui vous appartient et peut grandir, WordPress est le meilleur choix, à condition de le poser sur un bon hébergement.
 
+
+<div class="note">
+<p>📘 <strong>Vous voulez un site WordPress rapide et sécurisé, sans coder ?</strong> Notre guide pas à pas : hébergement sans piège, thème léger, extensions indispensables, vitesse, sécurité et sauvegardes. 23 pages, check-list et plan sur 14 jours.</p>
+<p><a class="btn" href="/formation-site-wordpress/">Découvrir le guide (29 €) →</a></p>
+</div>
+
 ## À lire aussi
 
 - [Quel est le meilleur créateur de site internet ?](/articles/meilleur-createur-site-internet/)

@@ -1,0 +1,211 @@
+---
+import Base from '../layouts/Base.astro';
+
+// Page de vente de la formation n° 5. Achat via Gumroad (vendeur officiel = Gumroad, TVA gérée).
+const GUMROAD = 'https://outilpedia.gumroad.com/l/referencement-google-debutants';
+const PRIX = '29 €';
+
+const chapitres = [
+  ["1", "Comment Google choisit les pages qu'il affiche"],
+  ["2", "Trouver les bons mots-cl\u00e9s, gratuitement"],
+  ["3", "\u00c9crire une page qui r\u00e9pond mieux que les autres"],
+  ["4", "R\u00e9gler chaque page : titre, description, intertitres, liens"],
+  ["5", "La technique minimale, sans \u00eatre d\u00e9veloppeur"],
+  ["6", "Google Search Console, pas \u00e0 pas"],
+  ["7", "Obtenir des liens sans en acheter"],
+  ["8", "Le r\u00e9f\u00e9rencement local"],
+  ["9", "Google et l'IA : ce qui change, ce qui reste"],
+  ["10", "Votre plan d'action sur 90 jours"]
+];
+
+const faq = [
+  ["Faut-il des connaissances techniques ?", "Non. Le chapitre 5 se limite aux 7 points techniques qui comptent vraiment pour un petit site, v\u00e9rifiables sans \u00eatre d\u00e9veloppeur."],
+  ["En combien de temps verrai-je des r\u00e9sultats ?", "Personne ne peut le garantir. Pour un nouveau site, comptez souvent 3 \u00e0 6 mois avant un trafic r\u00e9gulier. Les premiers signes de progr\u00e8s sont les impressions qui montent dans Search Console."],
+  ["Le guide fonctionne-t-il avec Wix, WordPress ou Shopify ?", "Oui : la m\u00e9thode (mots-cl\u00e9s, contenu, r\u00e9glages, Search Console) s'applique \u00e0 toutes les plateformes."],
+  ["Parlez-vous de l'IA et des r\u00e9ponses g\u00e9n\u00e9r\u00e9es par Google ?", "Oui, le chapitre 9 explique ce qui change avec les r\u00e9ponses g\u00e9n\u00e9r\u00e9es par IA et comment adapter vos pages."],
+  ["Comment je re\u00e7ois le guide ?", "Imm\u00e9diatement apr\u00e8s le paiement, par e-mail et sur la page de confirmation : vous t\u00e9l\u00e9chargez le PDF de 20 pages, lisible sur ordinateur, tablette et t\u00e9l\u00e9phone."],
+  ["Et si le guide ne me convient pas ?", "Vous b\u00e9n\u00e9ficiez d'une garantie \u00ab satisfait ou rembours\u00e9 \u00bb de 30 jours. \u00c9crivez-nous \u00e0 contact@outilpedia.com."]
+];
+
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: "Le r\u00e9f\u00e9rencement Google pour d\u00e9butants \u2014 Guide 2027",
+    description: "Guide PDF de 20 pages : fonctionnement de Google, mots-cl\u00e9s gratuits, pages qui r\u00e9pondent mieux, r\u00e9glages, technique minimale, Search Console, liens, r\u00e9f\u00e9rencement local, IA, plan sur 90 jours.",
+    image: 'https://outilpedia.com/img/formation5/couverture.webp',
+    brand: { '@type': 'Brand', name: 'Outilpedia' },
+    offers: { '@type': 'Offer', price: '29.00', priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: 'https://outilpedia.com/formation-referencement-google/' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  },
+];
+---
+<Base
+  title="Le r\u00e9f\u00e9rencement Google pour d\u00e9butants (Guide 2027)"
+  description="La m\u00e9thode pas \u00e0 pas pour attirer vos premiers visiteurs depuis Google : mots-cl\u00e9s, pages, Search Console et liens, sans budget publicitaire. Guide PDF."
+  image="/img/formation5/couverture.webp"
+  type="product"
+  jsonld={jsonld}
+>
+  <section class="fp-hero">
+    <div class="wrap fp-hero-grid">
+      <div>
+        <span class="fp-badge">Nouveau · Édition 2027</span>
+        <h1>Le <em>référencement Google</em> pour débutants</h1>
+        <p class="fp-lead">Chaque jour, des milliers de personnes cherchent sur Google ce que vous proposez. Ce guide vous montre comment faire apparaître vos pages devant elles, <strong>sans publicité et sans jargon</strong>, avec la méthode que nous appliquons sur Outilpedia.</p>
+        <ul class="fp-ticks">
+          <li><strong>20 pages</strong>, 10 chapitres, en français</li>
+          <li><strong>Modèle de page</strong> et check-list à suivre</li>
+          <li><strong>12 prompts IA</strong> et <strong>plan sur 90 jours</strong></li>
+        </ul>
+        <div class="fp-buy">
+          <a class="btn btn-big gumroad-button" href={GUMROAD} data-gumroad-overlay-checkout="true">Obtenir le guide · {PRIX}</a>
+          <span class="fp-small">PDF téléchargeable immédiatement · Satisfait ou remboursé 30 jours</span>
+        </div>
+      </div>
+      <div class="fp-book">
+        <img src="/img/formation5/guide-a4.webp" alt="Couverture du guide « Le référencement Google pour débutants »" width="600" height="849" />
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap fp-section fp-read">
+    <h2>Pourquoi la plupart des petits sites n'ont aucun visiteur de Google</h2>
+    <p>Ils visent des recherches beaucoup trop générales, écrivent des pages qui ne répondent pas mieux que les autres, et ne regardent <strong>jamais Search Console</strong>, l'outil gratuit qui montre exactement quoi améliorer.</p>
+    <p>Ce guide vous apprend à viser des <strong>recherches précises</strong>, à écrire la meilleure réponse, à régler chaque page, puis à utiliser la technique des positions 8 à 30 pour faire monter vos pages proches de la première page. Sans promesse de première place : une méthode honnête. Pour découvrir les bases, lisez d'abord notre article <a href="/articles/seo-debutant-attirer-visiteurs-google/">SEO pour débutants</a>.</p>
+    <div class="fp-stats">
+      <div><b>20</b>recherches précises à lister dès la semaine 2</div>
+      <div><b>8 à 30</b>les positions à travailler en priorité</div>
+      <div><b>90 jours</b>de plan d'action, semaine par semaine</div>
+    </div>
+  </section>
+
+  <section class="fp-band">
+    <div class="wrap fp-section">
+      <h2>Ce que vous allez apprendre</h2>
+      <ol class="fp-chapters">
+        {chapitres.map(([n, t]) => <li><span>{n}</span>{t}</li>)}
+      </ol>
+      <p class="fp-small">Plus 2 annexes : 12 prompts IA prêts à l'emploi, un modèle de page à copier et la check-list complète.</p>
+    </div>
+  </section>
+
+  <section class="wrap fp-section">
+    <h2>Un aperçu du guide</h2>
+    <div class="fp-pages">
+      <figure><img src="/img/formation5/page-mots-cles.webp" alt="Page du guide : trouver les bons mots-clés" loading="lazy" width="744" height="1053" /><figcaption>Trouver des mots-clés accessibles</figcaption></figure>
+      <figure><img src="/img/formation5/page-search-console.webp" alt="Page du guide : Google Search Console pas à pas" loading="lazy" width="744" height="1053" /><figcaption>Search Console et positions 8 à 30</figcaption></figure>
+      <figure><img src="/img/formation5/page-prompts.webp" alt="Page du guide : 12 prompts IA prêts à l'emploi" loading="lazy" width="744" height="1053" /><figcaption>12 prompts IA prêts à copier</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap fp-section fp-read">
+    <h2>Pour qui est ce guide ?</h2>
+    <div class="fp-two">
+      <div class="fp-yes">
+        <h3>✅ Pour vous si…</h3>
+        <ul>
+          <li>vous avez un site et presque personne ne le trouve sur Google ;</li>
+          <li>vous ne voulez pas dépendre de la publicité payante ;</li>
+          <li>vous êtes débutant et voulez une méthode claire ;</li>
+          <li>vous avez une activité locale et voulez apparaître sur Google Maps.</li>
+        </ul>
+      </div>
+      <div class="fp-no">
+        <h3>❌ Pas pour vous si…</h3>
+        <ul>
+          <li>vous cherchez des résultats en quelques jours ;</li>
+          <li>vous voulez des techniques pour « tromper » Google ;</li>
+          <li>vous êtes déjà expert en référencement.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="fp-offer" id="acheter">
+    <div class="wrap fp-offer-grid">
+      <img src="/img/formation5/couverture.webp" alt="Le guide PDF Le référencement Google pour débutants" loading="lazy" width="1280" height="720" />
+      <div>
+        <h2>Le guide complet, des mots-clés aux premiers visiteurs</h2>
+        <ul class="fp-ticks">
+          <li>Guide PDF de 20 pages, 10 chapitres</li>
+          <li>Modèle de page à copier</li>
+          <li>12 prompts IA prêts à copier</li>
+          <li>Check-list de référencement</li>
+          <li>Plan d'action sur 90 jours</li>
+        </ul>
+        <p class="fp-price">{PRIX} <span>paiement unique</span></p>
+        <a class="btn btn-big gumroad-button" href={GUMROAD} data-gumroad-overlay-checkout="true">Obtenir le guide maintenant</a>
+        <p class="fp-small">Paiement sécurisé par Gumroad (carte ou PayPal) · Téléchargement immédiat · Satisfait ou remboursé 30 jours</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap fp-section fp-read">
+    <h2>Questions fréquentes</h2>
+    {faq.map(([q, a]) => (
+      <details class="fp-faq"><summary>{q}</summary><p>{a}</p></details>
+    ))}
+    <p class="fp-small">Informations vérifiées en décembre 2026. Google modifie régulièrement ses résultats et ses outils. Ce guide n'est ni affilié ni approuvé par Google.</p>
+  </section>
+
+  <script src="https://gumroad.com/js/gumroad.js" is:inline defer></script>
+</Base>
+
+<style>
+  .fp-hero { background: radial-gradient(circle at 85% 20%, #ffe0c2 0, transparent 45%), radial-gradient(circle at 5% 90%, #d9f2ec 0, transparent 40%), var(--bg-soft); padding: 56px 0 64px; }
+  .fp-hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .fp-hero-grid > * { min-width: 0; }
+  .fp-badge { display: inline-block; background: var(--sun); color: var(--ink); font-weight: 800; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; }
+  .fp-hero h1 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -0.035em; font-weight: 800; margin: 16px 0 16px; }
+  .fp-hero h1 em { font-style: normal; color: var(--coral); }
+  .fp-lead { font-size: 19px; color: var(--ink-soft); margin: 0 0 18px; }
+  .fp-ticks { list-style: none; padding: 0; margin: 0 0 24px; }
+  .fp-ticks li { position: relative; padding-left: 30px; margin: 8px 0; font-size: 17px; }
+  .fp-ticks li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .fp-buy { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .fp-small { font-size: 14px; color: var(--ink-soft); }
+  .fp-book img { display: block; width: 100%; max-width: 420px; margin: 0 auto; border-radius: 10px; box-shadow: 0 30px 60px rgba(29, 33, 48, .35); transform: rotate(2.5deg); }
+  .fp-section { padding: 56px 20px; }
+  .fp-read { max-width: var(--read); }
+  .fp-section h2 { font-size: clamp(26px, 3.2vw, 34px); line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 18px; }
+  .fp-section p { font-size: 17px; line-height: 1.7; }
+  .fp-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 26px; }
+  .fp-stats div { background: var(--ink); color: #dfe2ec; border-radius: var(--radius); padding: 18px; font-size: 14px; line-height: 1.45; }
+  .fp-stats b { display: block; color: var(--sun); font-size: 30px; line-height: 1.1; margin-bottom: 4px; }
+  .fp-band { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .fp-chapters { list-style: none; padding: 0; margin: 0 0 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 26px; }
+  .fp-chapters li { display: flex; gap: 12px; align-items: baseline; font-weight: 600; font-size: 16px; line-height: 1.4; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .fp-chapters span { flex: 0 0 30px; height: 30px; border-radius: 50%; background: var(--coral); color: #fff; font-weight: 800; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; }
+  .fp-pages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .fp-pages figure { margin: 0; }
+  .fp-pages img { width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: var(--shadow-up); border: 1px solid var(--line); }
+  .fp-pages figcaption { font-size: 14px; color: var(--ink-soft); text-align: center; margin-top: 10px; font-weight: 600; }
+  .fp-two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .fp-yes, .fp-no { background: #fff; border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+  .fp-yes { border-top: 5px solid var(--accent); } .fp-no { border-top: 5px solid var(--coral); }
+  .fp-two h3 { margin: 0 0 8px; font-size: 18px; }
+  .fp-two ul { margin: 0; padding-left: 18px; } .fp-two li { margin: 6px 0; line-height: 1.5; }
+  .fp-offer { background: var(--ink); color: #fff; padding: 64px 0; }
+  .fp-offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  .fp-offer-grid > * { min-width: 0; }
+  .fp-offer img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 24px 50px rgba(0, 0, 0, .45); }
+  .fp-offer h2 { font-size: 32px; margin: 0 0 14px; }
+  .fp-offer .fp-ticks li { font-size: 16px; }
+  .fp-offer .fp-small { color: #b9bdcc; }
+  .fp-price { font-size: 44px; font-weight: 800; margin: 6px 0 16px; color: var(--sun); }
+  .fp-price span { font-size: 15px; font-weight: 600; color: #b9bdcc; margin-left: 8px; }
+  .fp-faq { background: #fff; border-radius: 14px; box-shadow: var(--shadow); margin: 10px 0; padding: 0 20px; }
+  .fp-faq summary { cursor: pointer; font-weight: 700; padding: 16px 0; font-size: 17px; }
+  .fp-faq p { margin: 0 0 16px; color: var(--ink-soft); font-size: 16px; }
+  @media (max-width: 860px) {
+    .fp-hero-grid, .fp-offer-grid, .fp-two, .fp-chapters { grid-template-columns: 1fr; }
+    .fp-book { order: -1; } .fp-book img { max-width: 260px; }
+    .fp-stats, .fp-pages { grid-template-columns: 1fr; }
+    .fp-pages figure:nth-child(n+2) { display: none; }
+  }
+</style>

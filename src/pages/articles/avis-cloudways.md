@@ -89,6 +89,12 @@ Notre comparatif complet : [Hébergement WordPress : mutualisé ou cloud géré,
 4. **Activez le certificat SSL** et vérifiez que les sauvegardes automatiques sont en place.
 5. **Reliez votre nom de domaine** au serveur.
 
+
+<div class="note">
+<p>📘 <strong>Vous voulez un site WordPress rapide et sécurisé, sans coder ?</strong> Notre guide pas à pas : hébergement sans piège, thème léger, extensions indispensables, vitesse, sécurité et sauvegardes. 23 pages, check-list et plan sur 14 jours.</p>
+<p><a class="btn" href="/formation-site-wordpress/">Découvrir le guide (29 €) →</a></p>
+</div>
+
 ## Conclusion
 
 Cloudways est **le bon choix dès que votre site devient sérieux** : plus rapide qu'un mutualisé, sans engagement, sans hausse de prix surprise, et sans avoir à devenir administrateur de serveur. Si vous débutez avec un tout petit site, un mutualisé peut suffire quelques mois ; mais pour un site qui doit vendre ou attirer du trafic, Cloudways vaut largement son prix. L'essai de 3 jours permet de vous faire votre propre avis sans risque.

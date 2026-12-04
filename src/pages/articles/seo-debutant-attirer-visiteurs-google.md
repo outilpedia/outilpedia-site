@@ -125,6 +125,12 @@ Un **essai gratuit** permet de tester les offres payantes avant de s'engager.
 <p><a class="btn" href="/formation-site-affiliation/">Découvrir le guide (39 €) →</a></p>
 </div>
 
+
+<div class="note">
+<p>📘 <strong>Vous voulez des visiteurs venus de Google ?</strong> Notre guide pour débutants : mots-clés gratuits, pages qui répondent mieux, Search Console et liens, sans budget publicitaire. 20 pages, modèle de page et plan sur 90 jours.</p>
+<p><a class="btn" href="/formation-referencement-google/">Découvrir le guide (29 €) →</a></p>
+</div>
+
 ## Notre verdict
 
 Le SEO n'a rien de magique : c'est **choisir les bons sujets, écrire le meilleur contenu possible et être patient**. Les outils gratuits suffisent pour démarrer. Quand votre site commence à décoller et que chaque visiteur compte, un outil professionnel comme Semrush fait gagner un temps considérable dans le choix des sujets et l'analyse des concurrents.
