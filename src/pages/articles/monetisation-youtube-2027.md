@@ -80,6 +80,11 @@ Les nouveaux seuils arrivent quelques mois après une autre mise au point : en j
 
 Vous lancez une chaîne sans montrer votre visage ? Notre guide <a href="/articles/creer-chaine-youtube-faceless-ia/">Créer une chaîne YouTube sans montrer son visage : les 4 outils IA qu'on utilise</a> détaille notre méthode, outil par outil.
 
+<div class="note">
+<p>📘 <strong>Notre guide complet, à jour des règles 2027.</strong> Niche, scripts avec l'IA, voix off, miniatures, Shorts et sources de revenus avant la monétisation : toute notre méthode faceless dans un guide PDF de 57 pages, avec 20 prompts prêts à l'emploi et un plan sur 90 jours.</p>
+<p><a class="btn" href="/formation-chaine-youtube-sans-visage/">Découvrir le guide (49 €) →</a></p>
+</div>
+
 ## Questions fréquentes
 
 ### Quelles sont les conditions de monétisation YouTube en 2027 ?
