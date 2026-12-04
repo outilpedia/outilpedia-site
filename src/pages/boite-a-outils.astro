@@ -9,6 +9,11 @@ import { CATEGORIES } from '../data/site.js';
     <h1>La boîte à outils pour créer et gagner en ligne</h1>
     <p class="lead read">Tous les outils que nous testons, rangés par besoin. Commencez par la rubrique qui correspond à votre projet.</p>
 
+    <div class="note read">
+      <p>📘 <strong>Nouveau : notre guide « Créer une chaîne YouTube sans montrer son visage » (édition 2027).</strong> Toute notre méthode faceless en 57 pages, à jour des nouvelles règles de monétisation, avec 20 prompts prêts à l'emploi.</p>
+      <p><a class="btn" href="/formation-chaine-youtube-sans-visage/">Découvrir le guide →</a></p>
+    </div>
+
     {CATEGORIES.map((c) => (
       <section>
         <h2><a href={`/categorie/${c.slug}/`}>{c.name}</a></h2>
