@@ -93,6 +93,7 @@ Notre comparatif complet : [Hébergement WordPress : mutualisé ou cloud géré,
 <div class="note">
 <p>📘 <strong>Vous voulez un site WordPress rapide et sécurisé, sans coder ?</strong> Notre guide pas à pas : hébergement sans piège, thème léger, extensions indispensables, vitesse, sécurité et sauvegardes. 23 pages, check-list et plan sur 14 jours.</p>
 <p><a class="btn" href="/formation-site-wordpress/">Découvrir le guide (29 €) →</a></p>
+<p>🎁 Ou commencez par notre <a href="https://outilpedia.gumroad.com/l/check-list-securite-wordpress" target="_blank" rel="noopener">check-list sécurité WordPress gratuite</a> (25 points, PDF).</p>
 </div>
 
 ## Conclusion

@@ -129,6 +129,7 @@ Un **essai gratuit** permet de tester les offres payantes avant de s'engager.
 <div class="note">
 <p>📘 <strong>Vous voulez des visiteurs venus de Google ?</strong> Notre guide pour débutants : mots-clés gratuits, pages qui répondent mieux, Search Console et liens, sans budget publicitaire. 20 pages, modèle de page et plan sur 90 jours.</p>
 <p><a class="btn" href="/formation-referencement-google/">Découvrir le guide (29 €) →</a></p>
+<p>🎁 Ou commencez par notre <a href="https://outilpedia.gumroad.com/l/check-list-seo-page" target="_blank" rel="noopener">check-list SEO gratuite</a> (20 points à vérifier avant de publier une page).</p>
 </div>
 
 ## Notre verdict
