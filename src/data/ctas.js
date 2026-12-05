@@ -20,6 +20,7 @@ export const ARTICLE_TOOL = {
   'meilleures-extensions-wordpress': 'cloudways',
   'accelerer-site-wordpress': 'cloudways',
   'theme-wordpress-leger': 'cloudways',
+  'trouver-mots-cles-gratuitement': 'vidiq',
   'avis-systeme-io': 'systeme',
   'avis-vidiq': 'vidiq',
   'creer-chaine-youtube-faceless-ia': 'pictory',

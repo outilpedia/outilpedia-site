@@ -39,7 +39,7 @@ Un **mot-clé**, c'est ce que les gens tapent dans Google : « créer un site gr
 
 **Outils pour trouver vos mots-clés :**
 
-- **Gratuits** : les suggestions de Google (tapez le début d'une question), la rubrique « Autres questions posées », et Google Search Console une fois votre site en ligne.
+- **Gratuits** : les suggestions de Google (tapez le début d'une question), la rubrique « Autres questions posées », et Google Search Console une fois votre site en ligne. Nous les détaillons dans [trouver des mots-clés gratuitement](/articles/trouver-mots-cles-gratuitement/).
 - **Professionnel** : **Semrush**, qui donne le volume, la difficulté et des centaines d'idées de mots-clés en quelques secondes (voir plus bas).
 
 ## Étape 2 : écrire le meilleur contenu sur le sujet
@@ -139,4 +139,5 @@ Le SEO n'a rien de magique : c'est **choisir les bons sujets, écrire le meilleu
 
 ## À lire aussi
 
+- [Trouver des mots-clés gratuitement : 7 outils et la méthode](/articles/trouver-mots-cles-gratuitement/)
 - [Google Search Console pour débutants : le guide pas à pas](/articles/google-search-console-debutant/)

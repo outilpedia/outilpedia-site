@@ -26,6 +26,7 @@ export const CARD_LABELS = {
   'nordvpn-ou-nordpass': ['Comparatif', 'NordVPN vs NordPass'],
   'seo-debutant-attirer-visiteurs-google': ['Guide', 'SEO débutant'],
   'google-search-console-debutant': ['Guide', 'Search Console'],
+  'trouver-mots-cles-gratuitement': ['Guide', 'Mots-clés gratuits'],
   'serveur-cloud-wordpress': ['Comparatif', 'Serveurs cloud WordPress'],
   'shopify-ou-wix-boutique-en-ligne': ['Comparatif', 'Shopify vs Wix'],
   'systeme-io-ou-learnybox': ['Comparatif', 'Systeme.io vs LearnyBox'],
