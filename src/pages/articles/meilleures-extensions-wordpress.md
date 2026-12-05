@@ -130,6 +130,7 @@ Et si votre site reste lent malgré tout, regardez du côté de l'hébergement :
 
 ## À lire aussi
 
+- [Comment accélérer un site WordPress : 10 actions sans coder](/articles/accelerer-site-wordpress/)
 - [Hébergement WordPress : mutualisé ou cloud, lequel choisir ?](/articles/hebergement-wordpress-mutualise-ou-cloud/)
 - [Serveur cloud dédié ou mutualisé pour WordPress](/articles/serveur-cloud-wordpress/)
 - [Wix ou WordPress : lequel choisir pour créer son site ?](/articles/wix-ou-wordpress/)

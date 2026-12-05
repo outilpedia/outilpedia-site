@@ -104,6 +104,7 @@ Cloudways est **le bon choix dès que votre site devient sérieux** : plus rapid
 
 ## À lire aussi
 
+- [Comment accélérer un site WordPress : 10 actions sans coder](/articles/accelerer-site-wordpress/)
 - [Hébergement WordPress : mutualisé ou cloud géré, lequel choisir ?](/articles/hebergement-wordpress-mutualise-ou-cloud/)
 - [Quel est le meilleur créateur de site internet ?](/articles/meilleur-createur-site-internet/)
 - [SEO pour débutant : attirer des visiteurs depuis Google](/articles/seo-debutant-attirer-visiteurs-google/)

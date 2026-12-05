@@ -107,6 +107,7 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 
 ## À lire aussi
 
+- [Comment accélérer un site WordPress : 10 actions sans coder](/articles/accelerer-site-wordpress/)
 - [Les meilleures extensions WordPress en 2027 : les 9 indispensables](/articles/meilleures-extensions-wordpress/)
 - [Avis Cloudways : l'hébergement cloud géré pour WordPress vaut-il son prix ?](/articles/avis-cloudways/)
 
