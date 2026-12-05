@@ -99,3 +99,4 @@ Pictory reste **l'un des meilleurs outils pour transformer un texte en vidéo**,
 - [InVideo AI ou Pictory : lequel choisir ?](/articles/invideo-ou-pictory/)
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [Créer sa voix off avec ElevenLabs : le tutoriel pas à pas](/articles/tutoriel-voix-off-elevenlabs/)
+- [Avis OpusClip : transformer une vidéo longue en Shorts](/articles/avis-opusclip/)

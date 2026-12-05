@@ -7,6 +7,7 @@ export const CARD_LABELS = {
   'avis-elevenlabs': ['Avis', 'ElevenLabs'],
   'avis-invideo-ai': ['Avis', 'InVideo AI'],
   'avis-pictory': ['Avis', 'Pictory'],
+  'avis-opusclip': ['Avis', 'OpusClip'],
   'pictory-3-agent-video-ia': ['Nouveauté', 'Pictory 3'],
   'meilleures-extensions-wordpress': ['Top 2027', 'Extensions WordPress'],
   'accelerer-site-wordpress': ['Guide', 'WordPress plus rapide'],

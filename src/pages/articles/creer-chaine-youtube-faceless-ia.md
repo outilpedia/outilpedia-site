@@ -134,6 +134,7 @@ Sans visage, la miniature mise sur **3 ou 4 mots en très gros** et un fort cont
 - Une **description** avec deux phrases d'introduction, vos liens et des **chapitres** minutés.
 - Si votre vidéo montre des **personnes, lieux ou événements réalistes générés par IA**, YouTube demande de le déclarer lors de la mise en ligne. Une voix de synthèse qui lit votre texte ou des illustrations clairement artificielles ne sont pas concernées.
 - Publier **à heure fixe**, le même jour chaque semaine.
+- Tirer **des Shorts** de chaque vidéo longue, reliés à elle par la fonction « vidéo associée ». Pour les produire en série, <a href="https://opus.pro/?via=francis" rel="sponsored nofollow" target="_blank">OpusClip</a> découpe, recadre et sous-titre automatiquement les meilleurs passages ([notre avis](/articles/avis-opusclip/)).
 
 ## Et pour vendre en ligne ensuite ?
 

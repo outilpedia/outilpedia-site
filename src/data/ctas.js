@@ -6,6 +6,7 @@ export const TOOLS = {
   cloudways: { name: 'Cloudways', emoji: '⚡', offer: '3 jours d’essai gratuit, sans carte bancaire', cta: 'Tester Cloudways gratuitement', href: 'https://cloudways.pxf.io/GbWQoB' },
   pictory: { name: 'Pictory', emoji: '🎬', offer: 'Essai gratuit de 14 jours', cta: 'Essayer Pictory gratuitement', href: 'https://pictory.ai?fpr=francis-8680e6' },
   vidiq: { name: 'vidIQ', emoji: '📈', offer: 'Version gratuite disponible', cta: 'Installer vidIQ gratuitement', href: 'https://vidiq.com/outilpedia' },
+  opusclip: { name: 'OpusClip', emoji: '✂️', offer: 'Offre gratuite pour tester sur vos vidéos', cta: 'Essayer OpusClip gratuitement', href: 'https://opus.pro/?via=francis' },
   nordvpn: { name: 'NordVPN', emoji: '🛡️', offer: 'Satisfait ou remboursé 30 jours', cta: 'Voir les offres NordVPN', href: 'https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927' },
 };
 
@@ -16,6 +17,7 @@ export const ARTICLE_TOOL = {
   'avis-elevenlabs': 'elevenlabs',
   'avis-invideo-ai': 'pictory',
   'avis-pictory': 'pictory',
+  'avis-opusclip': 'opusclip',
   'pictory-3-agent-video-ia': 'pictory',
   'meilleures-extensions-wordpress': 'cloudways',
   'accelerer-site-wordpress': 'cloudways',

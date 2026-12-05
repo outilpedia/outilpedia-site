@@ -103,7 +103,7 @@ Oui, pour tester : vidIQ a une offre gratuite, ElevenLabs aussi, InVideo AI prop
 3. **ElevenLabs** pour la voix off, toujours la même voix pour la chaîne.
 4. **Pictory** pour le montage, avec remplacement des images qui ne collent pas.
 5. **Une miniature** simple et contrastée, avec un texte très court.
-6. **Trois Shorts** tirés de chaque vidéo longue, recadrés au format vertical.
+6. **Trois Shorts** tirés de chaque vidéo longue, recadrés au format vertical. Pour en produire davantage sans y passer du temps, <a href="https://opus.pro/?via=francis" rel="sponsored nofollow" target="_blank">OpusClip</a> repère les meilleurs passages et les sous-titre automatiquement (voir notre [avis OpusClip](/articles/avis-opusclip/)).
 
 ## Combien ça coûte au total ?
 
@@ -124,3 +124,4 @@ Avec l'IA, une seule personne peut produire des vidéos de qualité professionne
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [Meilleure voix off IA en français](/articles/meilleure-voix-off-ia/)
 - [Avis Pictory](/articles/avis-pictory/)
+- [Avis OpusClip : transformer une vidéo longue en Shorts](/articles/avis-opusclip/)
