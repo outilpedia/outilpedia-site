@@ -74,7 +74,7 @@ Faites ce changement **après une sauvegarde**, puis vérifiez que tout fonction
 
 ## 5. Choisir un thème léger
 
-Certains thèmes « tout-en-un », achetés sur des places de marché, chargent des dizaines de fichiers sur chaque page, même ceux que vous n'utilisez pas. Les thèmes légers comme **Astra**, **Kadence** ou **GeneratePress** sont pensés pour la vitesse et suffisent pour la grande majorité des sites, avec l'éditeur de blocs de WordPress.
+Certains thèmes « tout-en-un », achetés sur des places de marché, chargent des dizaines de fichiers sur chaque page, même ceux que vous n'utilisez pas. Les thèmes légers comme **Astra**, **Kadence** ou **GeneratePress** sont pensés pour la vitesse et suffisent pour la grande majorité des sites, avec l'éditeur de blocs de WordPress. Notre comparatif des [thèmes WordPress légers](/articles/theme-wordpress-leger/) vous aide à choisir.
 
 Changer de thème est une opération plus lourde : testez d'abord sur une **copie de votre site** (beaucoup d'hébergeurs proposent un « site de test » ou « staging » en un clic, c'est le cas de Cloudways).
 
@@ -149,6 +149,7 @@ Si le temps de réponse du serveur reste élevé après tout ça, inutile de che
 
 ## À lire aussi
 
+- [Thème WordPress léger : lequel choisir en 2027 ?](/articles/theme-wordpress-leger/)
 - [Les meilleures extensions WordPress en 2027](/articles/meilleures-extensions-wordpress/)
 - [Hébergement WordPress : mutualisé ou cloud, lequel choisir ?](/articles/hebergement-wordpress-mutualise-ou-cloud/)
 - [Avis Cloudways : notre test complet](/articles/avis-cloudways/)

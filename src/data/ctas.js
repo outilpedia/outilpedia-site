@@ -19,6 +19,7 @@ export const ARTICLE_TOOL = {
   'pictory-3-agent-video-ia': 'pictory',
   'meilleures-extensions-wordpress': 'cloudways',
   'accelerer-site-wordpress': 'cloudways',
+  'theme-wordpress-leger': 'cloudways',
   'avis-systeme-io': 'systeme',
   'avis-vidiq': 'vidiq',
   'creer-chaine-youtube-faceless-ia': 'pictory',
