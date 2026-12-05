@@ -38,7 +38,7 @@ const jsonld = [
     description: "Guide PDF de 37 pages pour créer et vendre sa première formation en ligne : sujet, validation, production, prix, tunnel Systeme.io gratuit, e-mails, page de vente, lancement.",
     image: 'https://outilpedia.com/img/formation2/couverture.webp',
     brand: { '@type': 'Brand', name: 'Outilpedia' },
-    offers: { '@type': 'Offer', price: '39.00', priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: 'https://outilpedia.com/formation-creer-vendre-formation-en-ligne/' },
+    offers: { '@type': 'Offer', hasMerchantReturnPolicy: { '@type': 'MerchantReturnPolicy', applicableCountry: ['FR', 'BE', 'CH', 'LU', 'CA'], returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow', merchantReturnDays: 30, returnFees: 'https://schema.org/FreeReturn' }, shippingDetails: { '@type': 'OfferShippingDetails', shippingRate: { '@type': 'MonetaryAmount', value: 0, currency: 'EUR' }, shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'FR' }, deliveryTime: { '@type': 'ShippingDeliveryTime', handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' }, transitTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' } } }, price: '39.00', priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: 'https://outilpedia.com/formation-creer-vendre-formation-en-ligne/' },
   },
   {
     '@context': 'https://schema.org',
