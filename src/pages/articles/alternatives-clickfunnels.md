@@ -92,6 +92,7 @@ ClickFunnels reste un outil puissant, mais pour un créateur ou un formateur fra
 
 ## À lire aussi
 
+- [Avis Brevo : l'emailing gratuit vaut-il le coup ?](/articles/avis-brevo/)
 - [Avis Systeme.io : l'outil tout-en-un gratuit pour vendre en ligne](/articles/avis-systeme-io/)
 - [Créer et vendre sa formation en ligne](/articles/creer-vendre-formation-en-ligne/)
 - [Quel est le meilleur créateur de site internet ?](/articles/meilleur-createur-site-internet/)
