@@ -10,6 +10,7 @@ export const CARD_LABELS = {
   'avis-opusclip': ['Avis', 'OpusClip'],
   'faire-shorts-youtube-ia': ['Guide', 'Shorts avec l\'IA'],
   'avis-brevo': ['Avis', 'Brevo'],
+  'avis-nordpass': ['Avis', 'NordPass'],
   'alternatives-opusclip': ['Alternatives', 'OpusClip'],
   'norton-vpn-ou-nordvpn': ['Comparatif', 'Norton VPN vs NordVPN'],
   'pictory-3-agent-video-ia': ['Nouveauté', 'Pictory 3'],

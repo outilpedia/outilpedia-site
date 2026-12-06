@@ -7,6 +7,7 @@ export const TOOLS = {
   pictory: { name: 'Pictory', emoji: '🎬', offer: 'Essai gratuit de 14 jours', cta: 'Essayer Pictory gratuitement', href: 'https://pictory.ai?fpr=francis-8680e6' },
   vidiq: { name: 'vidIQ', emoji: '📈', offer: 'Version gratuite disponible', cta: 'Installer vidIQ gratuitement', href: 'https://vidiq.com/outilpedia' },
   opusclip: { name: 'OpusClip', emoji: '✂️', offer: 'Offre gratuite pour tester sur vos vidéos', cta: 'Essayer OpusClip gratuitement', href: 'https://opus.pro/?via=francis' },
+  nordpass: { name: 'NordPass', emoji: '🔐', offer: 'Offre gratuite sans limite de durée', cta: 'Essayer NordPass gratuitement', href: 'https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927' },
   nordvpn: { name: 'NordVPN', emoji: '🛡️', offer: 'Satisfait ou remboursé 30 jours', cta: 'Voir les offres NordVPN', href: 'https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927' },
 };
 
@@ -20,6 +21,7 @@ export const ARTICLE_TOOL = {
   'avis-opusclip': 'opusclip',
   'faire-shorts-youtube-ia': 'opusclip',
   'avis-brevo': 'systeme',
+  'avis-nordpass': 'nordpass',
   'alternatives-opusclip': 'opusclip',
   'norton-vpn-ou-nordvpn': 'nordvpn',
   'pictory-3-agent-video-ia': 'pictory',
