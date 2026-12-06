@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ArticleList from '../../components/ArticleList.astro';
-import { CATEGORIES, hasImg } from '../../data/site.js';
+import { CATEGORIES, hasImg, srcsetFor } from '../../data/site.js';
 
 export function getStaticPaths() {
   return CATEGORIES.map((c) => ({ params: { slug: c.slug }, props: { cat: c } }));
@@ -18,7 +18,7 @@ const { cat } = Astro.props;
         <p class="lead">{cat.intro}</p>
         <p class="tools"><strong>Outils suivis :</strong> {cat.tools.join(', ')}</p>
       </div>
-      {hasImg(cat.img) ? <div class="cat-hero-img"><img src={cat.img} alt="" width="1200" height="800" decoding="async" /></div> : <div class="cat-hero-img"><span class="img-fallback big" aria-hidden="true">{cat.emoji}</span></div>}
+      {hasImg(cat.img) ? <div class="cat-hero-img"><img src={cat.img} srcset={srcsetFor(cat.img)} sizes="(max-width: 860px) 92vw, 520px" alt="" width="1200" height="800" fetchpriority="high" /></div> : <div class="cat-hero-img"><span class="img-fallback big" aria-hidden="true">{cat.emoji}</span></div>}
     </div>
   </div>
   <div class="wrap">

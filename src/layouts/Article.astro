@@ -2,7 +2,7 @@
 // Mise en page des articles écrits en Markdown dans src/pages/articles/.
 // Champs attendus dans l'en-tête : title, description, category (slug), date (AAAA-MM-JJ), updated (facultatif).
 import Base from './Base.astro';
-import { getCategory, hasImg } from '../data/site.js';
+import { getCategory, hasImg, srcsetFor } from '../data/site.js';
 import { TOOLS, ARTICLE_TOOL, TOOL_LABEL } from '../data/ctas.js';
 import { ARTICLE_IMG } from '../data/images.js';
 
@@ -49,7 +49,7 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
         {frontmatter.date && <> · publié le {fmt(frontmatter.date)}</>}
         {frontmatter.updated && <> · mis à jour le {fmt(frontmatter.updated)}</>}
       </p>
-      {(own || (cat && hasImg(cat.img))) && <div class="article-cover"><img src={img} alt="" width="1200" height="800" decoding="async" style={own ? "object-position: 50% 30%" : undefined} /></div>}
+      {(own || (cat && hasImg(cat.img))) && <div class="article-cover"><img src={img} srcset={srcsetFor(img)} sizes="(max-width: 860px) 92vw, 760px" alt="" width="1200" height="800" fetchpriority="high" style={own ? "object-position: 50% 30%" : undefined} /></div>}
       <p class="disclosure">
         Cet article contient des liens affiliés : si vous achetez via ces liens, nous touchons une commission, sans surcoût pour vous.
         Cela ne change pas nos avis. <a href="/mention-affiliation/">Comment nous travaillons</a>.

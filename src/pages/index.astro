@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import ArticleList from '../components/ArticleList.astro';
-import { SITE, CATEGORIES, getCategory, hasImg } from '../data/site.js';
+import { SITE, CATEGORIES, getCategory, hasImg, srcsetFor } from '../data/site.js';
 const heroImg = hasImg('/img/hero.webp');
 import { VIDEOS, GOALS, PICKS } from '../data/videos.js';
 ---
@@ -23,7 +23,7 @@ import { VIDEOS, GOALS, PICKS } from '../data/videos.js';
         </ul>
       </div>
       <div class="hero-visual">
-        {heroImg ? <img src="/img/hero.webp" alt="Des créateurs de tous âges travaillent ensemble sur leurs projets en ligne" width="1200" height="800" fetchpriority="high" decoding="async" /> : (
+        {heroImg ? <img src="/img/hero.webp" srcset={srcsetFor('/img/hero.webp')} sizes="(max-width: 860px) 92vw, 560px" alt="Des créateurs de tous âges travaillent ensemble sur leurs projets en ligne" width="1200" height="800" fetchpriority="high" /> : (
           <div class="hero-collage" aria-hidden="true">{CATEGORIES.map((c) => <span style={`--c:${c.color};--t:${c.tint}`}>{c.emoji}<small>{c.name}</small></span>)}</div>
         )}
       </div>
@@ -39,7 +39,7 @@ import { VIDEOS, GOALS, PICKS } from '../data/videos.js';
           const c = getCategory(g.cat);
           return (
             <a class="goal" href={g.href} style={`--c:${c.color};--t:${c.tint}`}>
-              <div class="goal-img">{hasImg(c.img) ? <img src={c.img} alt="" width="600" height="400" loading="lazy" decoding="async" /> : <span class="img-fallback" aria-hidden="true">{c.emoji}</span>}</div>
+              <div class="goal-img">{hasImg(c.img) ? <img src={c.img} srcset={srcsetFor(c.img)} sizes="(max-width: 860px) 92vw, 360px" alt="" width="600" height="400" loading="lazy" decoding="async" /> : <span class="img-fallback" aria-hidden="true">{c.emoji}</span>}</div>
               <div class="goal-body">
                 <h3>{g.title} <span aria-hidden="true">→</span></h3>
                 <p>{g.text}</p>

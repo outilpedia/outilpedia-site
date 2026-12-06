@@ -75,3 +75,11 @@ export const getCategory = (slug) => CATEGORIES.find((c) => c.slug === slug);
 
 // Vrai si l'image existe dans public/ (sinon on affiche un visuel de secours coloré).
 export const hasImg = (src) => !!src && existsSync(process.cwd() + '/public' + src);
+
+// srcset responsive : utilise les variantes -480 et -800 si elles existent (générées à côté de l'image 1200 px).
+export const srcsetFor = (src) => {
+  if (!src || !src.endsWith('.webp')) return undefined;
+  const base = src.slice(0, -5);
+  const parts = [480, 800].filter((w) => hasImg(`${base}-${w}.webp`)).map((w) => `${base}-${w}.webp ${w}w`);
+  return parts.length ? [...parts, `${src} 1200w`].join(', ') : undefined;
+};
