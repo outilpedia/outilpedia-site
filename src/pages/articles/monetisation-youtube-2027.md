@@ -77,7 +77,7 @@ Les nouveaux seuils arrivent quelques mois après une autre mise au point : en j
 
 1. **Misez sur les vidéos longues et bien retenues.** Plus vos vidéos sont longues et regardées jusqu'au bout, plus vite vous atteignez les 8 000 heures. Une vidéo de 10 à 12 minutes regardée à moitié vaut mieux qu'une vidéo de 20 minutes abandonnée au bout de 2 minutes.
 2. **Choisissez des sujets que les gens cherchent déjà.** C'est encore plus important avec des seuils plus élevés : chaque vidéo doit avoir une vraie demande. Un outil comme <a href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">vidIQ</a> repère les vidéos qui font beaucoup plus de vues que la moyenne de leur chaîne (voir notre <a href="/articles/avis-vidiq/">avis sur vidIQ</a>).
-3. **Utilisez les Shorts comme vitrine.** Deux à quatre Shorts extraits de chaque vidéo longue, reliés à la vidéo complète.
+3. **Utilisez les Shorts comme vitrine.** Deux à quatre Shorts extraits de chaque vidéo longue, reliés à la vidéo complète. Notre méthode pour les produire : [faire des Shorts YouTube avec l'IA](/articles/faire-shorts-youtube-ia/).
 4. **Gagnez de l'argent avant la monétisation.** Avec des seuils deux fois plus hauts, il faudra plus de temps pour toucher les revenus publicitaires. L'affiliation, vos propres produits numériques et les partenariats de marques peuvent rapporter dès les premières centaines de vues.
 5. **Soignez l'originalité de chaque vidéo** pour ne pas tomber sous la règle du contenu non authentique : votre angle, vos recherches, votre avis.
 

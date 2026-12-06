@@ -18,6 +18,7 @@ export const ARTICLE_TOOL = {
   'avis-invideo-ai': 'pictory',
   'avis-pictory': 'pictory',
   'avis-opusclip': 'opusclip',
+  'faire-shorts-youtube-ia': 'opusclip',
   'pictory-3-agent-video-ia': 'pictory',
   'meilleures-extensions-wordpress': 'cloudways',
   'accelerer-site-wordpress': 'cloudways',
