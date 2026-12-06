@@ -3,12 +3,13 @@ import Base from '../layouts/Base.astro';
 
 const guides = [
   { href: '/formation-chaine-youtube-sans-visage/', img: '/img/formation/couverture.webp', badge: 'Vidéo et IA', title: 'Créer une chaîne YouTube sans montrer son visage', text: "La méthode faceless complète, à jour des règles de monétisation YouTube 2027 : niche, script IA, voix off, miniatures, revenus.", meta: '57 pages · 20 prompts · plan sur 90 jours', prix: '49 €' },
+  { href: '/formation-shorts-ia/', img: '/img/formation6/couverture.webp', badge: 'Vidéo et IA', title: "Shorts, Reels et TikTok avec l'IA", text: "30 vidéos courtes par mois sans montrer son visage : sujets, scripts, voix off, montage vertical, 3 plateformes et liens qui rapportent.", meta: '29 pages · 15 prompts · calendrier de 30 jours', prix: '39 €' },
   { href: '/formation-creer-vendre-formation-en-ligne/', img: '/img/formation2/couverture.webp', badge: 'Vendre en ligne', title: 'Créer et vendre sa première formation en ligne, sans budget', text: "Sujet, validation, production sans studio, tunnel Systeme.io gratuit, e-mails, page de vente et lancement en 7 jours.", meta: "37 pages · 5 modèles d'e-mails · plan sur 30 jours", prix: '39 €' },
   { href: '/formation-site-wordpress/', img: '/img/formation4/couverture.webp', badge: 'Créer son site', title: 'Créer son site WordPress rapide et sécurisé', text: "Domaine, hébergement, thème léger, extensions indispensables, vitesse, sécurité et sauvegardes, sans coder.", meta: '23 pages · 12 prompts · plan sur 14 jours', prix: '29 €' },
   { href: '/formation-referencement-google/', img: '/img/formation5/couverture.webp', badge: 'Référencement', title: 'Le référencement Google pour débutants', text: "Mots-clés gratuits, pages qui répondent mieux, Search Console et liens : vos premiers visiteurs sans publicité.", meta: '20 pages · modèle de page · plan sur 90 jours', prix: '29 €' },
 ];
 ---
-<Base title="Nos formations : guides PDF pour créer et gagner en ligne" description="Les guides Outilpedia pour lancer une chaîne YouTube sans visage, vendre sa formation en ligne, créer un site WordPress ou se faire référencer sur Google. Méthodes pas à pas, à jour 2027.">
+<Base title="Nos formations : guides PDF pour créer et gagner en ligne" description="Les guides Outilpedia pour lancer une chaîne YouTube sans visage, publier des Shorts avec l'IA, vendre sa formation en ligne, créer un site WordPress ou se faire référencer sur Google. Méthodes pas à pas, à jour 2027.">
   <div class="wrap">
     <p class="breadcrumb"><a href="/">Accueil</a> › Formations</p>
     <h1>Nos formations</h1>
@@ -29,9 +30,20 @@ const guides = [
       ))}
     </div>
 
+    <a class="fm-pack" href="https://outilpedia.gumroad.com/l/pack-guides-outilpedia" target="_blank" rel="noopener">
+      <img src="/img/formation6/pack.webp" alt="Pack complet : les 5 guides Outilpedia" width="1280" height="720" loading="lazy" />
+      <div>
+        <span class="fm-badge">Pack complet</span>
+        <h2>Les 5 guides Outilpedia réunis</h2>
+        <p>Chaîne YouTube sans visage, Shorts avec l'IA, formation en ligne, WordPress et référencement Google : plus de 160 pages de méthodes, de prompts et de plans d'action.</p>
+        <p class="fm-price">119 € <s>185 €</s> <span>Voir le pack →</span></p>
+      </div>
+    </a>
+
     <h2 class="fm-h2">Pas encore prêt ? Commencez par un guide gratuit</h2>
     <div class="fm-free">
       <a href="https://outilpedia.gumroad.com/l/guide-gratuit-youtube-2027" target="_blank" rel="noopener"><b>🎁 YouTube sans visage</b>Les 7 erreurs qui bloquent la monétisation en 2027</a>
+      <a href="https://outilpedia.gumroad.com/l/accroches-shorts" target="_blank" rel="noopener"><b>🎁 Shorts, Reels, TikTok</b>Les 10 accroches qui retiennent sur un Short</a>
       <a href="https://outilpedia.gumroad.com/l/check-list-formation-en-ligne" target="_blank" rel="noopener"><b>🎁 Formation en ligne</b>La check-list de 30 points pour lancer sa formation</a>
       <a href="https://outilpedia.gumroad.com/l/check-list-securite-wordpress" target="_blank" rel="noopener"><b>🎁 WordPress</b>La check-list sécurité en 25 points</a>
       <a href="https://outilpedia.gumroad.com/l/check-list-seo-page" target="_blank" rel="noopener"><b>🎁 Référencement</b>La check-list SEO d'une page en 20 points</a>
@@ -52,6 +64,13 @@ const guides = [
   .fm-meta { font-size: 13px !important; font-weight: 600; }
   .fm-price { margin-top: auto !important; font-size: 24px !important; font-weight: 800; color: var(--coral) !important; display: flex; justify-content: space-between; align-items: baseline; }
   .fm-price span { font-size: 15px; color: var(--ink); }
+  .fm-pack { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; text-decoration: none; color: var(--ink); margin: 0 0 40px; border: 3px solid var(--sun); }
+  .fm-pack img { width: 100%; height: auto; display: block; }
+  .fm-pack > div { padding: 22px 26px 22px 0; }
+  .fm-pack h2 { font-size: 26px; margin: 12px 0 8px; }
+  .fm-pack p { color: var(--ink-soft); margin: 0 0 12px; }
+  .fm-pack .fm-price s { font-size: 18px; color: var(--ink-soft); font-weight: 600; margin-left: 6px; }
+  @media (max-width: 860px) { .fm-pack { grid-template-columns: 1fr; } .fm-pack > div { padding: 0 20px 20px; } }
   .fm-h2 { font-size: 24px; margin: 8px 0 14px; }
   .fm-free { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
   .fm-free a { background: #e8f4f2; border-left: 5px solid var(--accent); border-radius: 14px; padding: 16px 18px; text-decoration: none; color: var(--ink); font-size: 15px; line-height: 1.45; }

@@ -16,6 +16,11 @@ Les Shorts sont la façon la plus rapide de faire découvrir une chaîne YouTube
 - **Les Shorts servent d'abord à se faire connaître.** À partir du 1er février 2027, seules les chaînes qui font au moins **10 millions de vues de Shorts sur 90 jours** partageront les revenus publicitaires des Shorts. Pour une petite chaîne, l'argent viendra des vidéos longues, que les Shorts font découvrir. Le détail est dans notre article sur [les nouvelles règles de monétisation YouTube 2027](/articles/monetisation-youtube-2027/).
 - **YouTube ne paie pas le contenu répétitif produit en masse.** Des Shorts faits avec l'IA, oui ; cent Shorts identiques avec une voix robotique, non. Chaque Short doit apporter quelque chose : une info, une astuce, une anecdote.
 
+<div class="note">
+<p>🎁 <strong>Guide gratuit :</strong> les 10 accroches qui retiennent sur un Short, avec un exemple pour chacune et les 5 erreurs qui font partir le spectateur. PDF de 5 pages, envoyé par e-mail.</p>
+<p><a class="btn" href="https://outilpedia.gumroad.com/l/accroches-shorts" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
+</div>
+
 ## Méthode 1 : découper vos vidéos longues en Shorts (la plus rentable)
 
 Si vous publiez déjà des vidéos longues, c'est la méthode à privilégier. Un Short tiré d'une vidéo longue peut renvoyer le spectateur vers elle, et c'est la vidéo longue qui rapporte.
@@ -66,6 +71,12 @@ Ces outils sont pratiques pour un plan d'illustration ou un Short ponctuel. Pour
 - **Des Shorts sans lien avec la chaîne.** Un Short viral sur un autre sujet attire des abonnés qui ne regarderont jamais vos vidéos longues.
 - **Tout automatiser sans relire.** C'est le meilleur moyen de tomber dans le « contenu répétitif » que YouTube ne monétise pas.
 - **Publier puis disparaître.** Le rythme compte plus que la perfection : mieux vaut un Short correct par jour que dix Shorts parfaits un seul mois.
+
+<div class="note">
+<p>📘 <strong>Vous voulez la méthode complète ?</strong> Notre guide « Shorts, Reels et TikTok avec l'IA » : trouver les sujets, écrire un script de 30 secondes, voix off ElevenLabs, montage vertical Pictory, découpage OpusClip, publication sur 3 plateformes et liens qui rapportent. 29 pages, 15 prompts et un calendrier de 30 jours.</p>
+<p><a class="btn" href="/formation-shorts-ia/">Découvrir le guide (39 €) →</a></p>
+<p>Ou commencez par <a href="https://outilpedia.gumroad.com/l/accroches-shorts" target="_blank" rel="noopener">les 10 accroches qui retiennent sur un Short (gratuit)</a>.</p>
+</div>
 
 ## Questions fréquentes
 

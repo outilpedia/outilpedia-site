@@ -66,6 +66,12 @@ Les outils ci-dessus découpent une vidéo **qui existe déjà**. Si vous partez
 
 La méthode complète pour enchaîner tout ça est dans notre guide [faire des Shorts YouTube avec l'IA](/articles/faire-shorts-youtube-ia/).
 
+<div class="note">
+<p>📘 <strong>Vous voulez la méthode complète ?</strong> Notre guide « Shorts, Reels et TikTok avec l'IA » : trouver les sujets, écrire un script de 30 secondes, voix off ElevenLabs, montage vertical Pictory, découpage OpusClip, publication sur 3 plateformes et liens qui rapportent. 29 pages, 15 prompts et un calendrier de 30 jours.</p>
+<p><a class="btn" href="/formation-shorts-ia/">Découvrir le guide (39 €) →</a></p>
+<p>Ou commencez par <a href="https://outilpedia.gumroad.com/l/accroches-shorts" target="_blank" rel="noopener">les 10 accroches qui retiennent sur un Short (gratuit)</a>.</p>
+</div>
+
 ## Questions fréquentes
 
 ### Existe-t-il une alternative gratuite à OpusClip ?

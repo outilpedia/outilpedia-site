@@ -82,6 +82,12 @@ Rappel utile : sur YouTube, les liens dans la description d'un Short ne sont pas
 4. Vérifier que chaque clip **commence par une phrase qui accroche** et se comprend sans contexte ; raccourcir si besoin.
 5. Harmoniser le style des sous-titres avec la chaîne, puis programmer un Short par jour, chacun relié à la vidéo longue.
 
+<div class="note">
+<p>📘 <strong>Vous voulez la méthode complète ?</strong> Notre guide « Shorts, Reels et TikTok avec l'IA » : trouver les sujets, écrire un script de 30 secondes, voix off ElevenLabs, montage vertical Pictory, découpage OpusClip, publication sur 3 plateformes et liens qui rapportent. 29 pages, 15 prompts et un calendrier de 30 jours.</p>
+<p><a class="btn" href="/formation-shorts-ia/">Découvrir le guide (39 €) →</a></p>
+<p>Ou commencez par <a href="https://outilpedia.gumroad.com/l/accroches-shorts" target="_blank" rel="noopener">les 10 accroches qui retiennent sur un Short (gratuit)</a>.</p>
+</div>
+
 ## Conclusion
 
 OpusClip est **l'un des outils les plus efficaces pour transformer une vidéo longue en Shorts**, Reels et TikTok. Il ne remplace pas votre regard : il faut trier ses propositions. Mais il supprime la partie la plus pénible du travail, découper, recadrer et sous-titrer. Testez-le gratuitement sur une de vos vidéos : si vous gardez au moins trois clips publiables, il vous fera gagner des heures chaque mois.
