@@ -91,6 +91,7 @@ Avec un bon script, une voix off soignée et dix minutes d'ajustements, Pictory 
 
 ## À lire aussi
 
+- [Pictory en français : est-ce que ça marche vraiment ?](/articles/pictory-en-francais/)
 - [Avis Pictory : notre test après des dizaines de vidéos](/articles/avis-pictory/)
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [Créer sa voix off avec ElevenLabs : le tutoriel pas à pas](/articles/tutoriel-voix-off-elevenlabs/)

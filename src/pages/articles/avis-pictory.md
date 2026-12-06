@@ -96,6 +96,7 @@ Pictory reste **l'un des meilleurs outils pour transformer un texte en vidéo**,
 
 ## À lire aussi
 
+- [Pictory en français : est-ce que ça marche vraiment ?](/articles/pictory-en-francais/)
 - [InVideo AI ou Pictory : lequel choisir ?](/articles/invideo-ou-pictory/)
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [Créer sa voix off avec ElevenLabs : le tutoriel pas à pas](/articles/tutoriel-voix-off-elevenlabs/)

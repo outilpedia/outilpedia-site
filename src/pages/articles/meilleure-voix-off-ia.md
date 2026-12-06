@@ -92,6 +92,7 @@ Pour une voix off IA en français qui ne sonne pas comme un robot, **ElevenLabs 
 
 ## À lire aussi
 
+- [ElevenLabs gratuit : peut-on l'utiliser sur une chaîne monétisée ?](/articles/elevenlabs-gratuit-usage-commercial/)
 - [Avis ElevenLabs : la meilleure voix off IA en français ?](/articles/avis-elevenlabs/)
 - [Créer sa voix off avec ElevenLabs : le tutoriel pas à pas](/articles/tutoriel-voix-off-elevenlabs/)
 - [Les meilleurs outils IA pour créer des vidéos](/articles/meilleurs-outils-ia-video/)
