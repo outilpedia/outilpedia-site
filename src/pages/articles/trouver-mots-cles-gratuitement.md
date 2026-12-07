@@ -119,6 +119,7 @@ Commencez par **les suggestions de Google** et **« Autres questions posées »*
 
 ## À lire aussi
 
+- [vidIQ gratuit ou payant : faut-il passer à Boost ?](/articles/vidiq-gratuit-ou-payant/)
 - [Google Search Console pour débutants : le guide pas à pas](/articles/google-search-console-debutant/)
 - [SEO pour débutants : attirer des visiteurs depuis Google](/articles/seo-debutant-attirer-visiteurs-google/)
 - [vidIQ, c'est quoi ? Notre avis](/articles/avis-vidiq/)

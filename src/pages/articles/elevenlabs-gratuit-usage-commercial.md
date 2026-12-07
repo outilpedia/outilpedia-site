@@ -52,7 +52,7 @@ Une chaîne pas encore monétisée mais qui vise la monétisation est un cas lim
 
 L'offre **Starter**, autour de **6 $ par mois** (un peu moins en paiement annuel), est la moins chère qui donne une **licence commerciale**. Elle inclut environ 30 minutes de voix off par mois, le clonage instantané de votre propre voix et la suppression de l'obligation de citer ElevenLabs.
 
-Pour une chaîne qui publie une à deux vidéos par semaine, Starter suffit. Au-delà, regardez l'offre Creator.
+Pour une chaîne qui publie une à deux vidéos par semaine, Starter suffit. Au-delà, regardez l'offre Creator : notre comparatif [Prix ElevenLabs : quelle offre choisir ?](/articles/prix-elevenlabs-quelle-offre/) vous aide à trancher.
 
 <p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Voir les offres ElevenLabs →</a></p>
 
@@ -94,6 +94,7 @@ La version gratuite d'ElevenLabs est parfaite **pour tester les voix et choisir 
 
 ## À lire aussi
 
+- [Prix ElevenLabs : Starter, Creator ou Pro, quelle offre choisir ?](/articles/prix-elevenlabs-quelle-offre/)
 - [Avis ElevenLabs : la voix off IA la plus naturelle en français ?](/articles/avis-elevenlabs/)
 - [Tutoriel : créer une voix off IA avec ElevenLabs](/articles/tutoriel-voix-off-elevenlabs/)
 - [Les meilleures voix off IA en français](/articles/meilleure-voix-off-ia/)

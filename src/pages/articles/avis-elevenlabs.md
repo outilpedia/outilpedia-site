@@ -91,6 +91,7 @@ Si vous créez des vidéos sans montrer votre visage, ou si vous n'aimez pas vot
 
 ## Pour aller plus loin
 
+- [Prix ElevenLabs : Starter, Creator ou Pro, quelle offre choisir ?](/articles/prix-elevenlabs-quelle-offre/)
 - [ElevenLabs gratuit : peut-on l'utiliser sur une chaîne monétisée ?](/articles/elevenlabs-gratuit-usage-commercial/)
 - [Créer une chaîne YouTube sans montrer son visage : les 4 outils IA qu'on utilise](/articles/creer-chaine-youtube-faceless-ia/)
 - [InVideo AI ou Pictory : lequel choisir ?](/articles/invideo-ou-pictory/)

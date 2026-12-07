@@ -54,7 +54,7 @@ vidIQ est **vraiment pratique**, mais **il faut un peu de temps pour maîtriser 
 | **Boost** | 19 $/mois | Idées quotidiennes, optimisation avancée, plus de recherches |
 | **Max** | 49 $/mois | Chaînes qui publient beaucoup, fonctions complètes |
 
-**La version gratuite suffit pour démarrer.** Passez à Boost quand vous publiez régulièrement et voulez plus d'idées et d'analyses.
+**La version gratuite suffit pour démarrer.** Passez à Boost quand vous publiez régulièrement et voulez plus d'idées et d'analyses. Le détail offre par offre : [vidIQ gratuit ou payant ?](/articles/vidiq-gratuit-ou-payant/)
 
 *Prix vérifiés le 21 novembre 2026.*
 
@@ -79,5 +79,6 @@ vidIQ est **un excellent outil pour choisir ses sujets**, surtout quand on déma
 
 ## Pour aller plus loin
 
+- [vidIQ gratuit ou payant : faut-il passer à Boost ou à Max ?](/articles/vidiq-gratuit-ou-payant/)
 - [Créer une chaîne YouTube sans montrer son visage : les 4 outils IA qu'on utilise](/articles/creer-chaine-youtube-faceless-ia/)
 - [Avis ElevenLabs : la meilleure voix off IA en français ?](/articles/avis-elevenlabs/)
