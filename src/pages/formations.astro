@@ -1,4 +1,6 @@
 ---
+import Prix from '../components/Prix.astro';
+import { PROMO } from '../data/promo.js';
 import Base from '../layouts/Base.astro';
 
 const guides = [
@@ -24,7 +26,7 @@ const guides = [
             <h2>{g.title}</h2>
             <p>{g.text}</p>
             <p class="fm-meta">{g.meta}</p>
-            <p class="fm-price">{g.prix} <span>Découvrir →</span></p>
+            <p class="fm-price"><span class="fm-amount"><Prix p={g.prix} /></span> <span>Découvrir →</span></p>
           </div>
         </a>
       ))}
@@ -36,7 +38,7 @@ const guides = [
         <span class="fm-badge">Pack complet</span>
         <h2>Les 5 guides Outilpedia réunis</h2>
         <p>Chaîne YouTube sans visage, Shorts avec l'IA, formation en ligne, WordPress et référencement Google : plus de 160 pages de méthodes, de prompts et de plans d'action.</p>
-        <p class="fm-price">119 € <s>185 €</s> <span>Voir le pack →</span></p>
+        <p class="fm-price"><span class="fm-amount"><span class="promo-only">83,30 € <s>185 €</s></span><span class="promo-off">119 € <s>185 €</s></span></span> <span>Voir le pack →</span></p>
       </div>
     </a>
 

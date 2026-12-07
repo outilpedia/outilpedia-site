@@ -1,0 +1,5 @@
+---
+import { PROMO, promoPrice } from '../data/promo.js';
+const { p } = Astro.props;
+---
+{PROMO.ACTIVE ? (<><span class="promo-only"><s class="prix-barre">{p}</s> {promoPrice(p)}</span><span class="promo-off">{p}</span></>) : p}

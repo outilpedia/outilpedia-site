@@ -286,3 +286,16 @@ p, li, figcaption, .lead, .section-sub { text-wrap: pretty; }
 .prose a[rel~="sponsored"]:not(.btn)::after { content: " ↗"; font-size: .85em; }
 .prose a[rel~="sponsored"]:not(.btn):hover { text-decoration-color: var(--coral); }
 @media (max-width: 600px) { .sc-text > span[aria-hidden] { display: none; } }
+
+/* Offre limitée (src/data/promo.js) */
+.promo-off { display: none; }
+html.promo-ended .promo-off { display: inline; }
+html.promo-ended .promo-only { display: none !important; }
+.prix-barre { opacity: .65; font-weight: 600; margin-right: 2px; }
+.promo-bar { background: var(--coral); color: #fff; text-align: center; font-size: 15px; line-height: 1.4; padding: 9px 16px; }
+.promo-bar a { color: #fff; font-weight: 800; text-decoration: underline; white-space: nowrap; }
+.fp-price .promo-only, .fp-price .promo-off { font-size: inherit !important; color: inherit !important; margin-left: 0 !important; font-weight: 800 !important; }
+.fp-price .prix-barre { font-size: 26px; }
+.fm-price .fm-amount, .fm-price .fm-amount span { font-size: inherit !important; color: inherit !important; }
+.fm-price .fm-amount s { font-size: 18px; color: var(--ink-soft); font-weight: 600; margin-left: 6px; }
+.fm-price .fm-amount .prix-barre { margin-left: 0; margin-right: 4px; }

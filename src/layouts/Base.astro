@@ -2,6 +2,7 @@
 import '@fontsource-variable/plus-jakarta-sans/wght.css';
 import '../styles/global.css';
 import { SITE, CATEGORIES } from '../data/site.js';
+import { PROMO } from '../data/promo.js';
 
 const { title, description = SITE.description, noindex = false, image = '/img/hero.webp', type = 'website', jsonld = null } = Astro.props;
 // Le nom du site n'est ajouté que si le titre reste court (Google coupe vers 60 caractères).
@@ -13,6 +14,7 @@ const path = Astro.url.pathname;
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
+    {PROMO.ACTIVE && <script is:inline set:html={`if(Date.now()>Date.parse("${PROMO.END}"))document.documentElement.classList.add("promo-ended")`} />}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="impact-site-verification" value="71727b78-0802-47c3-be88-255fd838c6ba" />
     <meta name="msvalidate.01" content="9A4834CBB23D77CEEA08EBBDB6AC415E" />
@@ -35,6 +37,7 @@ const path = Astro.url.pathname;
     {noindex && <meta name="robots" content="noindex" />}
   </head>
   <body>
+    {PROMO.ACTIVE && <div class="promo-bar promo-only">🎄 <strong>{PROMO.LABEL} : -{PROMO.PCT} % sur tous nos guides PDF</strong> jusqu’au 31 décembre, réduction appliquée automatiquement. <a href="/formations/">Voir les guides →</a></div>}
     <header class="site-header">
       <div class="wrap">
         <a class="logo" href="/">Outil<span>pedia</span></a>

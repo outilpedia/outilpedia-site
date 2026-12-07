@@ -1,4 +1,5 @@
 ---
+import Prix from '../components/Prix.astro';
 import Base from '../layouts/Base.astro';
 
 // Page de vente de la formation n° 4. Achat via Gumroad (vendeur officiel = Gumroad, TVA gérée).
@@ -63,7 +64,7 @@ const jsonld = [
           <li><strong>12 prompts IA</strong>, check-list et <strong>plan sur 14 jours</strong></li>
         </ul>
         <div class="fp-buy">
-          <a class="btn btn-big gumroad-button" href={GUMROAD} data-gumroad-overlay-checkout="true">Obtenir le guide · {PRIX}</a>
+          <a class="btn btn-big gumroad-button" href={GUMROAD} data-gumroad-overlay-checkout="true">Obtenir le guide · <Prix p={PRIX} /></a>
           <span class="fp-small">PDF téléchargeable immédiatement · Satisfait ou remboursé 30 jours</span>
         </div>
       </div>
@@ -138,7 +139,7 @@ const jsonld = [
           <li>Check-list de mise en ligne</li>
           <li>Plan sur 14 jours et routine d'entretien</li>
         </ul>
-        <p class="fp-price">{PRIX} <span>paiement unique</span></p>
+        <p class="fp-price"><Prix p={PRIX} /> <span>paiement unique</span></p>
         <a class="btn btn-big gumroad-button" href={GUMROAD} data-gumroad-overlay-checkout="true">Obtenir le guide maintenant</a>
         <p class="fp-small">Paiement sécurisé par Gumroad (carte ou PayPal) · Téléchargement immédiat · Satisfait ou remboursé 30 jours</p>
       </div>
