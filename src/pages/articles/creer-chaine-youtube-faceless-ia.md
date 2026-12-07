@@ -52,6 +52,11 @@ Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode compl
 
 ## Étape 1 : trouver des sujets que les gens cherchent, avec vidIQ
 
+<figure class="video">
+<div class="video-frame" data-yt="x8OH7lapoQ8"><a class="video-play" href="https://www.youtube.com/watch?v=x8OH7lapoQ8" title="Lire la vidéo" aria-label="Lire la vidéo : Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ"><img src="https://i.ytimg.com/vi/x8OH7lapoQ8/hqdefault.jpg" alt="Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ</figcaption>
+</figure>
+
 La première erreur des chaînes faceless, c'est de faire des vidéos sur des sujets que personne ne cherche. Avant d'écrire une ligne, on vérifie la demande avec **vidIQ**.
 
 Concrètement, on tape une idée (par exemple « faits insolites »), et vidIQ affiche :

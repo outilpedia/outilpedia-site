@@ -11,6 +11,11 @@ draft: false
 
 **vidIQ** est l'un des outils les plus utilisés par les YouTubeurs pour trouver des idées de vidéos, choisir leurs mots-clés et optimiser leurs titres. On l'utilise pour choisir les sujets de notre chaîne. Voici notre avis.
 
+<figure class="video">
+<div class="video-frame" data-yt="x8OH7lapoQ8"><a class="video-play" href="https://www.youtube.com/watch?v=x8OH7lapoQ8" title="Lire la vidéo" aria-label="Lire la vidéo : Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ"><img src="https://i.ytimg.com/vi/x8OH7lapoQ8/hqdefault.jpg" alt="Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ</figcaption>
+</figure>
+
 ## Notre avis en bref
 
 | | |
