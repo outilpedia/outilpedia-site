@@ -74,7 +74,7 @@ D'après notre usage au quotidien :
 *Prix relevés le 24 novembre 2026. Pictory propose régulièrement des promotions, notamment au moment du Black Friday : vérifiez le prix exact sur son site.*
 
 <div class="note promo">
-<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur chaque renouvellement de votre abonnement Pictory (mensuel ou annuel), sans date limite. Pictory l'a créé pour nos lecteurs francophones : saisissez-le quand vous prenez votre abonnement.</p>
+<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur chaque renouvellement de votre abonnement Pictory (mensuel ou annuel), sans date limite. Pictory l'a créé pour nos lecteurs francophones : saisissez-le quand vous prenez votre abonnement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
 </div>
 
 ## Pictory ou InVideo AI ?
@@ -100,6 +100,7 @@ Pictory reste **l'un des meilleurs outils pour transformer un texte en vidéo**,
 
 ## À lire aussi
 
+- [Code promo Pictory : OUTILPEDIA, -20 % sur vos renouvellements](/articles/code-promo-pictory/)
 - [Pictory en français : est-ce que ça marche vraiment ?](/articles/pictory-en-francais/)
 - [InVideo AI ou Pictory : lequel choisir ?](/articles/invideo-ou-pictory/)
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)

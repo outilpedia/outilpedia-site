@@ -5,6 +5,7 @@ export const ARTICLE_IMG = {
   'tutoriel-voix-off-elevenlabs': '/img/art-voix.webp',
   'tutoriel-pictory-texte-en-video': '/img/art-texte.webp',
   'avis-pictory': '/img/art-texte.webp',
+  'code-promo-pictory': '/img/art-texte.webp',
   'invideo-ou-pictory': '/img/art-texte.webp',
   'hebergement-wordpress-mutualise-ou-cloud': '/img/art-heberg.webp',
   'serveur-cloud-wordpress': '/img/art-heberg.webp',

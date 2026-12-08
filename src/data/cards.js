@@ -7,6 +7,7 @@ export const CARD_LABELS = {
   'avis-elevenlabs': ['Avis', 'ElevenLabs'],
   'avis-invideo-ai': ['Avis', 'InVideo AI'],
   'avis-pictory': ['Avis', 'Pictory'],
+  'code-promo-pictory': ['Code promo', 'Pictory -20 %'],
   'avis-opusclip': ['Avis', 'OpusClip'],
   'faire-shorts-youtube-ia': ['Guide', 'Shorts avec l\'IA'],
   'avis-brevo': ['Avis', 'Brevo'],

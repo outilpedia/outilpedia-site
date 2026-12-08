@@ -69,7 +69,7 @@ Avec Pictory, on colle le script et l'outil le découpe en **scènes, une par ph
 - Prix en hausse depuis novembre 2026 : l'offre Starter est passée à 29 $ au mois.
 
 <div class="note promo">
-<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur chaque renouvellement de votre abonnement Pictory (mensuel ou annuel), sans date limite. Pictory l'a créé pour nos lecteurs francophones : saisissez-le quand vous prenez votre abonnement.</p>
+<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur chaque renouvellement de votre abonnement Pictory (mensuel ou annuel), sans date limite. Pictory l'a créé pour nos lecteurs francophones : saisissez-le quand vous prenez votre abonnement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
 </div>
 
 <p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Tester Pictory gratuitement →</a></p>

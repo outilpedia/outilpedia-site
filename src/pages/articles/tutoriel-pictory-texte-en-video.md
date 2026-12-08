@@ -84,7 +84,7 @@ C'est l'étape qui fait la différence entre une vidéo moyenne et une bonne vid
 Pictory propose un **essai gratuit de 14 jours**, puis l'offre Starter à 29 $ par mois (25 $ par mois en abonnement annuel). Les prix ont augmenté en novembre 2026, et des promotions reviennent régulièrement : vérifiez le tarif exact sur le site. Notre analyse complète est dans l'[avis Pictory](/articles/avis-pictory/).
 
 <div class="note promo">
-<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur chaque renouvellement de votre abonnement Pictory (mensuel ou annuel), sans date limite. Pictory l'a créé pour nos lecteurs francophones : saisissez-le quand vous prenez votre abonnement.</p>
+<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur chaque renouvellement de votre abonnement Pictory (mensuel ou annuel), sans date limite. Pictory l'a créé pour nos lecteurs francophones : saisissez-le quand vous prenez votre abonnement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
 </div>
 
 <p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Tester Pictory pendant 14 jours →</a></p>
