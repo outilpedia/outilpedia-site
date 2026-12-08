@@ -96,6 +96,10 @@ L'essai gratuit donne 300 crédits (environ 10 minutes de vidéo), jusqu'à 3 pr
 
 **Notre conseil :** si vous comptiez vous abonner, l'offre à -50 % (jusqu'au 10 décembre) tombe au bon moment, surtout en annuel. Sinon, testez d'abord Pictory 3 avec l'essai gratuit, sans carte bancaire.
 
+<div class="note promo">
+<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur chaque renouvellement de votre abonnement Pictory (mensuel ou annuel), sans date limite. Pictory l'a créé pour nos lecteurs francophones : saisissez-le quand vous prenez votre abonnement.</p>
+</div>
+
 <p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Tester Pictory 3 gratuitement →</a></p>
 
 ## Notre avis sur Pictory 3

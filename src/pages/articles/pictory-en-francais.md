@@ -37,6 +37,10 @@ La différence de qualité est réelle : pour une chaîne sérieuse, utilisez un
 ### Les sous-titres
 Les sous-titres sont générés à partir du script, donc sans erreur de transcription : ce que vous avez écrit est ce qui s'affiche. Pensez seulement à relire les endroits où vous avez modifié l'orthographe pour aider la voix (voir plus bas).
 
+<div class="note promo">
+<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur chaque renouvellement de votre abonnement Pictory (mensuel ou annuel), sans date limite. Pictory l'a créé pour nos lecteurs francophones : saisissez-le quand vous prenez votre abonnement.</p>
+</div>
+
 <p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
 
 ## Ce qui coince

@@ -73,6 +73,10 @@ D'après notre usage au quotidien :
 
 *Prix relevés le 24 novembre 2026. Pictory propose régulièrement des promotions, notamment au moment du Black Friday : vérifiez le prix exact sur son site.*
 
+<div class="note promo">
+<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur chaque renouvellement de votre abonnement Pictory (mensuel ou annuel), sans date limite. Pictory l'a créé pour nos lecteurs francophones : saisissez-le quand vous prenez votre abonnement.</p>
+</div>
+
 ## Pictory ou InVideo AI ?
 
 - **Pictory** si vous écrivez vos propres scripts et voulez garder le contrôle des scènes. C'est notre choix.
