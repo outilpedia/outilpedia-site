@@ -9,6 +9,15 @@ const { title, description = SITE.description, noindex = false, image = '/img/he
 const fullTitle = title ? (title.length <= 48 ? `${title} | ${SITE.name}` : title) : `${SITE.name} — ${SITE.tagline}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname;
+// Identité de la marque pour Google (page d'accueil seulement) : nom, logo et comptes officiels.
+const siteLd = path === '/' ? {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': new URL('/#website', Astro.site).href, name: SITE.name, alternateName: ['Outilpedia.com', 'outilpedia.com'], url: Astro.site.href, inLanguage: 'fr-FR', description: SITE.description, publisher: { '@id': new URL('/#organization', Astro.site).href } },
+    { '@type': 'Organization', '@id': new URL('/#organization', Astro.site).href, name: SITE.name, alternateName: 'Outilpedia.com', url: Astro.site.href, logo: { '@type': 'ImageObject', url: new URL('/logo.png', Astro.site).href, width: 512, height: 512 }, description: SITE.description, email: 'contact@outilpedia.com',
+      sameAs: ['https://www.youtube.com/@outilpedia', 'https://fr.pinterest.com/outilpedia/', 'https://fr.quora.com/profile/R%C3%A9daction-Outilpedia', 'https://outilpedia.gumroad.com/'] },
+  ],
+} : null;
 ---
 <!doctype html>
 <html lang="fr">
@@ -32,6 +41,7 @@ const path = Astro.url.pathname;
     <meta property="og:image" content={new URL(image, Astro.site)} />
     <meta name="twitter:card" content="summary_large_image" />
     {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+    {siteLd && <script type="application/ld+json" set:html={JSON.stringify(siteLd)} />}
     <meta name="theme-color" content="#fff8f0" />
     <meta name="p:domain_verify" content="b57a71be334f34715656ed31f139b5cc" />
     {noindex && <meta name="robots" content="noindex" />}
