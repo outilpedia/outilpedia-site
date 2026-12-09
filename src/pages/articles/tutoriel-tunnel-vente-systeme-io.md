@@ -12,6 +12,11 @@ Un **tunnel de vente**, c'est simplement une suite de pages qui guide un visiteu
 
 <p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Créer mon compte Systeme.io gratuit →</a></p>
 
+<figure class="video">
+<div class="video-frame" data-yt="a6lFYpXuy18"><a class="video-play" href="https://www.youtube.com/watch?v=a6lFYpXuy18" title="Lire la vidéo" aria-label="Lire la vidéo : Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)"><img src="https://i.ytimg.com/vi/a6lFYpXuy18/hqdefault.jpg" alt="Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)</figcaption>
+</figure>
+
 ## Le tunnel qu'on va construire
 
 Un tunnel complet se compose généralement de quatre pages :

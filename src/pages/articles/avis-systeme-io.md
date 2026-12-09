@@ -11,6 +11,11 @@ draft: false
 
 **Systeme.io** promet de remplacer cinq ou six logiciels par un seul : pages de vente, tunnels, emailing, formations en ligne, blog, boutique et programme d'affiliation. Le tout avec une **offre gratuite** et sans commission sur vos ventes. Sur le papier, c'est l'outil idéal pour lancer un business en ligne sans budget. Dans la réalité ? Voici notre avis après l'avoir utilisé.
 
+<figure class="video">
+<div class="video-frame" data-yt="a6lFYpXuy18"><a class="video-play" href="https://www.youtube.com/watch?v=a6lFYpXuy18" title="Lire la vidéo" aria-label="Lire la vidéo : Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)"><img src="https://i.ytimg.com/vi/a6lFYpXuy18/hqdefault.jpg" alt="Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)</figcaption>
+</figure>
+
 ## Notre avis en bref
 
 | | |

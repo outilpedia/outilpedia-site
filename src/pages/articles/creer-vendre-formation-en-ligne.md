@@ -58,6 +58,11 @@ Pas besoin de studio :
 
 Notre conseil : un bon micro à 30-50 € améliore plus votre formation qu'une caméra chère.
 
+<figure class="video">
+<div class="video-frame" data-yt="a6lFYpXuy18"><a class="video-play" href="https://www.youtube.com/watch?v=a6lFYpXuy18" title="Lire la vidéo" aria-label="Lire la vidéo : Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)"><img src="https://i.ytimg.com/vi/a6lFYpXuy18/hqdefault.jpg" alt="Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)</figcaption>
+</figure>
+
 ## Étape 5 : choisir le site pour vendre ses cours en ligne
 
 C'est là que se joue le budget. Le site qui héberge vos cours doit aussi encaisser les paiements, envoyer les e-mails et donner l'accès à vos élèves. Deux plateformes françaises tout-en-un sortent du lot :
