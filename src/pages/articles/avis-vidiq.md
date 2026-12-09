@@ -5,7 +5,7 @@ seoTitle: "vidIQ, c'est quoi ? Avis, prix et version gratuite (2027)"
 description: "vidIQ, c'est quoi et ça vaut le coup ? Notre avis après usage : idées de vidéos, mots-clés, ce que fait la version gratuite, prix réels et défauts."
 category: video-et-ia
 date: 2026-11-21
-updated: 2026-12-02
+updated: 2026-12-09
 draft: false
 ---
 
@@ -82,8 +82,29 @@ vidIQ est **un excellent outil pour choisir ses sujets**, surtout quand on déma
 
 <p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Commencer avec vidIQ gratuitement →</a></p>
 
+## Questions fréquentes
+
+### vidIQ, c'est quoi en une phrase ?
+Un outil (site, application et extension de navigateur) qui vous aide à **choisir des sujets de vidéos qui ont des chances d'être vus** sur YouTube, puis à optimiser titres, descriptions et tags.
+
+### vidIQ est-il sûr pour ma chaîne ?
+Oui. vidIQ fait partie des services **certifiés par YouTube** : il passe par la connexion officielle de Google et n'automatise rien d'interdit (pas de fausses vues ni de faux abonnés). Votre chaîne ne risque rien à l'utiliser.
+
+### vidIQ est-il gratuit ?
+Il existe une **version gratuite sans limite de durée**, suffisante pour la recherche de mots-clés de base. Les idées quotidiennes illimitées et les analyses avancées demandent l'offre Boost. Comparatif complet : [vidIQ gratuit ou payant](/articles/vidiq-gratuit-ou-payant/).
+
+### vidIQ ou TubeBuddy ?
+Les deux sont certifiés par YouTube. TubeBuddy est fort sur la gestion en masse des vidéos (modifier plusieurs descriptions d'un coup, tests de miniatures). vidIQ est, selon nous, **meilleur pour trouver des idées de vidéos** et analyser la concurrence, ce qui compte le plus quand on démarre.
+
+### vidIQ sert-il aussi pour les Shorts ?
+Oui : la recherche de sujets et le suivi des concurrents fonctionnent aussi pour les vidéos courtes. Notre méthode complète pour les Shorts : [faire des Shorts YouTube avec l'IA](/articles/faire-shorts-youtube-ia/).
+
+<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Tester vidIQ gratuitement →</a></p>
+
 ## Pour aller plus loin
 
 - [vidIQ gratuit ou payant : faut-il passer à Boost ou à Max ?](/articles/vidiq-gratuit-ou-payant/)
+- [Trouver des mots-clés gratuitement : les outils et la méthode](/articles/trouver-mots-cles-gratuitement/)
+- [Monétisation YouTube en 2027 : ce qui change](/articles/monetisation-youtube-2027/)
 - [Créer une chaîne YouTube sans montrer son visage : les 4 outils IA qu'on utilise](/articles/creer-chaine-youtube-faceless-ia/)
 - [Avis ElevenLabs : la meilleure voix off IA en français ?](/articles/avis-elevenlabs/)

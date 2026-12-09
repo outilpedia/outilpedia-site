@@ -121,6 +121,7 @@ Et pour que ce thème léger donne tout son potentiel, installez-le sur un hébe
 
 ## À lire aussi
 
+- [Serveur cloud WordPress : dédié, mutualisé ou géré ?](/articles/serveur-cloud-wordpress/)
 - [Comment accélérer un site WordPress : 10 actions sans coder](/articles/accelerer-site-wordpress/)
 - [Les meilleures extensions WordPress en 2027](/articles/meilleures-extensions-wordpress/)
 - [Wix ou WordPress : lequel choisir pour créer son site ?](/articles/wix-ou-wordpress/)
