@@ -1,19 +1,15 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Créer et vendre sa première formation en ligne : la méthode en 7 étapes"
-seoTitle: "Créer une formation en ligne et la vendre : 7 étapes"
-description: "Comment créer et vendre une formation en ligne quand on débute : choisir le sujet, enregistrer, choisir la plateforme, vendre. Outils et budget."
+seoTitle: "Créer une formation en ligne et la vendre : guide 2027"
+description: "Créer une formation en ligne et vendre ses cours en ligne quand on débute : sujet, enregistrement, quel site choisir, prix et budget (moins de 50 €)."
 category: vendre-en-ligne
 date: 2026-11-21
+updated: 2026-12-09
 draft: false
 ---
 
-Vendre une formation en ligne est l'un des moyens les plus accessibles de gagner de l'argent sur internet : vous créez le contenu une fois, et vous pouvez le vendre des centaines de fois. Mais entre le choix du sujet, l'enregistrement, la plateforme et la vente, beaucoup de débutants se perdent. Voici la méthode, étape par étape, avec les outils adaptés à chaque budget.
-
-<div class="note promo" data-end="2026-12-02T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday</strong> · <strong>ElevenLabs</strong> : <strong>-55 %</strong> sur l'abonnement annuel Creator (99 $ pour toute l'année) et sur l'annuel Pro pour les nouveaux abonnés. Jusqu'au 1er décembre 2026.</p>
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Profiter de l'offre ElevenLabs →</a></p>
-</div>
+Vendre une formation en ligne est l'un des moyens les plus accessibles de gagner de l'argent sur internet : vous créez le contenu une fois, et vous pouvez le vendre des centaines de fois. Mais entre le choix du sujet, l'enregistrement, la plateforme et la vente, beaucoup de débutants se perdent. Voici comment **créer une formation en ligne** puis **vendre vos cours en ligne**, étape par étape, avec les outils adaptés à chaque budget (on peut démarrer pour moins de 50 €).
 
 <figure class="video">
 <div class="video-frame" data-yt="ptS0n3-gyUw"><a class="video-play" href="https://www.youtube.com/watch?v=ptS0n3-gyUw" title="Lire la vidéo" aria-label="Lire la vidéo : Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?"><img src="https://i.ytimg.com/vi/ptS0n3-gyUw/hqdefault.jpg" alt="Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -62,9 +58,9 @@ Pas besoin de studio :
 
 Notre conseil : un bon micro à 30-50 € améliore plus votre formation qu'une caméra chère.
 
-## Étape 5 : choisir sa plateforme
+## Étape 5 : choisir le site pour vendre ses cours en ligne
 
-C'est là que se joue le budget. Deux plateformes françaises tout-en-un sortent du lot :
+C'est là que se joue le budget. Le site qui héberge vos cours doit aussi encaisser les paiements, envoyer les e-mails et donner l'accès à vos élèves. Deux plateformes françaises tout-en-un sortent du lot :
 
 | | Systeme.io | LearnyBox |
 |---|---|---|
@@ -75,7 +71,7 @@ C'est là que se joue le budget. Deux plateformes françaises tout-en-un sortent
 - **Vous débutez :** <a href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Systeme.io</a>, pour démarrer sans rien payer.
 - **Vous avez déjà des élèves ou un organisme de formation :** <a href="https://learnybox.com/aff/redaction-outilpedia/" rel="sponsored nofollow" target="_blank">LearnyBox</a>, pour une académie plus professionnelle.
 
-Le comparatif détaillé : [Systeme.io ou LearnyBox](/articles/systeme-io-ou-learnybox/).
+Le comparatif détaillé : [Systeme.io ou LearnyBox](/articles/systeme-io-ou-learnybox/). Vous voulez voir aussi Podia, Teachable ou Kajabi ? Notre classement : [la meilleure plateforme pour vendre ses formations en ligne](/articles/meilleure-plateforme-vendre-formation-en-ligne/).
 
 ## Étape 6 : fixer son prix
 
@@ -115,6 +111,28 @@ Toutes ces étapes se font dans Systeme.io ou LearnyBox, sans autre outil.
 Créer une formation en ligne est à la portée de tous, à condition de **valider son sujet avant de produire** et de **choisir un outil adapté à son budget**. Pour un premier lancement, Systeme.io et son offre gratuite permettent de tout tester sans risque. Quand votre activité grandit, LearnyBox offre une académie plus complète.
 
 <p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Lancer ma formation gratuitement avec Systeme.io →</a></p>
+
+## Questions fréquentes
+
+### Combien coûte la création d'une formation en ligne ?
+Moins de 50 € pour démarrer : la plateforme peut être gratuite (offre gratuite de <a href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Systeme.io</a>), l'enregistrement se fait avec un logiciel gratuit comme OBS, et un micro USB coûte 30 à 50 €. Le vrai coût, c'est votre temps.
+
+### Combien de temps faut-il pour créer une formation en ligne ?
+Pour une première **mini-formation** (1 à 2 heures de vidéo), comptez en général 2 à 4 semaines à temps partiel : une semaine pour valider le sujet et faire le plan, le reste pour enregistrer et monter. Commencez petit : une mini-formation vendue vaut mieux qu'une grosse formation jamais terminée.
+
+### Quel est le meilleur site pour vendre ses cours en ligne ?
+Pour débuter sans budget, **Systeme.io** : offre gratuite, aucune commission sur vos ventes, tunnels et e-mails inclus. Pour une académie plus complète, **LearnyBox**. Le comparatif des 5 principales plateformes : [meilleure plateforme pour vendre ses formations](/articles/meilleure-plateforme-vendre-formation-en-ligne/).
+
+### Faut-il un statut pour vendre une formation en ligne ?
+Oui : vendre régulièrement est une activité professionnelle. En France, le statut de **micro-entrepreneur** est le plus simple pour démarrer. Dans un autre pays, renseignez-vous sur le statut local avant votre première vente.
+
+### Faut-il la certification Qualiopi ?
+Non, sauf si vous voulez que votre formation soit **finançable par le CPF** ou par des fonds publics en France. Pour vendre directement à des particuliers, elle n'est pas nécessaire.
+
+### Peut-on créer une formation sans montrer son visage ?
+Oui : enregistrement d'écran, diapositives commentées et voix off suffisent. Si vous ne voulez pas utiliser votre propre voix, une voix de synthèse comme <a href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">ElevenLabs</a> donne un rendu naturel en français.
+
+<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Créer ma formation gratuitement avec Systeme.io →</a></p>
 
 ## Pour aller plus loin
 

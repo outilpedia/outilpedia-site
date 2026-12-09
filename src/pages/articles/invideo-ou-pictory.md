@@ -15,11 +15,6 @@ draft: false
 <p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
 </div>
 
-<div class="note promo" data-end="2026-12-02T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday</strong> · <strong>ElevenLabs</strong> : <strong>-55 %</strong> sur l'abonnement annuel Creator (99 $ pour toute l'année) et sur l'annuel Pro pour les nouveaux abonnés. Jusqu'au 1er décembre 2026.</p>
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Profiter de l'offre ElevenLabs →</a></p>
-</div>
-
 On utilise Pictory au quotidien pour nos vidéos. InVideo AI, on l'a étudié en détail à partir de sa documentation et de ses offres officielles ; un test complet en production arrive sur Outilpedia. On vous le précise pour que vous sachiez d'où vient chaque avis.
 
 <figure class="video">

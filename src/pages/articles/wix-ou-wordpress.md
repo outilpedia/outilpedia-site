@@ -10,11 +10,6 @@ draft: false
 
 C'est la question que tout le monde se pose avant de créer son site : **Wix ou WordPress** ? Les deux sont excellents, mais ils ne s'adressent pas du tout au même profil. Voici comment choisir, sans jargon.
 
-<div class="note promo" data-end="2026-12-01T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday</strong> · <strong>Cloudways</strong> : <strong>-80 % pendant 2 mois</strong> sur tous les serveurs et options, avec le code <strong>BFCM802</strong>, plus migrations gratuites illimitées. Jusqu'au lundi 30 novembre 2026.</p>
-<p><a class="btn" href="https://cloudways.pxf.io/GbWQoB" rel="sponsored nofollow" target="_blank">Profiter de l'offre Cloudways →</a></p>
-</div>
-
 <figure class="video">
 <div class="video-frame" data-yt="1LYv-WURBrY"><a class="video-play" href="https://www.youtube.com/watch?v=1LYv-WURBrY" title="Lire la vidéo" aria-label="Lire la vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways"><img src="https://i.ytimg.com/vi/1LYv-WURBrY/hqdefault.jpg" alt="Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
 <figcaption>En vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways</figcaption>

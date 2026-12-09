@@ -16,11 +16,6 @@ Créer une vidéo de qualité demandait autrefois une caméra, un micro, des heu
 <p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
 </div>
 
-<div class="note promo" data-end="2026-12-02T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday</strong> · <strong>ElevenLabs</strong> : <strong>-55 %</strong> sur l'abonnement annuel Creator (99 $ pour toute l'année) et sur l'annuel Pro pour les nouveaux abonnés. Jusqu'au 1er décembre 2026.</p>
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Profiter de l'offre ElevenLabs →</a></p>
-</div>
-
 <figure class="video">
 <div class="video-frame" data-yt="ZKp1w-ZDmaY"><a class="video-play" href="https://www.youtube.com/watch?v=ZKp1w-ZDmaY" title="Lire la vidéo" aria-label="Lire la vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise"><img src="https://i.ytimg.com/vi/ZKp1w-ZDmaY/hqdefault.jpg" alt="Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
 <figcaption>En vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise</figcaption>
