@@ -12,7 +12,7 @@ draft: false
 
 <div class="note promo" data-end="2026-12-11T08:00:00Z">
 <p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>-50 %</strong> sur les abonnements mensuels et annuels, réduction appliquée automatiquement (sans code). <strong>Prolongée jusqu'au 10 décembre 2026.</strong></p>
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
 </div>
 
 <div class="note promo" data-end="2026-12-02T08:00:00Z">
@@ -72,7 +72,7 @@ Avec Pictory, on colle le script et l'outil le découpe en **scènes, une par ph
 <p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur votre abonnement Pictory (mensuel ou annuel), <strong>dès le premier paiement</strong> et à chaque renouvellement, sans date limite. Passez par notre lien, puis saisissez le code au moment du paiement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
 </div>
 
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Tester Pictory gratuitement →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Tester Pictory gratuitement →</a></p>
 
 ## InVideo AI : la vidéo entière en une consigne
 

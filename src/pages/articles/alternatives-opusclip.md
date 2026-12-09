@@ -54,7 +54,7 @@ Si vous faites peu de Shorts, CapCut suffit : sous-titres automatiques, recadrag
 
 Les outils ci-dessus découpent une vidéo **qui existe déjà**. Si vous partez de zéro, sans vous filmer, [Pictory](/articles/avis-pictory/) crée la vidéo à partir d'un texte : images d'illustration, voix off, sous-titres, au format vertical pour les Shorts. C'est l'outil que nous utilisons pour nos propres vidéos sans visage.
 
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
 
 ## Quelle alternative choisir ?
 

@@ -12,7 +12,7 @@ draft: false
 
 <div class="note promo" data-end="2026-12-11T08:00:00Z">
 <p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>-50 %</strong> sur les abonnements mensuels et annuels, réduction appliquée automatiquement (sans code). <strong>Prolongée jusqu'au 10 décembre 2026.</strong></p>
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
 </div>
 
 **Nouveau :** Pictory passe à la version 3, avec un agent vidéo IA. Voir [Pictory 3 : nouveautés et avis](/articles/pictory-3-agent-video-ia/).
@@ -27,7 +27,7 @@ draft: false
 | **Prix** | Essai gratuit de 14 jours, puis 29 $ par mois (25 $ en annuel) |
 | **Notre note** | 8,5/10 |
 
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
 
 <figure class="video">
 <div class="video-frame" data-yt="Sgvk437ojcg"><a class="video-play" href="https://www.youtube.com/watch?v=Sgvk437ojcg" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)"><img src="https://i.ytimg.com/vi/Sgvk437ojcg/hqdefault.jpg" alt="Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -96,7 +96,7 @@ Le comparatif complet : [InVideo AI ou Pictory : lequel choisir ?](/articles/inv
 
 Pictory reste **l'un des meilleurs outils pour transformer un texte en vidéo**, surtout pour une chaîne YouTube sans visage. Sa banque d'images, ses effets simples et la synchronisation de la voix font gagner des heures chaque semaine. Sa hausse de prix récente le rend moins accessible : profitez de l'essai gratuit de 14 jours pour vérifier qu'il colle à votre façon de travailler, et prenez l'abonnement annuel si vous l'adoptez.
 
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Tester Pictory pendant 14 jours →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Tester Pictory pendant 14 jours →</a></p>
 
 ## À lire aussi
 

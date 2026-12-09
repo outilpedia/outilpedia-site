@@ -13,7 +13,7 @@ Créer une vidéo de qualité demandait autrefois une caméra, un micro, des heu
 
 <div class="note promo" data-end="2026-12-11T08:00:00Z">
 <p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>-50 %</strong> sur les abonnements mensuels et annuels, réduction appliquée automatiquement (sans code). <strong>Prolongée jusqu'au 10 décembre 2026.</strong></p>
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
 </div>
 
 <div class="note promo" data-end="2026-12-02T08:00:00Z">
@@ -67,7 +67,7 @@ Deux approches :
 - **Pictory** part de **votre script** : il le découpe en scènes, propose des images et des vidéos pour chacune, synchronise votre voix off et ajoute les sous-titres. C'est notre outil de montage au quotidien. Essai gratuit de 14 jours, puis 29 $ par mois (25 $ en annuel).
 - **InVideo AI** part d'une **simple consigne** : il écrit le script, choisit les images, ajoute la voix et monte le tout. Plus rapide, mais le résultat est plus générique si on ne le retravaille pas. Offre gratuite avec filigrane, puis environ 20 à 25 $ par mois.
 
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Essayer Pictory →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory →</a></p>
 
 Nos avis : [Avis Pictory](/articles/avis-pictory/), [Avis InVideo AI](/articles/avis-invideo-ai/) et le duel [InVideo AI ou Pictory](/articles/invideo-ou-pictory/).
 

@@ -47,7 +47,7 @@ Pas encore de vidéos longues ? Vous pouvez fabriquer des Shorts directement, av
 4. **Assembler la vidéo.** [Pictory](/articles/avis-pictory/) transforme un script en vidéo : il choisit des images d'illustration, cale la voix et ajoute les sous-titres. Choisissez le format vertical 9:16 au moment de créer le projet. C'est l'outil que nous utilisons pour nos propres vidéos ; notre [tutoriel Pictory](/articles/tutoriel-pictory-texte-en-video/) montre chaque étape.
 5. **Vérifier avant de publier.** Une image hors sujet, un mot mal prononcé ou un sous-titre décalé suffisent à faire décrocher le spectateur dans les deux premières secondes.
 
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
 
 ## Et les outils IA gratuits de YouTube ?
 

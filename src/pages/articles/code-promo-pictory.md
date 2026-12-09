@@ -12,7 +12,7 @@ Vous cherchez un code promo Pictory qui marche vraiment ? Nous avons demandé à
 
 <div class="note promo">
 <p>🎁 <strong>Code promo Pictory : OUTILPEDIA</strong> · <strong>-20 %</strong> sur votre abonnement (mensuel ou annuel), <strong>dès le premier paiement</strong> et à chaque renouvellement, <strong>sans date limite</strong>. Code exclusif, créé par Pictory pour les lecteurs d'Outilpedia.</p>
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
 </div>
 
 <div class="note promo" data-end="2026-12-11T08:00:00Z">
@@ -47,7 +47,7 @@ Calculé sur les prix publics de Pictory (relevés le 24 novembre 2026) :
 
 ## Comment utiliser le code promo Pictory
 
-1. **Créez votre compte** depuis [notre lien Pictory](https://pictory.ai?fpr=francis-8680e6) : vous profitez de l'essai gratuit de 14 jours, sans rien payer.
+1. **Créez votre compte** depuis [notre lien Pictory](https://pictory.ai?fpr=outilpedia) : vous profitez de l'essai gratuit de 14 jours, sans rien payer.
 2. **Testez l'outil** sur une vraie vidéo. Notre [tutoriel Pictory pas à pas](/articles/tutoriel-pictory-texte-en-video/) vous fait gagner du temps.
 3. **Choisissez votre offre** (Starter suffit pour démarrer une chaîne).
 4. **Au moment du paiement, saisissez OUTILPEDIA** dans le champ prévu pour le code promo.
@@ -95,7 +95,7 @@ Oui : 14 jours, pour créer vos premières vidéos avant de payer quoi que ce so
 
 Le code **OUTILPEDIA** est le seul code Pictory exclusif pour un public francophone que nous connaissons : -20 % sur votre abonnement, dès le premier paiement et à chaque renouvellement, sans date limite. Testez Pictory gratuitement pendant 14 jours, puis saisissez le code au moment de vous abonner.
 
-<p><a class="btn" href="https://pictory.ai?fpr=francis-8680e6" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
+<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
 
 ## À lire aussi
 
