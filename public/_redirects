@@ -1,14 +1,16 @@
 # Adresses courtes à dire ou écrire dans les vidéos YouTube (liens externes non cliquables
 # depuis le 05/12/2026). Une ligne par adresse : chemin  destination  code.
-/pictory  https://pictory.ai?fpr=outilpedia  302
-/elevenlabs  https://try.elevenlabs.io/deimrkt38ka3  302
-/vidiq  https://vidiq.com/outilpedia  302
-/systeme  https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64  302
-/learnybox  https://learnybox.com/aff/redaction-outilpedia/  302
-/cloudways  https://cloudways.pxf.io/GbWQoB  302
-/nordvpn  https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927  302
-/nordpass  https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927  302
-/opusclip  https://opus.pro/?via=francis  302
+# Cloudflare ajoute un « / » à la fin de la destination : on termine donc chaque lien
+# affilié par un paramètre sans importance (utm_source, aff_sub, subId1) pour protéger l'identifiant.
+/pictory  https://pictory.ai/?fpr=outilpedia&utm_source=outilpedia  302
+/elevenlabs  https://try.elevenlabs.io/deimrkt38ka3?utm_source=outilpedia  302
+/vidiq  https://vidiq.com/outilpedia?utm_source=outilpedia  302
+/systeme  https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64&utm_source=outilpedia  302
+/learnybox  https://learnybox.com/aff/redaction-outilpedia/?utm_source=outilpedia  302
+/cloudways  https://cloudways.pxf.io/GbWQoB?subId1=outilpedia  302
+/nordvpn  https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927&aff_sub=outilpedia  302
+/nordpass  https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927&aff_sub=outilpedia  302
+/opusclip  https://opus.pro/?via=francis&utm_source=outilpedia  302
 /guide-youtube  https://outilpedia.gumroad.com/l/guide-gratuit-youtube-2027  302
 /checklist-formation  https://outilpedia.gumroad.com/l/check-list-formation-en-ligne  302
 /checklist-wordpress  https://outilpedia.gumroad.com/l/check-list-securite-wordpress  302
