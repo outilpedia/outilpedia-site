@@ -15,10 +15,6 @@ Vous cherchez un code promo Pictory qui marche vraiment ? Nous avons demandé à
 <p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
 </div>
 
-<div class="note promo" data-end="2026-12-11T08:00:00Z">
-<p>🔥 <strong>Jusqu'au 10 décembre 2026</strong> : Pictory prolonge son offre Black Friday, <strong>-50 %</strong> sur les abonnements mensuels et annuels, appliquée automatiquement. C'est le meilleur moment pour prendre votre premier abonnement : au paiement, comparez avec le code OUTILPEDIA et gardez la réduction la plus forte.</p>
-</div>
-
 ## Le code en bref
 
 | | |

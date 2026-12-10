@@ -10,11 +10,6 @@ draft: false
 
 **InVideo AI** et **Pictory** sont les deux outils les plus utilisés pour créer des vidéos avec l'intelligence artificielle, notamment pour les chaînes YouTube sans visage. Ils promettent la même chose : une vidéo prête à publier sans savoir monter. Mais ils ne fonctionnent pas du tout de la même façon, et le bon choix dépend surtout de **votre manière de travailler**.
 
-<div class="note promo" data-end="2026-12-11T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>-50 %</strong> sur les abonnements mensuels et annuels, réduction appliquée automatiquement (sans code). <strong>Prolongée jusqu'au 10 décembre 2026.</strong></p>
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
-</div>
-
 On utilise Pictory au quotidien pour nos vidéos. InVideo AI, on l'a étudié en détail à partir de sa documentation et de ses offres officielles ; un test complet en production arrive sur Outilpedia. On vous le précise pour que vous sachiez d'où vient chaque avis.
 
 <figure class="video">

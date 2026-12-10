@@ -11,8 +11,8 @@ draft: false
 C'est la question que tout le monde se pose avant de créer son site : **Wix ou WordPress** ? Les deux sont excellents, mais ils ne s'adressent pas du tout au même profil. Voici comment choisir, sans jargon.
 
 <figure class="video">
-<div class="video-frame" data-yt="1LYv-WURBrY"><a class="video-play" href="https://www.youtube.com/watch?v=1LYv-WURBrY" title="Lire la vidéo" aria-label="Lire la vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways"><img src="https://i.ytimg.com/vi/1LYv-WURBrY/hqdefault.jpg" alt="Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
-<figcaption>En vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways</figcaption>
+<div class="video-frame" data-yt="GgcBs5GLMps"><a class="video-play" href="https://www.youtube.com/watch?v=GgcBs5GLMps" title="Lire la vidéo" aria-label="Lire la vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?"><img src="https://i.ytimg.com/vi/GgcBs5GLMps/hqdefault.jpg" alt="Wix ou WordPress : lequel choisir pour créer son site en 2026 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?</figcaption>
 </figure>
 
 ## La différence en une phrase
@@ -72,6 +72,11 @@ C'est la question que tout le monde se pose avant de créer son site : **Wix ou 
 - les performances dépendent beaucoup de l'**hébergeur** choisi.
 
 ## Le point clé de WordPress : bien choisir son hébergement
+
+<figure class="video">
+<div class="video-frame" data-yt="1LYv-WURBrY"><a class="video-play" href="https://www.youtube.com/watch?v=1LYv-WURBrY" title="Lire la vidéo" aria-label="Lire la vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways"><img src="https://i.ytimg.com/vi/1LYv-WURBrY/hqdefault.jpg" alt="Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Site ultra rapide en 15 minutes : créer un site WordPress avec Cloudways</figcaption>
+</figure>
 
 Un WordPress lent fait fuir les visiteurs. Deux options :
 

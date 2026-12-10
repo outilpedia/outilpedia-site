@@ -12,11 +12,6 @@ Pictory, l'outil que nous utilisons pour monter nos vidéos sans visage, change 
 
 Voici ce qui change concrètement, comment ça marche, ce que ça coûte et ce qu'on en pense pour une chaîne YouTube sans visage.
 
-<div class="note promo" data-end="2026-12-11T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>-50 %</strong> sur les abonnements mensuels et annuels, réduction appliquée automatiquement. <strong>Jusqu'au 10 décembre 2026.</strong></p>
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
-</div>
-
 ## Pictory 3 en bref
 
 | | |

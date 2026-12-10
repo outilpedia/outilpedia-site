@@ -10,6 +10,11 @@ draft: false
 
 **Hostinger ou Wix** : deux noms qui reviennent sans cesse quand on veut créer un site à petit prix. Pourtant, ils ne vendent pas tout à fait la même chose. Wix est avant tout un **créateur de site tout-en-un**. Hostinger est d'abord un **hébergeur**, qui propose aussi son propre créateur de site. Voici comment choisir sans vous tromper.
 
+<figure class="video">
+<div class="video-frame" data-yt="GgcBs5GLMps"><a class="video-play" href="https://www.youtube.com/watch?v=GgcBs5GLMps" title="Lire la vidéo" aria-label="Lire la vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?"><img src="https://i.ytimg.com/vi/GgcBs5GLMps/hqdefault.jpg" alt="Wix ou WordPress : lequel choisir pour créer son site en 2026 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?</figcaption>
+</figure>
+
 ## La différence en une phrase
 
 - **Wix**, c'est un site que vous **louez** : hébergement, sécurité et éditeur sont fournis dans un seul abonnement, mais le site reste chez Wix.

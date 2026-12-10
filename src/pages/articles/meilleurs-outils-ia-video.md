@@ -11,11 +11,6 @@ draft: false
 
 Créer une vidéo de qualité demandait autrefois une caméra, un micro, des heures de montage et parfois toute une équipe. En 2026, **l'intelligence artificielle** permet de tout faire seul, sans même apparaître à l'écran. Voici les meilleurs outils IA pour chaque étape de la création d'une vidéo, ceux que nous utilisons et ceux que nous recommandons.
 
-<div class="note promo" data-end="2026-12-11T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>-50 %</strong> sur les abonnements mensuels et annuels, réduction appliquée automatiquement (sans code). <strong>Prolongée jusqu'au 10 décembre 2026.</strong></p>
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
-</div>
-
 <figure class="video">
 <div class="video-frame" data-yt="ZKp1w-ZDmaY"><a class="video-play" href="https://www.youtube.com/watch?v=ZKp1w-ZDmaY" title="Lire la vidéo" aria-label="Lire la vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise"><img src="https://i.ytimg.com/vi/ZKp1w-ZDmaY/hqdefault.jpg" alt="Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
 <figcaption>En vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise</figcaption>

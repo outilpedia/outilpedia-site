@@ -10,11 +10,6 @@ draft: false
 
 Vous voulez lancer une chaîne YouTube, mais vous ne voulez pas montrer votre visage, vous n'aimez pas votre voix, et le montage vous fait peur ? Bonne nouvelle : ces trois obstacles se contournent aujourd'hui avec quelques outils d'intelligence artificielle. C'est ce qu'on appelle une **chaîne « faceless »**, une chaîne sans visage.
 
-<div class="note promo" data-end="2026-12-11T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday prolongée</strong> · <strong>Pictory</strong> : <strong>-50 %</strong> sur les abonnements mensuels et annuels, réduction appliquée automatiquement (sans code). <strong>Prolongée jusqu'au 10 décembre 2026.</strong></p>
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Profiter de l'offre Pictory →</a></p>
-</div>
-
 Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode complète, étape par étape, avec les outils qu'on utilise vraiment, ce qu'ils font bien, ce qui coince, et ce que ça coûte.
 
 <figure class="video">

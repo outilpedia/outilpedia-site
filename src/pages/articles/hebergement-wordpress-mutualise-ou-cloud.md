@@ -79,6 +79,11 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 
 <p><a class="btn" href="https://cloudways.pxf.io/GbWQoB" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours) →</a></p>
 
+<figure class="video">
+<div class="video-frame" data-yt="GgcBs5GLMps"><a class="video-play" href="https://www.youtube.com/watch?v=GgcBs5GLMps" title="Lire la vidéo" aria-label="Lire la vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?"><img src="https://i.ytimg.com/vi/GgcBs5GLMps/hqdefault.jpg" alt="Wix ou WordPress : lequel choisir pour créer son site en 2026 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?</figcaption>
+</figure>
+
 ## Alors, lequel choisir ?
 
 - **Vous lancez votre premier site, avec un petit budget :** un mutualisé suffit largement. Notez simplement le prix de renouvellement avant de payer.

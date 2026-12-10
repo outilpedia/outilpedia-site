@@ -1,6 +1,7 @@
 // Vidéos de la chaîne YouTube Outilpedia, de la plus récente à la plus ancienne.
 // Pour en ajouter une : copier une ligne, mettre l'identifiant YouTube, le titre et l'article associé.
 export const VIDEOS = [
+  { id: 'GgcBs5GLMps', title: 'Wix ou WordPress : lequel choisir pour créer son site en 2026 ?', article: '/articles/wix-ou-wordpress/' },
   { id: 'a6lFYpXuy18', title: 'Créer un tunnel de vente 100 % gratuit avec Systeme.io', article: '/articles/tutoriel-tunnel-vente-systeme-io/' },
   { id: 'x8OH7lapoQ8', title: 'Trouver des idées de vidéos qui font des vues avec vidIQ', article: '/articles/avis-vidiq/' },
   { id: 'Sgvk437ojcg', title: 'Transformer un texte en vidéo YouTube en 10 minutes avec Pictory', article: '/articles/tutoriel-pictory-texte-en-video/' },
