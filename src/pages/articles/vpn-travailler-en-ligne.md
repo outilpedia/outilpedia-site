@@ -10,11 +10,6 @@ draft: false
 
 Vous gérez une chaîne YouTube, une boutique, des formations ou des clients depuis votre ordinateur ? Vos comptes en ligne sont votre outil de travail. Un **VPN** fait partie des protections simples qui évitent les mauvaises surprises. Il ne fait pas tout, et on vous dit aussi ce qu'il ne fait pas.
 
-<div class="note promo" data-end="2026-12-10T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday</strong> · <strong>NordVPN</strong> : <strong>jusqu'à -78 %</strong> sur les abonnements de 2 ans, <strong>+ 3 mois offerts</strong>, garantie satisfait ou remboursé 30 jours. Jusqu'au 9 décembre 2026.</p>
-<p><a class="btn" href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927" rel="sponsored nofollow" target="_blank">Profiter de l'offre NordVPN →</a></p>
-</div>
-
 ## Un VPN, c'est quoi, en une phrase ?
 
 Un VPN crée un **tunnel chiffré** entre votre appareil et Internet. Le réseau sur lequel vous êtes (Wi-Fi d'un café, d'un hôtel, d'un espace de coworking) ne voit plus ce que vous faites, et les sites voient l'adresse du serveur VPN au lieu de la vôtre.

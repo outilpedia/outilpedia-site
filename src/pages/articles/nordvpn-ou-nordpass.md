@@ -11,11 +11,6 @@ draft: false
 
 Vous travaillez en ligne (chaîne YouTube, boutique, formations, affiliation) et vous voulez mieux protéger vos comptes ? Vous tombez vite sur deux produits de la même entreprise : **NordVPN** et **NordPass**. Ils n'ont rien à voir l'un avec l'autre, et la question n'est pas tant « lequel » que « lequel en premier ». Voici comment trancher.
 
-<div class="note promo" data-end="2026-12-10T08:00:00Z">
-<p>🔥 <strong>Offre Black Friday</strong> · <strong>NordVPN</strong> : <strong>jusqu'à -78 %</strong> sur les abonnements de 2 ans, <strong>+ 3 mois offerts</strong>, garantie satisfait ou remboursé 30 jours. Jusqu'au 9 décembre 2026.</p>
-<p><a class="btn" href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927" rel="sponsored nofollow" target="_blank">Profiter de l'offre NordVPN →</a></p>
-</div>
-
 ## La différence en une phrase
 
 - **NordVPN** protège **vos connexions** : il chiffre ce qui sort de votre appareil, surtout utile sur un Wi-Fi public ou à l'étranger.
