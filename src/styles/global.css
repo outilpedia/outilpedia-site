@@ -301,3 +301,9 @@ html.promo-ended .promo-only { display: none !important; }
 .fm-price .fm-amount .prix-barre { margin-left: 0; margin-right: 4px; }
 
 .stack .btn { white-space: nowrap; }
+
+/* Encadré « pack démarrage » (liste e-mail Systeme.io via /pack) */
+.leadbox { margin: 40px 0 0; padding: 24px 24px 26px; border: 2px dashed var(--sun, #ffc65c); border-radius: 20px; background: #fffaf0; text-align: center; }
+.leadbox .lb-kicker { margin: 0; font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #b7791f; }
+.leadbox .lb-title { margin: 6px 0 8px; font-size: 1.25rem; font-weight: 800; line-height: 1.3; }
+.leadbox .lb-text { margin: 0 auto 16px; max-width: 560px; font-size: .95rem; }
