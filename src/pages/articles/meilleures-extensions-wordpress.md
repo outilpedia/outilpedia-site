@@ -124,7 +124,7 @@ Pour un nouveau site WordPress : **Rank Math**, **le cache de votre hébergeur**
 
 Et si votre site reste lent malgré tout, regardez du côté de l'hébergement : un **cloud géré** comme Cloudways fournit le cache, les sauvegardes et le certificat SSL, sans gérer de serveur. Notre [avis complet sur Cloudways](/articles/avis-cloudways/) explique pour qui c'est un bon choix.
 
-<p><a class="btn" href="https://cloudways.pxf.io/GbWQoB" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours, sans carte) →</a></p>
+<p><a class="btn" href="/go/cloudways/meilleures-extensions-wordpress-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours, sans carte) →</a></p>
 
 <p class="small">Informations vérifiées en décembre 2026 sur les pages officielles des extensions (wordpress.org) ; les fonctions et les prix peuvent évoluer. Certains liens de cette page sont des liens partenaires : si vous vous abonnez, nous touchons une commission, sans surcoût pour vous. <a href="/mention-affiliation/">En savoir plus</a>.</p>
 

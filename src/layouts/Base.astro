@@ -4,7 +4,7 @@ import '../styles/global.css';
 import { SITE, CATEGORIES } from '../data/site.js';
 import { PROMO } from '../data/promo.js';
 
-const { title, description = SITE.description, noindex = false, image = '/img/hero.webp', type = 'website', jsonld = null } = Astro.props;
+const { title, description = SITE.description, noindex = false, image = '/img/hero.webp', type = 'website', jsonld = null, hidePromo = false } = Astro.props;
 // Le nom du site n'est ajouté que si le titre reste court (Google coupe vers 60 caractères).
 const fullTitle = title ? (title.length <= 48 ? `${title} | ${SITE.name}` : title) : `${SITE.name} — ${SITE.tagline}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -47,7 +47,7 @@ const siteLd = path === '/' ? {
     {noindex && <meta name="robots" content="noindex" />}
   </head>
   <body>
-    {PROMO.ACTIVE && <div class="promo-bar promo-only">🎄 <strong>{PROMO.LABEL} : -{PROMO.PCT} % sur tous nos guides PDF</strong> jusqu’au 31 décembre, réduction appliquée automatiquement. <a href="/formations/">Voir les guides →</a></div>}
+    {PROMO.ACTIVE && !hidePromo && <div class="promo-bar promo-only">🎄 <strong>{PROMO.LABEL} : -{PROMO.PCT} % sur tous nos guides PDF</strong> jusqu’au 31 décembre, réduction appliquée automatiquement. <a href="/formations/">Voir les guides →</a></div>}
     <header class="site-header">
       <div class="wrap">
         <a class="logo" href="/">Outil<span>pedia</span></a>

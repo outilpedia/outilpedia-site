@@ -41,7 +41,7 @@ Les sous-titres sont générés à partir du script, donc sans erreur de transcr
 <p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur votre abonnement Pictory (mensuel ou annuel), <strong>dès le premier paiement</strong> et à chaque renouvellement, sans date limite. Passez par notre lien, puis saisissez le code au moment du paiement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
 </div>
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
+<p><a class="btn" href="/go/pictory/pictory-en-francais-texte" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
 
 ## Ce qui coince
 

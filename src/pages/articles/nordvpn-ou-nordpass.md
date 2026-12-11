@@ -58,27 +58,27 @@ Nous détaillons tout cela ici : [VPN : faut-il en utiliser un quand on travaill
 
 Bonne nouvelle : vous n'êtes pas obligé de choisir. NordPass n'est pas compris dans l'offre de base de NordVPN (« Basic »), mais il l'est dans la formule intermédiaire, appelée **Plus** ou **Complete** selon les pays. La formule **NordVPN Complete** comprend le VPN, un antivirus nouvelle génération, un bloqueur de publicités et de pistes, **et le gestionnaire de mots de passe NordPass Premium**. Pour environ 1 € de plus par mois que le VPN seul sur 2 ans, vous obtenez les deux protections, pour moins cher que si vous les achetiez séparément.
 
-<p><a class="btn" href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927" rel="sponsored nofollow" target="_blank">Voir la formule NordVPN Complete (VPN + NordPass) →</a></p>
+<p><a class="btn" href="/go/nordvpn/nordvpn-ou-nordpass-texte" rel="sponsored nofollow" target="_blank">Voir la formule NordVPN Complete (VPN + NordPass) →</a></p>
 
 *Sur la page de NordVPN, choisissez la formule « Complete » (son nom peut légèrement varier selon votre pays : prenez celle qui inclut NordPass). La garantie satisfait ou remboursé de 30 jours s'applique.*
 
 ## Alors, lequel choisir ?
 
-- **Vous ne prenez qu'un seul outil :** un **gestionnaire de mots de passe** comme <a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927" rel="sponsored nofollow" target="_blank">NordPass</a>. C'est la protection qui évite le plus de piratages.
+- **Vous ne prenez qu'un seul outil :** un **gestionnaire de mots de passe** comme <a href="/go/nordpass/nordvpn-ou-nordpass-texte" rel="sponsored nofollow" target="_blank">NordPass</a>. C'est la protection qui évite le plus de piratages.
 - **Vous travaillez souvent hors de chez vous ou à l'étranger :** prenez les deux, avec la formule **NordVPN Complete**.
-- **Petit budget :** commencez par <a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927" rel="sponsored nofollow" target="_blank">l'offre gratuite de NordPass</a> et activez la double authentification sur vos comptes importants.
+- **Petit budget :** commencez par <a href="/go/nordpass/nordvpn-ou-nordpass-texte" rel="sponsored nofollow" target="_blank">l'offre gratuite de NordPass</a> et activez la double authentification sur vos comptes importants.
 
-<p><a class="btn" href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927" rel="sponsored nofollow" target="_blank">Essayer NordPass (offre gratuite disponible) →</a></p>
+<p><a class="btn" href="/go/nordpass/nordvpn-ou-nordpass-texte" rel="sponsored nofollow" target="_blank">Essayer NordPass (offre gratuite disponible) →</a></p>
 
 ## Mettre en place les deux en 15 minutes
 
 1. Prenez la formule NordVPN Complete et créez votre compte.
 2. Installez NordVPN sur votre ordinateur et votre téléphone, et activez la coupure d'Internet en cas de déconnexion du VPN (« Kill Switch »).
-3. Installez <a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927" rel="sponsored nofollow" target="_blank">NordPass</a> et son extension de navigateur, puis importez les mots de passe enregistrés dans votre navigateur.
+3. Installez <a href="/go/nordpass/nordvpn-ou-nordpass-texte" rel="sponsored nofollow" target="_blank">NordPass</a> et son extension de navigateur, puis importez les mots de passe enregistrés dans votre navigateur.
 4. Changez en priorité les mots de passe de votre e-mail, de votre banque, de YouTube et de vos plateformes de paiement, en laissant NordPass en générer de nouveaux.
 5. Activez la double authentification sur ces mêmes comptes.
 
-<p><a class="btn" href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927" rel="sponsored nofollow" target="_blank">Protéger mes connexions et mes mots de passe →</a></p>
+<p><a class="btn" href="/go/nordvpn/nordvpn-ou-nordpass-texte" rel="sponsored nofollow" target="_blank">Protéger mes connexions et mes mots de passe →</a></p>
 
 ## Questions fréquentes
 
@@ -98,7 +98,7 @@ Pour démarrer, oui : mots de passe illimités, remplissage automatique et synch
 Oui, sans aucun conflit : ce sont deux applications indépendantes, installées côte à côte sur ordinateur et téléphone.
 
 ### Lequel prendre en premier ?
-<a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927" rel="sponsored nofollow" target="_blank">NordPass</a>, parce que les mots de passe réutilisés sont la première cause de comptes piratés. Ajoutez <a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927" rel="sponsored nofollow" target="_blank">NordVPN</a> si vous utilisez souvent des Wi-Fi publics ou si vous voyagez.
+<a href="/go/nordpass/nordvpn-ou-nordpass-texte" rel="sponsored nofollow" target="_blank">NordPass</a>, parce que les mots de passe réutilisés sont la première cause de comptes piratés. Ajoutez <a href="/go/nordvpn/nordvpn-ou-nordpass-texte" rel="sponsored nofollow" target="_blank">NordVPN</a> si vous utilisez souvent des Wi-Fi publics ou si vous voyagez.
 
 ## À lire aussi
 

@@ -1,10 +1,14 @@
 ---
 layout: ../../layouts/Article.astro
-title: "Avis Pictory : notre test après des dizaines de vidéos (2026)"
+title: "Avis Pictory : notre test après des dizaines de vidéos (2027)"
 seoTitle: "Avis Pictory 2027 : notre test après des dizaines de vidéos"
 description: "Notre avis sur Pictory après des dizaines de vidéos : du script à la vidéo, voix, banque d'images, prix réels, points forts et défauts. Vaut-il le coup ?"
 category: video-et-ia
+rating: 8.5
+ratingItem: "Pictory"
+ratingCategory: MultimediaApplication
 date: 2026-11-24
+updated: 2026-12-11
 draft: false
 ---
 
@@ -22,7 +26,7 @@ draft: false
 | **Prix** | Essai gratuit de 14 jours, puis 29 $ par mois (25 $ en annuel) |
 | **Notre note** | 8,5/10 |
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
+<p><a class="btn" href="/go/pictory/avis-pictory-texte" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
 
 <figure class="video">
 <div class="video-frame" data-yt="Sgvk437ojcg"><a class="video-play" href="https://www.youtube.com/watch?v=Sgvk437ojcg" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)"><img src="https://i.ytimg.com/vi/Sgvk437ojcg/hqdefault.jpg" alt="Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -66,6 +70,8 @@ D'après notre usage au quotidien :
 | **Professional** | 59 $ | 35 $ | Publication fréquente, clonage de voix, plus de minutes |
 | **Teams** | 199 $ | 119 $ | Équipes de 3 personnes et plus |
 
+**Le bon plan : Starter en annuel avec le code OUTILPEDIA.** Vous payez 240 $ pour l'année, soit 20 $ par mois, au lieu de 348 $ en mensuel sans code. C'est la formule que nous conseillons dès que l'essai gratuit vous a convaincu ([le détail du calcul](/articles/code-promo-pictory/)).
+
 *Prix relevés le 24 novembre 2026. Pictory propose régulièrement des promotions, notamment au moment du Black Friday : vérifiez le prix exact sur son site.*
 
 <div class="note promo">
@@ -91,7 +97,7 @@ Le comparatif complet : [InVideo AI ou Pictory : lequel choisir ?](/articles/inv
 
 Pictory reste **l'un des meilleurs outils pour transformer un texte en vidéo**, surtout pour une chaîne YouTube sans visage. Sa banque d'images, ses effets simples et la synchronisation de la voix font gagner des heures chaque semaine. Sa hausse de prix récente le rend moins accessible : profitez de l'essai gratuit de 14 jours pour vérifier qu'il colle à votre façon de travailler, et prenez l'abonnement annuel si vous l'adoptez.
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Tester Pictory pendant 14 jours →</a></p>
+<p><a class="btn" href="/go/pictory/avis-pictory-texte" rel="sponsored nofollow" target="_blank">Tester Pictory pendant 14 jours →</a></p>
 
 ## À lire aussi
 

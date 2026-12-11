@@ -4,6 +4,9 @@ title: "Avis ElevenLabs : la meilleure voix off IA en français ?"
 seoTitle: "Avis ElevenLabs : la meilleure voix off IA en français ?"
 description: "Notre avis sur ElevenLabs après usage : qualité des voix françaises, prise en main, offre gratuite, prix réels et usage commercial."
 category: video-et-ia
+rating: 9
+ratingItem: "ElevenLabs"
+ratingCategory: MultimediaApplication
 date: 2026-11-21
 draft: false
 ---
@@ -25,7 +28,7 @@ draft: false
 | **Prix** | Gratuit pour tester, puis 6 $ par mois (Starter) ou 22 $ (Creator) |
 | **Notre note** | 9/10 |
 
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Tester ElevenLabs gratuitement →</a></p>
+<p><a class="btn" href="/go/elevenlabs/avis-elevenlabs-texte" rel="sponsored nofollow" target="_blank">Tester ElevenLabs gratuitement →</a></p>
 
 ## Comment ça marche
 
@@ -82,7 +85,7 @@ N'utilisez jamais ElevenLabs pour **imiter la voix d'une personne réelle sans s
 
 Si vous créez des vidéos sans montrer votre visage, ou si vous n'aimez pas votre voix, **ElevenLabs est l'outil à prendre en premier**. Facile, très naturel, et abordable dès 6 $ par mois. Testez gratuitement plusieurs voix françaises, choisissez celle de votre chaîne, puis passez à Starter quand vous publiez.
 
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Créer ma première voix avec ElevenLabs →</a></p>
+<p><a class="btn" href="/go/elevenlabs/avis-elevenlabs-texte" rel="sponsored nofollow" target="_blank">Créer ma première voix avec ElevenLabs →</a></p>
 
 ## Pour aller plus loin
 

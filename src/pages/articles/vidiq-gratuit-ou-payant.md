@@ -45,7 +45,7 @@ Boost est l'offre que la plupart des créateurs prennent, et c'est celle que nou
 
 Le vrai gain, c'est le temps : au lieu de chercher un sujet pendant une heure, vous partez d'une liste d'idées déjà classées.
 
-<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Voir les offres vidIQ →</a></p>
+<p><a class="btn" href="/go/vidiq/vidiq-gratuit-ou-payant-texte" rel="sponsored nofollow" target="_blank">Voir les offres vidIQ →</a></p>
 
 ## Et Max, pour qui ?
 
@@ -99,7 +99,7 @@ Non. Les scores sont des estimations : ils aident à choisir des sujets cherché
 
 **Installez vidIQ gratuitement**, utilisez-le pour choisir vos sujets pendant votre premier mois, puis **passez à Boost** quand vous publiez chaque semaine. Gardez Max pour plus tard, quand votre chaîne produira beaucoup de vidéos ou de Shorts.
 
-<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Installer vidIQ gratuitement →</a></p>
+<p><a class="btn" href="/go/vidiq/vidiq-gratuit-ou-payant-texte" rel="sponsored nofollow" target="_blank">Installer vidIQ gratuitement →</a></p>
 
 ## À lire aussi
 

@@ -115,7 +115,7 @@ Pour un premier site : **Kadence**, en version gratuite, avec l'éditeur de bloc
 
 Et pour que ce thème léger donne tout son potentiel, installez-le sur un hébergement rapide. Un cloud géré comme **Cloudways** fournit le cache, les sauvegardes automatiques et la copie de test en un clic, idéale pour essayer un thème sans risque. Lisez notre [avis complet sur Cloudways](/articles/avis-cloudways/).
 
-<p><a class="btn" href="https://cloudways.pxf.io/GbWQoB" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours, sans carte) →</a></p>
+<p><a class="btn" href="/go/cloudways/theme-wordpress-leger-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours, sans carte) →</a></p>
 
 <p class="small">Informations vérifiées en décembre 2026 sur les sites officiels des thèmes et sur wordpress.org ; les fonctions et les prix peuvent évoluer. Certains liens de cette page sont des liens partenaires : si vous vous abonnez, nous touchons une commission, sans surcoût pour vous. <a href="/mention-affiliation/">En savoir plus</a>.</p>
 

@@ -1,14 +1,15 @@
 // Outil mis en avant sur chaque article (barre qui suit la lecture + encadré final).
+// Les boutons des articles passent par /go/<outil>/<article>-<emplacement> (public/_redirects) ; href sert de secours.
 // Les offres indiquées doivent rester exactes : les vérifier si un programme change.
 export const TOOLS = {
   systeme: { name: 'Systeme.io', emoji: '💰', offer: 'Offre gratuite à vie pour démarrer', cta: 'Créer mon compte gratuit', href: 'https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64' },
   elevenlabs: { name: 'ElevenLabs', emoji: '🎙️', offer: 'Version gratuite pour tester les voix', cta: 'Essayer ElevenLabs gratuitement', href: 'https://try.elevenlabs.io/deimrkt38ka3' },
   cloudways: { name: 'Cloudways', emoji: '⚡', offer: '3 jours d’essai gratuit, sans carte bancaire', cta: 'Tester Cloudways gratuitement', href: 'https://cloudways.pxf.io/GbWQoB' },
-  pictory: { name: 'Pictory', emoji: '🎬', offer: 'Essai gratuit 14 jours · code OUTILPEDIA : -20 % sur l’abonnement', cta: 'Essayer Pictory gratuitement', href: 'https://pictory.ai?fpr=outilpedia' },
+  pictory: { name: 'Pictory', emoji: '🎬', offer: 'Essai gratuit 14 jours · code OUTILPEDIA : -20 % (le plus avantageux : l’abonnement annuel)', cta: 'Essayer Pictory gratuitement', href: 'https://pictory.ai?fpr=outilpedia' },
   vidiq: { name: 'vidIQ', emoji: '📈', offer: 'Version gratuite disponible', cta: 'Installer vidIQ gratuitement', href: 'https://vidiq.com/outilpedia' },
-  opusclip: { name: 'OpusClip', emoji: '✂️', offer: 'Offre gratuite pour tester sur vos vidéos', cta: 'Essayer OpusClip gratuitement', href: 'https://opus.pro/?via=francis' },
+  opusclip: { name: 'OpusClip', emoji: '✂️', offer: 'Offre gratuite pour tester sur vos vidéos', cta: 'Essayer OpusClip gratuitement', href: '/opusclip' },
   nordpass: { name: 'NordPass', emoji: '🔐', offer: 'Offre gratuite sans limite de durée', cta: 'Essayer NordPass gratuitement', href: 'https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927' },
-  nordvpn: { name: 'NordVPN', emoji: '🛡️', offer: 'Satisfait ou remboursé 30 jours', cta: 'Voir les offres NordVPN', href: 'https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927' },
+  nordvpn: { name: 'NordVPN', emoji: '🛡️', offer: 'Le meilleur prix : la formule 2 ans · satisfait ou remboursé 30 jours', cta: 'Voir les offres NordVPN', href: 'https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927' },
 };
 
 // Nom du fichier de l'article → outil mis en avant (absent = pas de barre).

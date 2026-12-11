@@ -68,7 +68,7 @@ Ces outils transforment un mot en dizaines de questions et de variantes, classé
 
 YouTube est le deuxième moteur de recherche du monde, et ses mots-clés ne sont pas toujours les mêmes que sur Google. L'extension **vidIQ** affiche, directement dans YouTube, le volume de recherche estimé d'un mot-clé, sa concurrence, et des idées de sujets. Sa version gratuite suffit pour démarrer. Nous l'utilisons pour choisir les sujets de notre propre chaîne : voir notre [avis complet sur vidIQ](/articles/avis-vidiq/).
 
-<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Installer vidIQ gratuitement →</a></p>
+<p><a class="btn" href="/go/vidiq/trouver-mots-cles-gratuitement-texte" rel="sponsored nofollow" target="_blank">Installer vidIQ gratuitement →</a></p>
 
 ## La méthode en 5 étapes
 

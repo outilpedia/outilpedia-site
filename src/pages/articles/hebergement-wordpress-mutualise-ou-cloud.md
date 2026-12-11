@@ -57,7 +57,6 @@ Chez Hostinger, par exemple, les packs sont payés d'avance, et le tarif mensuel
 - le renouvellement se fait à un tarif bien plus élevé : par exemple 9,99 € par mois pour l'offre Premium ;
 - les performances peuvent baisser quand le site reçoit beaucoup de visites.
 
-<p><a class="btn" href="https://www.hostinger.com/fr" rel="nofollow" target="_blank">Voir les offres Hostinger →</a></p>
 
 ## Le cloud géré : quand votre site grandit
 
@@ -77,7 +76,7 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 - le nom de domaine et les boîtes e-mail sont à prévoir à part ;
 - une interface plus technique au premier abord.
 
-<p><a class="btn" href="https://cloudways.pxf.io/GbWQoB" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours) →</a></p>
+<p><a class="btn" href="/go/cloudways/hebergement-wordpress-mutualise-ou-cloud-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours) →</a></p>
 
 <figure class="video">
 <div class="video-frame" data-yt="GgcBs5GLMps"><a class="video-play" href="https://www.youtube.com/watch?v=GgcBs5GLMps" title="Lire la vidéo" aria-label="Lire la vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?"><img src="https://i.ytimg.com/vi/GgcBs5GLMps/hqdefault.jpg" alt="Wix ou WordPress : lequel choisir pour créer son site en 2026 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>

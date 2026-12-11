@@ -10,7 +10,7 @@ draft: false
 
 Un **tunnel de vente**, c'est simplement une suite de pages qui guide un visiteur jusqu'à l'achat. Bonne nouvelle : avec **Systeme.io**, vous pouvez en créer un **gratuitement**, sans coder et sans payer d'autre outil. Dans ce tutoriel, on vous montre comment construire votre premier tunnel, étape par étape.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Créer mon compte Systeme.io gratuit →</a></p>
+<p><a class="btn" href="/go/systeme/tutoriel-tunnel-vente-systeme-io-texte" rel="sponsored nofollow" target="_blank">Créer mon compte Systeme.io gratuit →</a></p>
 
 <figure class="video">
 <div class="video-frame" data-yt="a6lFYpXuy18"><a class="video-play" href="https://www.youtube.com/watch?v=a6lFYpXuy18" title="Lire la vidéo" aria-label="Lire la vidéo : Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)"><img src="https://i.ytimg.com/vi/a6lFYpXuy18/hqdefault.jpg" alt="Créer un tunnel de vente 100 % gratuit avec Systeme.io (tuto pas à pas)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -127,7 +127,7 @@ Vous pouvez ensuite relier votre propre nom de domaine pour un rendu plus profes
 
 Avec Systeme.io, un tunnel de vente complet (capture, e-mails automatiques, page de vente et paiement) se monte **gratuitement**, en une après-midi. L'outil demande un peu de prise en main au début, mais une fois votre premier tunnel en place, il travaille pour vous jour et nuit. Commencez par un tunnel de capture simple, puis ajoutez votre offre payante.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Créer mon premier tunnel gratuitement →</a></p>
+<p><a class="btn" href="/go/systeme/tutoriel-tunnel-vente-systeme-io-texte" rel="sponsored nofollow" target="_blank">Créer mon premier tunnel gratuitement →</a></p>
 
 ## À lire aussi
 

@@ -32,7 +32,7 @@ OpusClip transforme une vidéo longue en clips courts pour YouTube Shorts, TikTo
 
 C'est suffisant pour **tester l'outil sur une ou deux de vos vidéos** et juger de la qualité des clips proposés.
 
-<p><a class="btn" href="https://opus.pro/?via=francis" rel="sponsored nofollow" target="_blank">Tester OpusClip gratuitement →</a></p>
+<p><a class="btn" href="/go/opusclip/opusclip-gratuit-limites-texte" rel="sponsored nofollow" target="_blank">Tester OpusClip gratuitement →</a></p>
 
 ## Les 3 limites qui coincent
 

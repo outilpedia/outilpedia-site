@@ -10,7 +10,7 @@ draft: false
 
 Vous avez un texte, un article ou un script, et vous voulez en faire une vidéo YouTube **sans filmer et sans savoir monter** ? C'est exactement ce que fait **Pictory**. Voici la méthode que nous utilisons, étape par étape, pour passer d'un script à une vidéo prête à publier.
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
+<p><a class="btn" href="/go/pictory/tutoriel-pictory-texte-en-video-texte" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
 
 <figure class="video">
 <div class="video-frame" data-yt="Sgvk437ojcg"><a class="video-play" href="https://www.youtube.com/watch?v=Sgvk437ojcg" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)"><img src="https://i.ytimg.com/vi/Sgvk437ojcg/hqdefault.jpg" alt="Transformer un texte en vidéo YouTube en 10 minutes avec l'IA (tuto Pictory)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -82,7 +82,7 @@ Pictory propose un **essai gratuit de 14 jours**, puis l'offre Starter à 29 $ p
 <p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur votre abonnement Pictory (mensuel ou annuel), <strong>dès le premier paiement</strong> et à chaque renouvellement, sans date limite. Passez par notre lien, puis saisissez le code au moment du paiement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
 </div>
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Tester Pictory pendant 14 jours →</a></p>
+<p><a class="btn" href="/go/pictory/tutoriel-pictory-texte-en-video-texte" rel="sponsored nofollow" target="_blank">Tester Pictory pendant 14 jours →</a></p>
 
 ## Conclusion
 

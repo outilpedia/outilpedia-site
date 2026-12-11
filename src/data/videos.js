@@ -21,8 +21,8 @@ export const GOALS = [
 
 // « Nos coups de cœur » sur l'accueil : liens affiliés directs + lien vers notre avis.
 export const PICKS = [
-  { name: 'Systeme.io', emoji: '💰', badge: 'Offre gratuite', text: 'Tunnels de vente, formations et e-mails au même endroit. Le plus simple pour vendre en ligne.', cta: 'Créer mon compte gratuit', href: 'https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64', review: '/articles/avis-systeme-io/' },
-  { name: 'ElevenLabs', emoji: '🎙️', badge: 'Essai gratuit', text: 'Des voix off IA naturelles en français, pour vos vidéos sans montrer votre visage.', cta: 'Essayer ElevenLabs', href: 'https://try.elevenlabs.io/deimrkt38ka3', review: '/articles/avis-elevenlabs/' },
-  { name: 'Cloudways', emoji: '⚡', badge: '3 jours offerts', text: 'Un site WordPress ultra rapide, sans gérer de serveur. Sans carte bancaire pour l’essai.', cta: 'Tester gratuitement', href: 'https://cloudways.pxf.io/GbWQoB', review: '/articles/avis-cloudways/' },
-  { name: 'Pictory', emoji: '🎬', badge: 'Essai gratuit', text: 'Transformez un simple texte en vidéo YouTube en quelques minutes grâce à l’IA.', cta: 'Essayer Pictory', href: 'https://pictory.ai?fpr=outilpedia', review: '/articles/avis-pictory/' },
+  { name: 'Systeme.io', emoji: '💰', badge: 'Offre gratuite', text: 'Tunnels de vente, formations et e-mails au même endroit. Le plus simple pour vendre en ligne.', cta: 'Créer mon compte gratuit', href: '/go/systeme/accueil-coups-de-coeur', review: '/articles/avis-systeme-io/' },
+  { name: 'ElevenLabs', emoji: '🎙️', badge: 'Essai gratuit', text: 'Des voix off IA naturelles en français, pour vos vidéos sans montrer votre visage.', cta: 'Essayer ElevenLabs', href: '/go/elevenlabs/accueil-coups-de-coeur', review: '/articles/avis-elevenlabs/' },
+  { name: 'Cloudways', emoji: '⚡', badge: '3 jours offerts', text: 'Un site WordPress ultra rapide, sans gérer de serveur. Sans carte bancaire pour l’essai.', cta: 'Tester gratuitement', href: '/go/cloudways/accueil-coups-de-coeur', review: '/articles/avis-cloudways/' },
+  { name: 'Pictory', emoji: '🎬', badge: 'Essai gratuit', text: 'Transformez un simple texte en vidéo YouTube en quelques minutes grâce à l’IA. Code OUTILPEDIA : -20 % sur l’abonnement.', cta: 'Essayer Pictory', href: '/go/pictory/accueil-coups-de-coeur', review: '/articles/avis-pictory/' },
 ];

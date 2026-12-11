@@ -51,7 +51,6 @@ Shopify est conçu **uniquement pour vendre**. Tout y est pensé pour transforme
 
 **Prix (France) :** Basic 36 €/mois (27 € en annuel), Grow 105 €/mois (79 € en annuel), Advanced 384 €/mois (289 € en annuel).
 
-<p><a class="btn" href="https://www.shopify.com/fr" rel="nofollow" target="_blank">Essayer Shopify →</a></p>
 
 ## Wix : le plus simple pour une petite boutique soignée
 
@@ -110,7 +109,7 @@ Vous pouvez recréer votre boutique sur Shopify, mais il faudra la reconstruire 
 
 Formations, ebooks, coaching : ni Shopify ni Wix ne sont les plus adaptés. **Systeme.io** permet de vendre des produits numériques **dès son offre gratuite**, avec 0 % de commission, l'emailing et l'espace de formation inclus.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Vendre un produit numérique avec Systeme.io →</a></p>
+<p><a class="btn" href="/go/systeme/shopify-ou-wix-boutique-en-ligne-texte" rel="sponsored nofollow" target="_blank">Vendre un produit numérique avec Systeme.io →</a></p>
 
 ## Alors, lequel choisir ?
 

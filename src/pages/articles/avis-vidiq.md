@@ -4,6 +4,9 @@ title: "vidIQ, c'est quoi ? Notre avis sur l'outil pour faire grandir sa chaîne
 seoTitle: "vidIQ, c'est quoi ? Avis, prix et version gratuite (2027)"
 description: "vidIQ, c'est quoi et ça vaut le coup ? Notre avis après usage : idées de vidéos, mots-clés, ce que fait la version gratuite, prix réels et défauts."
 category: video-et-ia
+rating: 8
+ratingItem: "vidIQ"
+ratingCategory: BusinessApplication
 date: 2026-11-21
 updated: 2026-12-09
 draft: false
@@ -26,7 +29,7 @@ draft: false
 | **Prix** | Gratuit, puis Boost à 19 $/mois |
 | **Notre note** | 8/10 |
 
-<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Essayer vidIQ gratuitement →</a></p>
+<p><a class="btn" href="/go/vidiq/avis-vidiq-texte" rel="sponsored nofollow" target="_blank">Essayer vidIQ gratuitement →</a></p>
 
 ## vidIQ, c'est quoi et à quoi ça sert ?
 
@@ -80,7 +83,7 @@ vidIQ est **vraiment pratique**, mais **il faut un peu de temps pour maîtriser 
 
 vidIQ est **un excellent outil pour choisir ses sujets**, surtout quand on démarre une chaîne et qu'on ne peut pas se permettre de produire des vidéos que personne ne cherche. Commencez par la version gratuite et la recherche de mots-clés, prenez le temps d'apprendre l'outil, et passez à Boost quand votre rythme de publication s'accélère.
 
-<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Commencer avec vidIQ gratuitement →</a></p>
+<p><a class="btn" href="/go/vidiq/avis-vidiq-texte" rel="sponsored nofollow" target="_blank">Commencer avec vidIQ gratuitement →</a></p>
 
 ## Questions fréquentes
 
@@ -99,7 +102,7 @@ Les deux sont certifiés par YouTube. TubeBuddy est fort sur la gestion en masse
 ### vidIQ sert-il aussi pour les Shorts ?
 Oui : la recherche de sujets et le suivi des concurrents fonctionnent aussi pour les vidéos courtes. Notre méthode complète pour les Shorts : [faire des Shorts YouTube avec l'IA](/articles/faire-shorts-youtube-ia/).
 
-<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Tester vidIQ gratuitement →</a></p>
+<p><a class="btn" href="/go/vidiq/avis-vidiq-texte" rel="sponsored nofollow" target="_blank">Tester vidIQ gratuitement →</a></p>
 
 ## Pour aller plus loin
 

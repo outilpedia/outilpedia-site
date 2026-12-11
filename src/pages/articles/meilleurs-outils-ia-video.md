@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
-title: "Quelle IA pour créer des vidéos ? Les meilleurs outils IA en 2026 (YouTube, Shorts)"
+title: "Quelle IA pour créer des vidéos ? Les meilleurs outils IA en 2027 (YouTube, Shorts)"
 seoTitle: "Quelle IA pour créer des vidéos ? Meilleurs outils 2027"
 description: "Quelle IA pour créer des vidéos ou faire le montage ? Script, voix off, montage automatique, idées : les meilleurs outils IA, leurs prix réels et notre méthode."
 category: video-et-ia
 date: 2026-11-24
-updated: 2026-12-02
+updated: 2026-12-11
 draft: false
 ---
 
@@ -34,7 +34,7 @@ Une vidéo se fabrique en cinq étapes, et chacune a son outil :
 
 Avant de produire, il faut savoir **quoi** produire. **vidIQ** analyse YouTube pour vous proposer des idées de vidéos, les bons mots-clés, et vous montrer ce qui fonctionne chez les chaînes de votre thème. Il demande un peu de temps pour maîtriser tous ses outils, mais c'est le meilleur moyen d'éviter de faire des vidéos que personne ne cherche.
 
-<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Essayer vidIQ gratuitement →</a></p>
+<p><a class="btn" href="/go/vidiq/meilleurs-outils-ia-video-texte" rel="sponsored nofollow" target="_blank">Essayer vidIQ gratuitement →</a></p>
 
 Notre avis complet : [Avis vidIQ](/articles/avis-vidiq/).
 
@@ -46,7 +46,7 @@ Un assistant comme ChatGPT ou Claude aide à structurer un script, trouver une a
 
 Pour une voix off naturelle en français, **ElevenLabs** est la référence. On colle son texte, on choisit une voix, et l'on obtient un fichier audio prêt à monter. L'offre Starter, à 6 $ par mois, inclut la licence commerciale indispensable pour une chaîne monétisée.
 
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Tester ElevenLabs gratuitement →</a></p>
+<p><a class="btn" href="/go/elevenlabs/meilleurs-outils-ia-video-texte" rel="sponsored nofollow" target="_blank">Tester ElevenLabs gratuitement →</a></p>
 
 Pour aller plus loin : [Meilleure voix off IA en français](/articles/meilleure-voix-off-ia/) et [notre tutoriel ElevenLabs](/articles/tutoriel-voix-off-elevenlabs/).
 
@@ -57,7 +57,7 @@ Deux approches :
 - **Pictory** part de **votre script** : il le découpe en scènes, propose des images et des vidéos pour chacune, synchronise votre voix off et ajoute les sous-titres. C'est notre outil de montage au quotidien. Essai gratuit de 14 jours, puis 29 $ par mois (25 $ en annuel).
 - **InVideo AI** part d'une **simple consigne** : il écrit le script, choisit les images, ajoute la voix et monte le tout. Plus rapide, mais le résultat est plus générique si on ne le retravaille pas. Offre gratuite avec filigrane, puis environ 20 à 25 $ par mois.
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory →</a></p>
+<p><a class="btn" href="/go/pictory/meilleurs-outils-ia-video-texte" rel="sponsored nofollow" target="_blank">Essayer Pictory →</a></p>
 
 Nos avis : [Avis Pictory](/articles/avis-pictory/), [Avis InVideo AI](/articles/avis-invideo-ai/) et le duel [InVideo AI ou Pictory](/articles/invideo-ou-pictory/).
 
@@ -93,7 +93,7 @@ Oui, pour tester : vidIQ a une offre gratuite, ElevenLabs aussi, InVideo AI prop
 3. **ElevenLabs** pour la voix off, toujours la même voix pour la chaîne.
 4. **Pictory** pour le montage, avec remplacement des images qui ne collent pas.
 5. **Une miniature** simple et contrastée, avec un texte très court.
-6. **Trois Shorts** tirés de chaque vidéo longue, recadrés au format vertical. Pour en produire davantage sans y passer du temps, <a href="https://opus.pro/?via=francis" rel="sponsored nofollow" target="_blank">OpusClip</a> repère les meilleurs passages et les sous-titre automatiquement (voir notre [avis OpusClip](/articles/avis-opusclip/)).
+6. **Trois Shorts** tirés de chaque vidéo longue, recadrés au format vertical. Pour en produire davantage sans y passer du temps, <a href="/go/opusclip/meilleurs-outils-ia-video-texte" rel="sponsored nofollow" target="_blank">OpusClip</a> repère les meilleurs passages et les sous-titre automatiquement (voir notre [avis OpusClip](/articles/avis-opusclip/)).
 
 ## Combien ça coûte au total ?
 

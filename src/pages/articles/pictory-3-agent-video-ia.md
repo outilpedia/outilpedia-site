@@ -95,7 +95,7 @@ L'essai gratuit donne 300 crédits (environ 10 minutes de vidéo), jusqu'à 3 pr
 <p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur votre abonnement Pictory (mensuel ou annuel), <strong>dès le premier paiement</strong> et à chaque renouvellement, sans date limite. Passez par notre lien, puis saisissez le code au moment du paiement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
 </div>
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Tester Pictory 3 gratuitement →</a></p>
+<p><a class="btn" href="/go/pictory/pictory-3-agent-video-ia-texte" rel="sponsored nofollow" target="_blank">Tester Pictory 3 gratuitement →</a></p>
 
 ## Notre avis sur Pictory 3
 

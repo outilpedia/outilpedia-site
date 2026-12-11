@@ -26,11 +26,11 @@ Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode compl
 
 | Étape | Outil | Notre avis en une phrase | Prix de départ |
 |---|---|---|---|
-| Trouver des sujets | <a href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">vidIQ</a> | Très pratique, mais demande un peu de temps pour être maîtrisé | Gratuit, puis Boost à 19 $/mois |
+| Trouver des sujets | <a href="/go/vidiq/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">vidIQ</a> | Très pratique, mais demande un peu de temps pour être maîtrisé | Gratuit, puis Boost à 19 $/mois |
 | Écrire le script | ChatGPT, Claude… | Bon pour un premier plan, à réécrire avec vos mots | Gratuit |
-| Voix off | <a href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">ElevenLabs</a> | Rien à redire : simple, et des milliers de voix | Gratuit pour tester, 6 $/mois pour un usage commercial |
-| Montage | <a href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Pictory</a> | Vraiment bien, énorme banque d'images | Essai gratuit, puis environ 25 $/mois (en annuel) |
-| Montage express | <a href="https://invideo.io" rel="nofollow" target="_blank">InVideo AI</a> | Une vidéo entière à partir d'une simple consigne | 20 $/mois (offre Plus) |
+| Voix off | <a href="/go/elevenlabs/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">ElevenLabs</a> | Rien à redire : simple, et des milliers de voix | Gratuit pour tester, 6 $/mois pour un usage commercial |
+| Montage | <a href="/go/pictory/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Pictory</a> | Vraiment bien, énorme banque d'images | Essai gratuit, puis environ 25 $/mois (en annuel) |
+| Montage express | InVideo AI | Une vidéo entière à partir d'une simple consigne | 20 $/mois (offre Plus) |
 | Miniature | Meta AI ou Ideogram + Canva | Gratuit et suffisant | Gratuit |
 
 **Budget minimum : moins de 40 $ par mois**, et vous pouvez tout tester gratuitement avant de payer. Les prix ont été vérifiés le 19 novembre 2026 ; ils changent souvent, on tient cet article à jour.
@@ -59,7 +59,7 @@ L'outil repère aussi les vidéos qui « explosent » chez vos concurrents, c'es
 
 **Notre avis après usage :** vidIQ est vraiment pratique, mais il faut un peu de temps pour maîtriser tous ses outils. Commencez par la recherche de mots-clés et les idées de vidéos, le reste viendra ensuite. La **version gratuite suffit pour démarrer** ; l'offre Boost (19 $/mois) ajoute des idées quotidiennes et l'optimisation des titres.
 
-<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Essayer vidIQ gratuitement →</a></p>
+<p><a class="btn" href="/go/vidiq/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Essayer vidIQ gratuitement →</a></p>
 
 ## Étape 2 : écrire le script (sans tomber dans le piège de l'IA)
 
@@ -90,7 +90,7 @@ Deux conseils : générez le texte **paragraphe par paragraphe** (c'est plus fac
 
 **Attention au prix :** la version gratuite permet de tester, mais **n'autorise pas l'usage commercial**. Pour une chaîne YouTube, il faut au minimum l'offre **Starter à 6 $/mois** ; l'offre Creator (22 $/mois) convient si vous publiez beaucoup.
 
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Créer ma première voix avec ElevenLabs →</a></p>
+<p><a class="btn" href="/go/elevenlabs/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Créer ma première voix avec ElevenLabs →</a></p>
 
 ## Étape 4 : le montage automatique, avec Pictory
 
@@ -107,7 +107,7 @@ Un montage qui prenait une journée peut se faire en une heure environ. Pour un 
 
 Pictory propose un **essai gratuit** ; l'offre Starter démarre autour de **25 $/mois en paiement annuel** (29 $ au mois).
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Tester Pictory gratuitement →</a></p>
+<p><a class="btn" href="/go/pictory/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Tester Pictory gratuitement →</a></p>
 
 ## L'alternative : InVideo AI
 
@@ -129,13 +129,13 @@ Sans visage, la miniature mise sur **3 ou 4 mots en très gros** et un fort cont
 - Une **description** avec deux phrases d'introduction, vos liens et des **chapitres** minutés.
 - Si votre vidéo montre des **personnes, lieux ou événements réalistes générés par IA**, YouTube demande de le déclarer lors de la mise en ligne. Une voix de synthèse qui lit votre texte ou des illustrations clairement artificielles ne sont pas concernées.
 - Publier **à heure fixe**, le même jour chaque semaine.
-- Tirer **des Shorts** de chaque vidéo longue, reliés à elle par la fonction « vidéo associée ». Pour les produire en série, <a href="https://opus.pro/?via=francis" rel="sponsored nofollow" target="_blank">OpusClip</a> découpe, recadre et sous-titre automatiquement les meilleurs passages ([notre avis](/articles/avis-opusclip/), et [notre méthode complète pour les Shorts avec l'IA](/articles/faire-shorts-youtube-ia/)).
+- Tirer **des Shorts** de chaque vidéo longue, reliés à elle par la fonction « vidéo associée ». Pour les produire en série, <a href="/go/opusclip/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">OpusClip</a> découpe, recadre et sous-titre automatiquement les meilleurs passages ([notre avis](/articles/avis-opusclip/), et [notre méthode complète pour les Shorts avec l'IA](/articles/faire-shorts-youtube-ia/)).
 
 ## Et pour vendre en ligne ensuite ?
 
 Une chaîne faceless peut aussi servir à vendre vos propres produits (formation, ebook…). Pour ça, on utilise **Systeme.io**, un outil tout-en-un avec une offre gratuite. **Notre avis après usage :** il est puissant, mais demande vraiment une prise en main pour en tirer quelque chose. Prévoyez quelques heures pour l'apprivoiser.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Découvrir Systeme.io (offre gratuite) →</a></p>
+<p><a class="btn" href="/go/systeme/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Découvrir Systeme.io (offre gratuite) →</a></p>
 
 <div class="note">
 <p>📘 <strong>Envie d'aller plus loin ?</strong> Cet article présente les outils. Notre guide PDF de 57 pages détaille toute la méthode, étape par étape : choix de la niche, scripts, voix off, miniatures, Shorts, et les nouvelles règles de monétisation YouTube 2027. Avec 20 prompts prêts à l'emploi et un plan sur 90 jours.</p>
@@ -148,8 +148,8 @@ Oui, on peut créer une chaîne YouTube de qualité **sans jamais apparaître à
 
 **Par où commencer ?** Testez les versions gratuites cette semaine, dans cet ordre :
 
-1. <a href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">vidIQ</a> pour trouver vos 10 premiers sujets ;
-2. <a href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">ElevenLabs</a> pour trouver la voix de votre chaîne ;
-3. <a href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Pictory</a> pour monter votre première vidéo.
+1. <a href="/go/vidiq/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">vidIQ</a> pour trouver vos 10 premiers sujets ;
+2. <a href="/go/elevenlabs/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">ElevenLabs</a> pour trouver la voix de votre chaîne ;
+3. <a href="/go/pictory/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Pictory</a> pour monter votre première vidéo.
 
 *Prix vérifiés le 19 novembre 2026 sur les sites officiels des éditeurs.*

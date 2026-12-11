@@ -28,7 +28,7 @@ draft: false
 
 Avant de chercher ailleurs, testez OpusClip sur une de vos vidéos : son IA repère les passages forts, recadre au format vertical, ajoute des sous-titres en français et donne un score de potentiel à chaque clip. L'offre gratuite suffit pour juger. Notre [avis complet](/articles/avis-opusclip/) détaille ses prix et ses limites.
 
-<p><a class="btn" href="https://opus.pro/?via=francis" rel="sponsored nofollow" target="_blank">Tester OpusClip gratuitement →</a></p>
+<p><a class="btn" href="/go/opusclip/alternatives-opusclip-texte" rel="sponsored nofollow" target="_blank">Tester OpusClip gratuitement →</a></p>
 
 ## Vizard : la plus généreuse en gratuit
 
@@ -54,7 +54,7 @@ Si vous faites peu de Shorts, CapCut suffit : sous-titres automatiques, recadrag
 
 Les outils ci-dessus découpent une vidéo **qui existe déjà**. Si vous partez de zéro, sans vous filmer, [Pictory](/articles/avis-pictory/) crée la vidéo à partir d'un texte : images d'illustration, voix off, sous-titres, au format vertical pour les Shorts. C'est l'outil que nous utilisons pour nos propres vidéos sans visage.
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
+<p><a class="btn" href="/go/pictory/alternatives-opusclip-texte" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
 
 ## Quelle alternative choisir ?
 

@@ -116,7 +116,7 @@ C'est typique des **hébergements mutualisés très bon marché** : des centaine
 
 La solution est de passer à un **hébergement cloud géré**, comme **Cloudways** : un serveur dont les ressources sont réservées à vos sites, avec le cache, les sauvegardes automatiques, le certificat SSL et un site de test inclus, sans avoir à gérer le serveur vous-même. Et la migration de votre site existant est gratuite. Nous l'expliquons en détail dans notre [avis sur Cloudways](/articles/avis-cloudways/) et dans notre comparatif [hébergement mutualisé ou cloud](/articles/hebergement-wordpress-mutualise-ou-cloud/).
 
-<p><a class="btn" href="https://cloudways.pxf.io/GbWQoB" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours, sans carte) →</a></p>
+<p><a class="btn" href="/go/cloudways/accelerer-site-wordpress-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours, sans carte) →</a></p>
 
 ## Les erreurs qui ralentissent au lieu d'accélérer
 

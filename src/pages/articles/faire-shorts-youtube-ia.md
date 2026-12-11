@@ -27,7 +27,7 @@ Si vous publiez déjà des vidéos longues, c'est la méthode à privilégier. U
 
 **L'outil : OpusClip.** Vous lui donnez le lien de votre vidéo YouTube ; son IA repère les meilleurs passages, les recadre au format vertical, ajoute des sous-titres animés en français et donne à chaque clip un score de potentiel. Il y a une offre gratuite (avec filigrane) pour tester, puis des formules à partir de 15 $ par mois. Notre [avis complet sur OpusClip](/articles/avis-opusclip/) détaille les prix et les limites.
 
-<p><a class="btn" href="https://opus.pro/?via=francis" rel="sponsored nofollow" target="_blank">Tester OpusClip sur une de vos vidéos →</a></p>
+<p><a class="btn" href="/go/opusclip/faire-shorts-youtube-ia-texte" rel="sponsored nofollow" target="_blank">Tester OpusClip sur une de vos vidéos →</a></p>
 
 **La méthode pas à pas :**
 
@@ -47,7 +47,7 @@ Pas encore de vidéos longues ? Vous pouvez fabriquer des Shorts directement, av
 4. **Assembler la vidéo.** [Pictory](/articles/avis-pictory/) transforme un script en vidéo : il choisit des images d'illustration, cale la voix et ajoute les sous-titres. Choisissez le format vertical 9:16 au moment de créer le projet. C'est l'outil que nous utilisons pour nos propres vidéos ; notre [tutoriel Pictory](/articles/tutoriel-pictory-texte-en-video/) montre chaque étape.
 5. **Vérifier avant de publier.** Une image hors sujet, un mot mal prononcé ou un sous-titre décalé suffisent à faire décrocher le spectateur dans les deux premières secondes.
 
-<p><a class="btn" href="https://pictory.ai?fpr=outilpedia" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
+<p><a class="btn" href="/go/pictory/faire-shorts-youtube-ia-texte" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
 
 ## Et les outils IA gratuits de YouTube ?
 

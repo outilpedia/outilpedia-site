@@ -113,7 +113,6 @@ Un **essai gratuit** permet de tester les offres payantes avant de s'engager.
 
 **Pour qui ?** Semrush est un investissement. Il devient rentable si le SEO est au cœur de votre activité : site qui vit de son trafic, boutique en ligne, freelance ou agence qui gère le référencement de clients. Pour un tout petit blog, commencez par les outils gratuits, puis testez Semrush quand vous voulez accélérer.
 
-<p><a class="btn" href="https://www.semrush.com/fr/" rel="nofollow" target="_blank">Tester Semrush gratuitement →</a></p>
 
 ## Notre plan d'action pour un site débutant
 

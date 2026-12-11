@@ -49,7 +49,7 @@ Sur le papier, la limite la plus visible est celle des 2 000 contacts. En pratiq
 
 **4. 2 000 contacts.** Avec un guide gratuit qui marche bien, cette limite arrive en quelques mois. Bonne nouvelle : c'est le signe que votre activité fonctionne.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Créer mon compte Systeme.io gratuit →</a></p>
+<p><a class="btn" href="/go/systeme/systeme-io-gratuit-limites-texte" rel="sponsored nofollow" target="_blank">Créer mon compte Systeme.io gratuit →</a></p>
 
 ## À quel moment passer à Startup ?
 
@@ -93,7 +93,7 @@ Pour un petit blog qui sert à attirer des inscrits, oui. Pour un site éditoria
 
 **Commencez par l'offre gratuite** : elle permet de vendre sans plafond et sans commission. Passez à **Startup (17 €/mois)** dès votre première vente, quand vous voulez automatiser vos relances ou lancer un deuxième produit. Webinar et Illimité attendront que votre liste dépasse 5 000 contacts.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Démarrer gratuitement sur Systeme.io →</a></p>
+<p><a class="btn" href="/go/systeme/systeme-io-gratuit-limites-texte" rel="sponsored nofollow" target="_blank">Démarrer gratuitement sur Systeme.io →</a></p>
 
 ## À lire aussi
 

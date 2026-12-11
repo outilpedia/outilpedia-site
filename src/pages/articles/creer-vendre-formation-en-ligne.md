@@ -23,7 +23,7 @@ Une formation qui se vend résout **un problème précis** pour **un public pré
 Trois questions pour valider votre sujet :
 
 1. **Est-ce que je sais faire quelque chose que d'autres veulent apprendre ?** (métier, passion, compétence)
-2. **Est-ce que des gens cherchent déjà ce sujet ?** Regardez YouTube, les forums, les groupes Facebook. Un outil comme <a href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">vidIQ</a> montre ce que les gens cherchent sur YouTube.
+2. **Est-ce que des gens cherchent déjà ce sujet ?** Regardez YouTube, les forums, les groupes Facebook. Un outil comme <a href="/go/vidiq/creer-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">vidIQ</a> montre ce que les gens cherchent sur YouTube.
 3. **Est-ce que des formations similaires se vendent ?** C'est une bonne nouvelle : il y a un marché.
 
 <div class="note">
@@ -54,7 +54,7 @@ Pas besoin de studio :
 
 - **Enregistrement d'écran avec votre voix** pour les tutoriels (logiciels gratuits comme OBS) ;
 - **Diapositives commentées** pour les sujets théoriques ;
-- **Voix off de synthèse** si vous ne voulez pas utiliser votre voix : <a href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">ElevenLabs</a> donne un rendu très naturel en français (dès 6 $/mois pour un usage commercial).
+- **Voix off de synthèse** si vous ne voulez pas utiliser votre voix : <a href="/go/elevenlabs/creer-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">ElevenLabs</a> donne un rendu très naturel en français (dès 6 $/mois pour un usage commercial).
 
 Notre conseil : un bon micro à 30-50 € améliore plus votre formation qu'une caméra chère.
 
@@ -73,8 +73,8 @@ C'est là que se joue le budget. Le site qui héberge vos cours doit aussi encai
 | Idéal pour | Débuter avec un petit budget | Formateurs établis, organismes de formation |
 | Points forts | Offre gratuite, 0 % de commission, tunnels et emailing inclus | Académie très complète, application mobile, outils pour organismes de formation |
 
-- **Vous débutez :** <a href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Systeme.io</a>, pour démarrer sans rien payer.
-- **Vous avez déjà des élèves ou un organisme de formation :** <a href="https://learnybox.com/aff/redaction-outilpedia/" rel="sponsored nofollow" target="_blank">LearnyBox</a>, pour une académie plus professionnelle.
+- **Vous débutez :** <a href="/go/systeme/creer-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">Systeme.io</a>, pour démarrer sans rien payer.
+- **Vous avez déjà des élèves ou un organisme de formation :** <a href="/go/learnybox/creer-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">LearnyBox</a>, pour une académie plus professionnelle.
 
 Le comparatif détaillé : [Systeme.io ou LearnyBox](/articles/systeme-io-ou-learnybox/). Vous voulez voir aussi Podia, Teachable ou Kajabi ? Notre classement : [la meilleure plateforme pour vendre ses formations en ligne](/articles/meilleure-plateforme-vendre-formation-en-ligne/).
 
@@ -115,12 +115,12 @@ Toutes ces étapes se font dans Systeme.io ou LearnyBox, sans autre outil.
 
 Créer une formation en ligne est à la portée de tous, à condition de **valider son sujet avant de produire** et de **choisir un outil adapté à son budget**. Pour un premier lancement, Systeme.io et son offre gratuite permettent de tout tester sans risque. Quand votre activité grandit, LearnyBox offre une académie plus complète.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Lancer ma formation gratuitement avec Systeme.io →</a></p>
+<p><a class="btn" href="/go/systeme/creer-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">Lancer ma formation gratuitement avec Systeme.io →</a></p>
 
 ## Questions fréquentes
 
 ### Combien coûte la création d'une formation en ligne ?
-Moins de 50 € pour démarrer : la plateforme peut être gratuite (offre gratuite de <a href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Systeme.io</a>), l'enregistrement se fait avec un logiciel gratuit comme OBS, et un micro USB coûte 30 à 50 €. Le vrai coût, c'est votre temps.
+Moins de 50 € pour démarrer : la plateforme peut être gratuite (offre gratuite de <a href="/go/systeme/creer-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">Systeme.io</a>), l'enregistrement se fait avec un logiciel gratuit comme OBS, et un micro USB coûte 30 à 50 €. Le vrai coût, c'est votre temps.
 
 ### Combien de temps faut-il pour créer une formation en ligne ?
 Pour une première **mini-formation** (1 à 2 heures de vidéo), comptez en général 2 à 4 semaines à temps partiel : une semaine pour valider le sujet et faire le plan, le reste pour enregistrer et monter. Commencez petit : une mini-formation vendue vaut mieux qu'une grosse formation jamais terminée.
@@ -135,9 +135,9 @@ Oui : vendre régulièrement est une activité professionnelle. En France, le st
 Non, sauf si vous voulez que votre formation soit **finançable par le CPF** ou par des fonds publics en France. Pour vendre directement à des particuliers, elle n'est pas nécessaire.
 
 ### Peut-on créer une formation sans montrer son visage ?
-Oui : enregistrement d'écran, diapositives commentées et voix off suffisent. Si vous ne voulez pas utiliser votre propre voix, une voix de synthèse comme <a href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">ElevenLabs</a> donne un rendu naturel en français.
+Oui : enregistrement d'écran, diapositives commentées et voix off suffisent. Si vous ne voulez pas utiliser votre propre voix, une voix de synthèse comme <a href="/go/elevenlabs/creer-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">ElevenLabs</a> donne un rendu naturel en français.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Créer ma formation gratuitement avec Systeme.io →</a></p>
+<p><a class="btn" href="/go/systeme/creer-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">Créer ma formation gratuitement avec Systeme.io →</a></p>
 
 ## Pour aller plus loin
 

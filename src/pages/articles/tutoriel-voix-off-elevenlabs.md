@@ -1,16 +1,17 @@
 ---
 layout: ../../layouts/Article.astro
-title: "Créer sa voix off avec ElevenLabs : le tutoriel pas à pas (2026)"
-seoTitle: "Tuto ElevenLabs : créer sa voix off IA pas à pas (2026)"
+title: "Créer sa voix off avec ElevenLabs : le tutoriel pas à pas (2027)"
+seoTitle: "Tuto ElevenLabs : créer sa voix off IA pas à pas (2027)"
 description: "Tuto ElevenLabs en français : choisir une voix, régler le rendu, préparer son texte et l'utiliser dans vos vidéos YouTube."
 category: video-et-ia
 date: 2026-11-23
+updated: 2026-12-11
 draft: false
 ---
 
 Vous voulez une **voix off naturelle** pour vos vidéos, sans enregistrer votre propre voix ? **ElevenLabs** est l'outil que nous utilisons pour nos vidéos. Dans ce tutoriel, on vous montre comment créer votre première voix off de A à Z, et surtout comment éviter le rendu « robot ».
 
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Créer un compte ElevenLabs gratuit →</a></p>
+<p><a class="btn" href="/go/elevenlabs/tutoriel-voix-off-elevenlabs-texte" rel="sponsored nofollow" target="_blank">Créer un compte ElevenLabs gratuit →</a></p>
 
 <figure class="video">
 <div class="video-frame" data-yt="iT6TH-J9NBE"><a class="video-play" href="https://www.youtube.com/watch?v=iT6TH-J9NBE" title="Lire la vidéo" aria-label="Lire la vidéo : Créer une voix off IA indétectable en français tuto ElevenLabs"><img src="https://i.ytimg.com/vi/iT6TH-J9NBE/hqdefault.jpg" alt="Créer une voix off IA indétectable en français tuto ElevenLabs" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -101,7 +102,7 @@ Pensez à baisser la musique de fond pour que la voix reste toujours bien audibl
 
 Avec ElevenLabs, une voix off professionnelle en français est à la portée de tous, dès 6 $ par mois pour un usage commercial. Le secret n'est pas seulement l'outil : c'est **le choix d'une voix fixe pour votre chaîne** et **un texte préparé pour être lu à voix haute**. Commencez par l'offre gratuite pour trouver votre voix, puis passez à Starter dès que vous publiez.
 
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Tester les voix françaises d'ElevenLabs →</a></p>
+<p><a class="btn" href="/go/elevenlabs/tutoriel-voix-off-elevenlabs-texte" rel="sponsored nofollow" target="_blank">Tester les voix françaises d'ElevenLabs →</a></p>
 
 ## À lire aussi
 

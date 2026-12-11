@@ -4,6 +4,9 @@ title: "Avis NordPass 2027 : le gestionnaire de mots de passe vaut-il le coup ?"
 seoTitle: "Avis NordPass 2027 : prix, offre gratuite et limites"
 description: "NordPass : ce que fait l'offre gratuite, les prix réels de Premium et Famille, la sécurité, les défauts à connaître et pour qui c'est le bon choix."
 category: securite-et-outils-pratiques
+rating: 8.5
+ratingItem: "NordPass"
+ratingCategory: SecurityApplication
 date: 2026-12-06
 draft: false
 ---
@@ -20,7 +23,7 @@ Un mot de passe différent et solide pour chaque site, sans avoir à les retenir
 | **Prix** | Gratuit, puis environ 1 à 1,70 € par mois en Premium (selon la durée et la promotion), hors TVA |
 | **Notre note** | 8,5/10 |
 
-<p><a class="btn" href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927" rel="sponsored nofollow" target="_blank">Essayer NordPass (offre gratuite disponible) →</a></p>
+<p><a class="btn" href="/go/nordpass/avis-nordpass-texte" rel="sponsored nofollow" target="_blank">Essayer NordPass (offre gratuite disponible) →</a></p>
 
 ## Qu'est-ce que NordPass ?
 
@@ -97,7 +100,7 @@ Chrome, Safari et Firefox savent déjà enregistrer vos mots de passe, gratuitem
 - **Vous gérez la sécurité de toute la famille :** l'offre Famille est la plus rentable.
 - **Vous voulez aussi un VPN :** prenez directement la formule NordVPN Complete, qui inclut NordPass Premium.
 
-<p><a class="btn" href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927" rel="sponsored nofollow" target="_blank">Voir les offres NordPass →</a></p>
+<p><a class="btn" href="/go/nordpass/avis-nordpass-texte" rel="sponsored nofollow" target="_blank">Voir les offres NordPass →</a></p>
 
 ## Bien démarrer avec NordPass en 10 minutes
 
@@ -126,7 +129,7 @@ NordPass protège vos comptes (vos mots de passe), NordVPN protège vos connexio
 
 **NordPass est l'un des meilleurs gestionnaires de mots de passe pour un usage simple** : une application claire, une offre gratuite déjà utile et un Premium à petit prix. Commencez en gratuit pour importer vos mots de passe et changer les plus importants. Si les déconnexions entre l'ordinateur et le téléphone vous gênent, Premium vaut largement son prix.
 
-<p><a class="btn" href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927" rel="sponsored nofollow" target="_blank">Essayer NordPass gratuitement →</a></p>
+<p><a class="btn" href="/go/nordpass/avis-nordpass-texte" rel="sponsored nofollow" target="_blank">Essayer NordPass gratuitement →</a></p>
 
 ## À lire aussi
 

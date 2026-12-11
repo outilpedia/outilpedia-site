@@ -76,12 +76,12 @@ Les nouveaux seuils arrivent quelques mois après une autre mise au point : en j
 ## Ce qu'on vous conseille de faire maintenant
 
 1. **Misez sur les vidéos longues et bien retenues.** Plus vos vidéos sont longues et regardées jusqu'au bout, plus vite vous atteignez les 8 000 heures. Une vidéo de 10 à 12 minutes regardée à moitié vaut mieux qu'une vidéo de 20 minutes abandonnée au bout de 2 minutes.
-2. **Choisissez des sujets que les gens cherchent déjà.** C'est encore plus important avec des seuils plus élevés : chaque vidéo doit avoir une vraie demande. Un outil comme <a href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">vidIQ</a> repère les vidéos qui font beaucoup plus de vues que la moyenne de leur chaîne (voir notre <a href="/articles/avis-vidiq/">avis sur vidIQ</a>).
+2. **Choisissez des sujets que les gens cherchent déjà.** C'est encore plus important avec des seuils plus élevés : chaque vidéo doit avoir une vraie demande. Un outil comme <a href="/go/vidiq/monetisation-youtube-2027-texte" rel="sponsored nofollow" target="_blank">vidIQ</a> repère les vidéos qui font beaucoup plus de vues que la moyenne de leur chaîne (voir notre <a href="/articles/avis-vidiq/">avis sur vidIQ</a>).
 3. **Utilisez les Shorts comme vitrine.** Deux à quatre Shorts extraits de chaque vidéo longue, reliés à la vidéo complète. Notre méthode pour les produire : [faire des Shorts YouTube avec l'IA](/articles/faire-shorts-youtube-ia/).
 4. **Gagnez de l'argent avant la monétisation.** Avec des seuils deux fois plus hauts, il faudra plus de temps pour toucher les revenus publicitaires. L'affiliation, vos propres produits numériques et les partenariats de marques peuvent rapporter dès les premières centaines de vues.
 5. **Soignez l'originalité de chaque vidéo** pour ne pas tomber sous la règle du contenu non authentique : votre angle, vos recherches, votre avis.
 
-<p><a class="btn" href="https://vidiq.com/outilpedia" rel="sponsored nofollow" target="_blank">Trouver des sujets qui marchent avec vidIQ (gratuit) →</a></p>
+<p><a class="btn" href="/go/vidiq/monetisation-youtube-2027-texte" rel="sponsored nofollow" target="_blank">Trouver des sujets qui marchent avec vidIQ (gratuit) →</a></p>
 
 Vous lancez une chaîne sans montrer votre visage ? Notre guide <a href="/articles/creer-chaine-youtube-faceless-ia/">Créer une chaîne YouTube sans montrer son visage : les 4 outils IA qu'on utilise</a> détaille notre méthode, outil par outil.
 

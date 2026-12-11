@@ -58,7 +58,7 @@ Systeme.io regroupe tunnels de vente, emailing, formations, blog, boutique et af
 - vous vendez des formations simples, des ebooks ou du coaching ;
 - votre priorité est de payer le moins possible.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Créer un compte Systeme.io gratuit →</a></p>
+<p><a class="btn" href="/go/systeme/systeme-io-ou-learnybox-texte" rel="sponsored nofollow" target="_blank">Créer un compte Systeme.io gratuit →</a></p>
 
 Notre test complet : [Avis Systeme.io](/articles/avis-systeme-io/).
 
@@ -85,7 +85,7 @@ LearnyBox se positionne sur la **formation en ligne haut de gamme** : académie 
 - vous voulez une académie en ligne au rendu professionnel, avec application mobile ;
 - vous êtes un organisme de formation et voulez gérer facturation et suivi au même endroit.
 
-<p><a class="btn" href="https://learnybox.com/aff/redaction-outilpedia/" rel="sponsored nofollow" target="_blank">Essayer LearnyBox gratuitement →</a></p>
+<p><a class="btn" href="/go/learnybox/systeme-io-ou-learnybox-texte" rel="sponsored nofollow" target="_blank">Essayer LearnyBox gratuitement →</a></p>
 
 <div class="note">
 <p>📘 <strong>Notre guide complet pour passer à l'action.</strong> Sujet, validation, production, prix, tunnel Systeme.io gratuit, 5 modèles d'e-mails, page de vente et lancement en 7 jours : toute la méthode dans un guide PDF de 37 pages, avec un plan sur 30 jours.</p>

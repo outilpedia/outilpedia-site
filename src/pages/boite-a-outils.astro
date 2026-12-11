@@ -2,23 +2,54 @@
 import Base from '../layouts/Base.astro';
 import ArticleList from '../components/ArticleList.astro';
 import { CATEGORIES } from '../data/site.js';
+
+// « Notre stack » : les outils que nous recommandons, avec leur offre d'essai.
+// Les boutons passent par /go/<outil>/boite-a-outils (liens affiliés suivis, voir public/_redirects).
+const STACK = [
+  { need: 'Vendre une formation, un produit, faire des tunnels et des e-mails', tool: 'systeme', name: 'Systeme.io', price: 'Gratuit, puis dès 17 €/mois', offer: 'Offre gratuite à vie', review: '/articles/avis-systeme-io/' },
+  { need: 'Transformer un texte en vidéo YouTube', tool: 'pictory', name: 'Pictory', price: 'Dès 25 $/mois en annuel', offer: 'Essai 14 jours + code OUTILPEDIA : -20 %', review: '/articles/avis-pictory/' },
+  { need: 'Une voix off IA naturelle en français', tool: 'elevenlabs', name: 'ElevenLabs', price: 'Gratuit, puis dès 6 $/mois', offer: 'Version gratuite pour tester', review: '/articles/avis-elevenlabs/' },
+  { need: 'Trouver des idées de vidéos qui font des vues', tool: 'vidiq', name: 'vidIQ', price: 'Gratuit, options payantes', offer: 'Version gratuite', review: '/articles/avis-vidiq/' },
+  { need: 'Tirer des Shorts de vos vidéos longues', tool: 'opusclip', name: 'OpusClip', price: 'Gratuit, puis payant selon les minutes', offer: 'Offre gratuite', review: '/articles/avis-opusclip/' },
+  { need: 'Un site WordPress rapide, sans gérer de serveur', tool: 'cloudways', name: 'Cloudways', price: 'Dès 14 $/mois environ', offer: '3 jours d’essai, sans carte bancaire', review: '/articles/avis-cloudways/' },
+  { need: 'Protéger vos comptes (mots de passe)', tool: 'nordpass', name: 'NordPass', price: 'Gratuit, Premium dès 1,5 $/mois environ', offer: 'Offre gratuite sans limite de durée', review: '/articles/avis-nordpass/' },
+  { need: 'Travailler en sécurité sur un Wi-Fi public', tool: 'nordvpn', name: 'NordVPN', price: 'Environ 3 à 5 €/mois sur 2 ans', offer: 'Satisfait ou remboursé 30 jours', review: '/articles/nordvpn-ou-nordpass/' },
+];
 ---
-<Base title="La boîte à outils pour gagner de l'argent en ligne" description="Notre sélection d'outils pour créer un site, produire des vidéos, vendre en ligne et être trouvé sur Google, classés par besoin.">
+<Base title="La boîte à outils pour gagner de l'argent en ligne" description="Les outils que nous utilisons et recommandons pour créer un site, produire des vidéos sans visage, vendre en ligne et travailler en sécurité, avec leurs offres d'essai.">
   <div class="wrap">
     <p class="breadcrumb"><a href="/">Accueil</a> › Boîte à outils</p>
     <h1>La boîte à outils pour créer et gagner en ligne</h1>
-    <p class="lead read">Tous les outils que nous testons, rangés par besoin. Commencez par la rubrique qui correspond à votre projet.</p>
+    <p class="lead read">Les outils que nous utilisons vraiment, un par besoin. Tous ont une offre gratuite ou un essai : testez avant de payer.</p>
+
+    <section class="prose read stack">
+      <h2>Notre sélection, en un coup d'œil</h2>
+      <p class="disclosure">Liens affiliés : si vous vous abonnez en passant par nos liens, nous touchons une commission, sans surcoût pour vous. <a href="/mention-affiliation/">Comment nous travaillons</a>.</p>
+      <table>
+        <thead><tr><th>Votre besoin</th><th>Notre choix</th><th>Prix de départ</th><th></th></tr></thead>
+        <tbody>
+          {STACK.map((s) => (
+            <tr>
+              <td>{s.need}</td>
+              <td><strong>{s.name}</strong><br /><small>✔ {s.offer}</small><br /><a href={s.review}>Lire notre avis</a></td>
+              <td>{s.price}</td>
+              <td><a class="btn" href={`/go/${s.tool}/boite-a-outils`} rel="sponsored nofollow" target="_blank">Essayer →</a></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p><small>Prix indicatifs relevés en novembre et décembre 2026 : vérifiez toujours le prix exact sur le site de l'outil.</small></p>
+    </section>
 
     <div class="note read">
-      <p>📘 <strong>Nos formations :</strong> créer une chaîne YouTube sans montrer son visage, créer et vendre sa première formation en ligne, créer un site d'affiliation rentable. Des guides PDF pas à pas, à jour 2027.</p>
-      <p><a class="btn" href="/formations/">Voir les formations →</a></p>
+      <p>📘 <strong>Nos guides PDF :</strong> chaîne YouTube sans visage, Shorts avec l'IA, créer et vendre sa formation en ligne, site WordPress rapide et sécurisé, référencement Google. Pas à pas, à jour 2027.</p>
+      <p><a class="btn" href="/formations/">Voir les guides →</a></p>
     </div>
 
     {CATEGORIES.map((c) => (
       <section>
         <h2><a href={`/categorie/${c.slug}/`}>{c.name}</a></h2>
         <p class="read">{c.intro}</p>
-        <p class="tools"><strong>Outils suivis :</strong> {c.tools.join(', ')}</p>
         <ArticleList category={c.slug} limit={3} />
       </section>
     ))}

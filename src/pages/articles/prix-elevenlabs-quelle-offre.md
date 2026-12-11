@@ -35,7 +35,7 @@ Elle inclut :
 
 Une vidéo YouTube de 8 minutes consomme environ 8 000 crédits, sans compter les essais. Avec Starter, vous pouvez donc publier **2 à 3 vidéos de cette durée par mois** avec une marge pour refaire quelques phrases.
 
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Voir les offres ElevenLabs →</a></p>
+<p><a class="btn" href="/go/elevenlabs/prix-elevenlabs-quelle-offre-texte" rel="sponsored nofollow" target="_blank">Voir les offres ElevenLabs →</a></p>
 
 ## Creator (22 $) : le meilleur rapport quantité-prix
 
@@ -93,7 +93,7 @@ Le clonage instantané (dès Starter) copie votre voix à partir d'un court extr
 
 Pour la plupart des chaînes qui démarrent, **Starter à 6 $ par mois** est la bonne offre : licence commerciale, 30 minutes de voix et clonage de votre voix. Passez à **Creator** dès que vous publiez chaque jour ou que vous enregistrez une formation. ElevenLabs reste l'outil que nous utilisons pour nos propres vidéos : facile, et avec des milliers de voix.
 
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Essayer ElevenLabs gratuitement →</a></p>
+<p><a class="btn" href="/go/elevenlabs/prix-elevenlabs-quelle-offre-texte" rel="sponsored nofollow" target="_blank">Essayer ElevenLabs gratuitement →</a></p>
 
 ## À lire aussi
 

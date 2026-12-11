@@ -9,7 +9,10 @@ import { ARTICLE_IMG } from '../data/images.js';
 const { frontmatter } = Astro.props;
 const cat = getCategory(frontmatter.category);
 const slug = Astro.url.pathname.split('/').filter(Boolean).pop();
-const tool = TOOLS[ARTICLE_TOOL[slug]];
+const toolKey = ARTICLE_TOOL[slug];
+const tool = TOOLS[toolKey];
+// Lien suivi : /go/<outil>/<article>-<emplacement> (voir public/_redirects) pour savoir quel article et quel bouton font cliquer.
+const go = (place) => `/go/${toolKey}/${slug}-${place}`;
 const site = Astro.site;
 const url = new URL(Astro.url.pathname, site).href;
 const own = hasImg(ARTICLE_IMG[slug]) ? ARTICLE_IMG[slug] : null;
@@ -24,6 +27,16 @@ const jsonld = [
     author: { '@type': 'Organization', name: 'Rédaction Outilpedia', url: new URL('/a-propos/', site).href },
     publisher: { '@type': 'Organization', name: 'Outilpedia', url: site.href },
   },
+  // Note de l'avis (champs rating et ratingItem dans l'en-tête) : permet les étoiles dans Google.
+  ...(frontmatter.rating && frontmatter.ratingItem ? [{
+    '@context': 'https://schema.org', '@type': 'Review',
+    itemReviewed: { '@type': 'SoftwareApplication', name: frontmatter.ratingItem, applicationCategory: frontmatter.ratingCategory || 'BusinessApplication', operatingSystem: 'Web' },
+    reviewRating: { '@type': 'Rating', ratingValue: frontmatter.rating, bestRating: 10, worstRating: 1 },
+    author: { '@type': 'Organization', name: 'Rédaction Outilpedia', url: new URL('/a-propos/', site).href },
+    publisher: { '@type': 'Organization', name: 'Outilpedia', url: site.href },
+    datePublished: frontmatter.date ? new Date(frontmatter.date).toISOString() : undefined,
+    name: frontmatter.title, url,
+  }] : []),
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
@@ -35,7 +48,7 @@ const jsonld = [
 ];
 const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title={frontmatter.seoTitle || frontmatter.title} description={frontmatter.description} image={img} type="article" jsonld={jsonld}>
+<Base title={frontmatter.seoTitle || frontmatter.title} description={frontmatter.description} image={img} type="article" jsonld={jsonld} hidePromo={!!tool}>
   <div class="wrap read">
     <p class="breadcrumb">
       <a href="/">Accueil</a>
@@ -58,15 +71,15 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
         <aside class="quick-pick">
           <span class="qp-icon" aria-hidden="true">{tool.emoji}</span>
           <div class="qp-text"><strong>{TOOL_LABEL[slug] || 'Notre recommandation'} : {tool.name}</strong><span>✔ {tool.offer}</span></div>
-          <a class="btn" href={tool.href} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
+          <a class="btn" href={go("haut")} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
         </aside>
       )}
       <slot />
       {tool && (
-        <aside class="quick-pick mid-cta" hidden>
+        <aside class="quick-pick mid-cta" id="mid-cta" hidden>
           <span class="qp-icon" aria-hidden="true">👉</span>
           <div class="qp-text"><strong>Envie de tester {tool.name} par vous-même ?</strong><span>✔ {tool.offer}</span></div>
-          <a class="btn" href={tool.href} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
+          <a class="btn" href={go("milieu")} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
         </aside>
       )}
       {tool && (
@@ -74,7 +87,7 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
           <p class="fc-kicker">Prêt à passer à l'action ?</p>
           <h2>Lancez-vous avec {tool.name} {tool.emoji}</h2>
           <p>✔ {tool.offer}<br />✔ Inscription en quelques minutes<br />✔ Même prix pour vous en passant par notre lien</p>
-          <a class="btn btn-big" href={tool.href} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
+          <a class="btn btn-big" href={go("fin")} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
         </aside>
       )}
     </article>
@@ -82,7 +95,7 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
   {tool && (
     <div class="sticky-cta" id="sticky-cta" hidden>
       <span class="sc-text"><span aria-hidden="true">{tool.emoji}</span> <strong>{tool.name}</strong><small>{tool.offer}</small></span>
-      <a class="btn" href={tool.href} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
+      <a class="btn" href={go("barre")} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
       <button type="button" class="sc-close" aria-label="Fermer">×</button>
     </div>
   )}
@@ -91,6 +104,13 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
     document.querySelectorAll('.promo[data-end]').forEach(function (el) {
       if (Date.now() > Date.parse(el.dataset.end)) el.remove();
     });
+    // Encadré du milieu : placé juste avant le 3e intertitre (articles assez longs seulement).
+    (function () {
+      var mid = document.getElementById('mid-cta'); if (!mid) return;
+      var h2 = document.querySelectorAll('.prose > h2');
+      if (h2.length < 4) { mid.remove(); return; }
+      h2[2].parentNode.insertBefore(mid, h2[2]); mid.hidden = false;
+    })();
     // Barre de recommandation : apparaît après le début de la lecture, se cache près de l'encadré final.
     (function () {
       var bar = document.getElementById('sticky-cta'); if (!bar) return;

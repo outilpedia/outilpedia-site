@@ -54,7 +54,7 @@ L'offre **Starter**, autour de **6 $ par mois** (un peu moins en paiement annuel
 
 Pour une chaîne qui publie une à deux vidéos par semaine, Starter suffit. Au-delà, regardez l'offre Creator : notre comparatif [Prix ElevenLabs : quelle offre choisir ?](/articles/prix-elevenlabs-quelle-offre/) vous aide à trancher.
 
-<p><a class="btn" href="https://try.elevenlabs.io/deimrkt38ka3" rel="sponsored nofollow" target="_blank">Voir les offres ElevenLabs →</a></p>
+<p><a class="btn" href="/go/elevenlabs/elevenlabs-gratuit-usage-commercial-texte" rel="sponsored nofollow" target="_blank">Voir les offres ElevenLabs →</a></p>
 
 ## Et si on utilise ElevenLabs à travers un autre outil ?
 

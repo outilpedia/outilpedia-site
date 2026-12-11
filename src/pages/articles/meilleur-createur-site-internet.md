@@ -76,7 +76,6 @@ Hostinger est d'abord un hébergeur, mais son **créateur de sites** est inclus 
 
 **Prix :** Premium environ 3 €/mois et Business environ 3,80 €/mois sur 48 mois, puis environ 10 € et 17 €/mois au renouvellement.
 
-<p><a class="btn" href="https://www.hostinger.com/fr" rel="nofollow" target="_blank">Voir les offres Hostinger →</a></p>
 
 ## Systeme.io : pour un site qui vend
 
@@ -86,7 +85,7 @@ Systeme.io n'est pas un créateur de sites classique : c'est un outil pour **ven
 
 **Choisissez-le si** votre site sert avant tout à **vendre un produit numérique** ou à **construire une liste d'emails**. Pour un simple site vitrine, Wix ou Hostinger sont plus adaptés.
 
-<p><a class="btn" href="https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64" rel="sponsored nofollow" target="_blank">Créer un compte Systeme.io gratuit →</a></p>
+<p><a class="btn" href="/go/systeme/meilleur-createur-site-internet-texte" rel="sponsored nofollow" target="_blank">Créer un compte Systeme.io gratuit →</a></p>
 
 Notre test complet : [Avis Systeme.io](/articles/avis-systeme-io/).
 

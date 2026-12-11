@@ -1,10 +1,14 @@
 ---
 layout: ../../layouts/Article.astro
-title: "Avis OpusClip : transformer une vidéo longue en Shorts avec l'IA (2026)"
-seoTitle: "Avis OpusClip 2026 : vidéo longue en Shorts, prix et limites"
+title: "Avis OpusClip : transformer une vidéo longue en Shorts avec l'IA (2027)"
+seoTitle: "Avis OpusClip 2027 : vidéo longue en Shorts, prix et limites"
 description: "OpusClip découpe vos vidéos longues en Shorts, Reels et TikTok avec sous-titres et score de viralité. Fonctions, prix réels, limites et pour qui."
 category: video-et-ia
+rating: 8
+ratingItem: "OpusClip"
+ratingCategory: MultimediaApplication
 date: 2026-12-05
+updated: 2026-12-11
 draft: false
 ---
 
@@ -20,7 +24,7 @@ Vous publiez des vidéos longues sur YouTube et vous savez qu'il faudrait aussi 
 | **Prix** | Offre gratuite (avec filigrane), puis 15 $ par mois (Starter) ou 29 $ par mois (Pro), 14,50 $ par mois en Pro annuel |
 | **Notre note** | 8/10 |
 
-<p><a class="btn" href="https://opus.pro/?via=francis" rel="sponsored nofollow" target="_blank">Essayer OpusClip gratuitement →</a></p>
+<p><a class="btn" href="/go/opusclip/avis-opusclip-texte" rel="sponsored nofollow" target="_blank">Essayer OpusClip gratuitement →</a></p>
 
 ## Comment fonctionne OpusClip ?
 
@@ -92,7 +96,7 @@ Rappel utile : sur YouTube, les liens dans la description d'un Short ne sont pas
 
 OpusClip est **l'un des outils les plus efficaces pour transformer une vidéo longue en Shorts**, Reels et TikTok. Il ne remplace pas votre regard : il faut trier ses propositions. Mais il supprime la partie la plus pénible du travail, découper, recadrer et sous-titrer. Testez-le gratuitement sur une de vos vidéos : si vous gardez au moins trois clips publiables, il vous fera gagner des heures chaque mois.
 
-<p><a class="btn" href="https://opus.pro/?via=francis" rel="sponsored nofollow" target="_blank">Tester OpusClip sur une de vos vidéos →</a></p>
+<p><a class="btn" href="/go/opusclip/avis-opusclip-texte" rel="sponsored nofollow" target="_blank">Tester OpusClip sur une de vos vidéos →</a></p>
 
 ## À lire aussi
 

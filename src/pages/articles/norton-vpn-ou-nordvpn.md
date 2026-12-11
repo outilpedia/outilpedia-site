@@ -22,7 +22,7 @@ Norton est connu pour son antivirus, NordVPN pour son VPN. Les deux proposent au
 | **Prix** | À partir d'environ 50 € la première année (Standard) | Variable selon la durée, nettement moins cher sur 2 ans |
 | **Satisfait ou remboursé** | Oui | 30 jours |
 
-<p><a class="btn" href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927" rel="sponsored nofollow" target="_blank">Voir les offres NordVPN →</a></p>
+<p><a class="btn" href="/go/nordvpn/norton-vpn-ou-nordvpn-texte" rel="sponsored nofollow" target="_blank">Voir les offres NordVPN →</a></p>
 
 ## Norton VPN : simple, surtout si vous avez déjà Norton
 
@@ -46,7 +46,7 @@ Si vous travaillez à distance, en freelance ou depuis des cafés et espaces de 
 
 Et si vous cherchez aussi un gestionnaire de mots de passe, NordVPN se combine avec NordPass dans une offre groupée : voir [NordVPN ou NordPass](/articles/nordvpn-ou-nordpass/).
 
-<p><a class="btn" href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927" rel="sponsored nofollow" target="_blank">Essayer NordVPN (satisfait ou remboursé 30 jours) →</a></p>
+<p><a class="btn" href="/go/nordvpn/norton-vpn-ou-nordvpn-texte" rel="sponsored nofollow" target="_blank">Essayer NordVPN (satisfait ou remboursé 30 jours) →</a></p>
 
 ## Questions fréquentes
 
