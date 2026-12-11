@@ -17,3 +17,14 @@
 /checklist-seo  https://outilpedia.gumroad.com/l/check-list-seo-page  302
 /guide-shorts  https://outilpedia.gumroad.com/l/accroches-shorts  302
 /formation-shorts  /formation-shorts-ia/  301
+# Liens suivis des articles : /go/<outil>/<article>-<emplacement>. L'emplacement remonte dans le
+# tableau de bord du programme (fp_sid chez Pictory, subId1 chez Impact, aff_sub chez Nord) ou en utm_source.
+/go/pictory/:src  https://pictory.ai/?fpr=outilpedia&fp_sid=:src  302
+/go/elevenlabs/:src  https://try.elevenlabs.io/deimrkt38ka3?utm_source=:src  302
+/go/vidiq/:src  https://vidiq.com/outilpedia?utm_source=:src  302
+/go/systeme/:src  https://systeme.io/fr?sa=sa02867858757df01c99a8194102c9e1a8e432ef64&utm_source=:src  302
+/go/learnybox/:src  https://learnybox.com/aff/redaction-outilpedia/?utm_source=:src  302
+/go/cloudways/:src  https://cloudways.pxf.io/GbWQoB?subId1=:src  302
+/go/nordvpn/:src  https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927&aff_sub=:src  302
+/go/nordpass/:src  https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927&aff_sub=:src  302
+/go/opusclip/:src  https://opus.pro/?via=francis&utm_source=:src  302
