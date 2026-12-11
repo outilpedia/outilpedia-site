@@ -59,7 +59,7 @@ Deux approches :
 
 <p><a class="btn" href="/go/pictory/meilleurs-outils-ia-video-texte" rel="sponsored nofollow" target="_blank">Essayer Pictory →</a></p>
 
-Nos avis : [Avis Pictory](/articles/avis-pictory/), [Avis InVideo AI](/articles/avis-invideo-ai/) et le duel [InVideo AI ou Pictory](/articles/invideo-ou-pictory/).
+Nos avis : [Avis Pictory](/articles/avis-pictory/) (et notre [code promo Pictory](/articles/code-promo-pictory/) : -20 %), [Avis InVideo AI](/articles/avis-invideo-ai/) et le duel [InVideo AI ou Pictory](/articles/invideo-ou-pictory/).
 
 ## 5. La miniature
 

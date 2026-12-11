@@ -63,7 +63,7 @@ Si votre hébergeur fait déjà des sauvegardes automatiques (c'est le cas de Cl
 
 **Wordfence** réunit un pare-feu, un scanner de logiciels malveillants et la sécurité de connexion. La version gratuite comprend la **double authentification**, un **CAPTCHA** sur la page de connexion et la limitation des tentatives de connexion. Sa seule vraie limite : les nouvelles règles du pare-feu et les nouvelles signatures de logiciels malveillants arrivent **30 jours plus tard** que pour les clients payants.
 
-Pour un petit site, la version gratuite suffit largement, **à condition de faire les mises à jour** : la première cause de piratage reste une extension pas à jour.
+Pour un petit site, la version gratuite suffit largement, **à condition de faire les mises à jour** : la première cause de piratage reste une extension pas à jour. L'autre porte d'entrée, c'est un mot de passe faible ou réutilisé : un gestionnaire de mots de passe règle le problème (voir [NordVPN ou NordPass : lequel prendre en premier ?](/articles/nordvpn-ou-nordpass/)).
 
 ## 5. Un formulaire de contact : WPForms Lite
 
@@ -137,3 +137,4 @@ Et si votre site reste lent malgré tout, regardez du côté de l'hébergement :
 - [Wix ou WordPress : lequel choisir pour créer son site ?](/articles/wix-ou-wordpress/)
 - [SEO pour débutants : attirer des visiteurs depuis Google](/articles/seo-debutant-attirer-visiteurs-google/)
 - [Google Search Console pour débutants](/articles/google-search-console-debutant/)
+- [NordVPN ou NordPass : protéger ses comptes](/articles/nordvpn-ou-nordpass/)

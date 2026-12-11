@@ -299,3 +299,5 @@ html.promo-ended .promo-only { display: none !important; }
 .fm-price .fm-amount, .fm-price .fm-amount span { font-size: inherit !important; color: inherit !important; }
 .fm-price .fm-amount s { font-size: 18px; color: var(--ink-soft); font-weight: 600; margin-left: 6px; }
 .fm-price .fm-amount .prix-barre { margin-left: 0; margin-right: 4px; }
+
+.stack .btn { white-space: nowrap; }

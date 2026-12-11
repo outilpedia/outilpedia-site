@@ -105,7 +105,7 @@ Un montage qui prenait une journée peut se faire en une heure environ. Pour un 
 
 **Notre avis après usage :** Pictory, c'est vraiment bien. La banque d'images est très fournie, et on peut ajouter des petits effets visuels pour dynamiser la vidéo. L'outil propose aussi des **voix ElevenLabs intégrées** et des **images générées par IA**, mais à crédit : pratique pour dépanner, mais si vous publiez régulièrement, un abonnement ElevenLabs séparé revient plus simple.
 
-Pictory propose un **essai gratuit** ; l'offre Starter démarre autour de **25 $/mois en paiement annuel** (29 $ au mois).
+Pictory propose un **essai gratuit** ; l'offre Starter démarre autour de **25 $/mois en paiement annuel** (29 $ au mois). Avec notre code **OUTILPEDIA**, vous économisez 20 % dès le premier paiement ([comment l'utiliser](/articles/code-promo-pictory/), et [notre avis complet sur Pictory](/articles/avis-pictory/)).
 
 <p><a class="btn" href="/go/pictory/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Tester Pictory gratuitement →</a></p>
 
@@ -130,6 +130,7 @@ Sans visage, la miniature mise sur **3 ou 4 mots en très gros** et un fort cont
 - Si votre vidéo montre des **personnes, lieux ou événements réalistes générés par IA**, YouTube demande de le déclarer lors de la mise en ligne. Une voix de synthèse qui lit votre texte ou des illustrations clairement artificielles ne sont pas concernées.
 - Publier **à heure fixe**, le même jour chaque semaine.
 - Tirer **des Shorts** de chaque vidéo longue, reliés à elle par la fonction « vidéo associée ». Pour les produire en série, <a href="/go/opusclip/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">OpusClip</a> découpe, recadre et sous-titre automatiquement les meilleurs passages ([notre avis](/articles/avis-opusclip/), et [notre méthode complète pour les Shorts avec l'IA](/articles/faire-shorts-youtube-ia/)).
+- **Protéger la chaîne** : le piratage de comptes YouTube passe presque toujours par un mot de passe volé. Activez la double authentification et utilisez un mot de passe unique, rangé dans un gestionnaire (voir [NordVPN ou NordPass : lequel prendre en premier ?](/articles/nordvpn-ou-nordpass/)).
 
 ## Et pour vendre en ligne ensuite ?
 
