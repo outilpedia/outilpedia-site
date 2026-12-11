@@ -8,7 +8,7 @@ rating: 8
 ratingItem: "Systeme.io"
 ratingCategory: BusinessApplication
 date: 2026-11-21
-updated: 2026-12-09
+updated: 2026-12-11
 draft: false
 ---
 
@@ -49,6 +49,14 @@ Systeme.io regroupe dans un seul compte :
 - **les automatisations** : « si un contact achète, alors il reçoit telle séquence et tel accès ».
 
 L'intérêt est simple : au lieu de payer un outil d'emailing, un hébergeur de formations et un créateur de pages, tout est relié au même endroit, et vos contacts circulent d'un outil à l'autre sans bricolage.
+
+<figure class="shot"><img src="/img/tests/systeme-io-tunnel-etapes.webp" alt="Tunnel Systeme.io avec une page de capture et une page de remerciement" width="1290" height="410" loading="lazy" decoding="async" /><figcaption>Notre tunnel « Pack démarrage » sur Systeme.io (offre gratuite) : une page de capture, puis une page de remerciement. Capture du 11 décembre 2026.</figcaption></figure>
+
+<figure class="shot"><img src="/img/tests/systeme-io-editeur-page-capture.webp" alt="Éditeur de pages de Systeme.io avec notre page de capture" width="1366" height="543" loading="lazy" decoding="async" /><figcaption>L'éditeur de pages : on glisse les éléments (texte, formulaire, bouton) à gauche, la page se met à jour à droite.</figcaption></figure>
+
+<div class="note test">
+<p>🧪 <strong>Notre test en bref</strong> · Offre utilisée : gratuite · Ce que nous avons construit : un tunnel de capture d'e-mails (page d'inscription, formulaire, page de remerciement, redirection) et l'adresse d'expéditeur des e-mails · Temps passé : environ 1 h la première fois, en partant d'un modèle · Ce qui demande de la patience : l'éditeur est complet mais il faut le prendre en main, et l'envoi d'e-mails exige d'authentifier son nom de domaine · Le 11 décembre 2026.</p>
+</div>
 
 ## Les prix de Systeme.io
 

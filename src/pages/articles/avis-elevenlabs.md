@@ -8,6 +8,7 @@ rating: 9
 ratingItem: "ElevenLabs"
 ratingCategory: MultimediaApplication
 date: 2026-11-21
+updated: 2026-12-11
 draft: false
 ---
 
@@ -42,6 +43,8 @@ En quelques secondes, vous obtenez une voix off qui aurait demandé un micro, un
 ## Notre avis après usage
 
 Rien à redire : **c'est facile à prendre en main**, et les **milliers de voix disponibles** sont très pratiques pour trouver le ton qui correspond à votre chaîne ou à votre projet. C'est l'outil qui fait le plus de différence dans une vidéo : une bonne voix fait passer un contenu d'amateur à professionnel.
+
+<figure class="shot"><img src="/img/tests/elevenlabs-texte-en-voix.webp" alt="Outil texte en voix d'ElevenLabs avec un texte en français" width="1366" height="503" loading="lazy" decoding="async" /><figcaption>L'outil « Text to Speech » d'ElevenLabs dans notre compte : on colle le texte, on choisit la voix et le modèle à droite, puis « Generate speech ». Capture du 11 décembre 2026.</figcaption></figure>
 
 **Nos conseils pour un rendu naturel :**
 

@@ -43,6 +43,14 @@ draft: false
 
 C'est ce qui le distingue d'un outil comme InVideo AI : **avec Pictory, vous partez de votre propre texte** et vous gardez le contrôle de chaque scène.
 
+<figure class="shot"><img src="/img/tests/pictory-accueil-abonnement.webp" alt="Écran d'accueil de Pictory dans notre compte, abonnement Professional annuel" width="1366" height="543" loading="lazy" decoding="async" /><figcaption>Notre compte Pictory (abonnement Professional annuel) : on part d'une idée ou d'un script. Capture du 11 décembre 2026.</figcaption></figure>
+
+<figure class="shot"><img src="/img/tests/pictory-outils-projets-shorts.webp" alt="Outils de Pictory et nos derniers projets de Shorts Outilpedia" width="1126" height="405" loading="lazy" decoding="async" /><figcaption>Les outils de Pictory (texte en vidéo, URL en vidéo, éditeur IA…) et nos derniers projets : les Shorts de la chaîne Outilpedia sur ElevenLabs et Wix ou WordPress.</figcaption></figure>
+
+<div class="note test">
+<p>🧪 <strong>Notre test en bref</strong> · Compte utilisé : abonnement Professional annuel · Usage : les vidéos et les Shorts de la chaîne <a href="https://www.youtube.com/@outilpedia">@outilpedia</a>, montés avec Pictory à partir de nos propres scripts et de voix ElevenLabs · Dernière vérification : 11 décembre 2026.</p>
+</div>
+
 ## Ce que Pictory fait vraiment bien
 
 D'après notre usage au quotidien :
