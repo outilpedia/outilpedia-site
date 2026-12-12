@@ -12,6 +12,8 @@ export const CARD_LABELS = {
   'faire-shorts-youtube-ia': ['Guide', 'Shorts avec l\'IA'],
   'avis-brevo': ['Avis', 'Brevo'],
   'avis-nordpass': ['Avis', 'NordPass'],
+  'avis-nordvpn': ['Avis', 'NordVPN'],
+  'code-promo-nordvpn': ['Code promo', 'NordVPN'],
   'elevenlabs-gratuit-usage-commercial': ['Question', 'ElevenLabs gratuit'],
   'opusclip-gratuit-limites': ['Question', 'OpusClip gratuit'],
   'pictory-en-francais': ['Question', 'Pictory en français'],

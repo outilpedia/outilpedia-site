@@ -61,7 +61,7 @@ L'offre gratuite de NordPass est **sans limite de durée** et sans carte bancair
 
 *Prix relevés début décembre 2026, hors TVA. Les meilleurs prix correspondent à un engagement de 1 ou 2 ans payé d'avance, et les promotions changent très souvent : vérifiez le prix exact au moment de commander. Toutes les formules payantes ont une garantie satisfait ou remboursé de 30 jours.*
 
-**Bon à savoir :** NordPass Premium est aussi inclus dans la formule **NordVPN Complete**. Si vous voulez un VPN en plus, c'est souvent moins cher que d'acheter les deux séparément. Nous comparons les deux ici : [NordVPN ou NordPass : lequel choisir ?](/articles/nordvpn-ou-nordpass/)
+**Bon à savoir :** NordPass Premium est aussi inclus dans la formule **NordVPN Premium** (anciennement Complete). Si vous voulez un VPN en plus, c'est souvent moins cher que d'acheter les deux séparément. Nous comparons les deux ici : [NordVPN ou NordPass : lequel choisir ?](/articles/nordvpn-ou-nordpass/)
 
 ## La sécurité de NordPass
 
@@ -98,7 +98,7 @@ Chrome, Safari et Firefox savent déjà enregistrer vos mots de passe, gratuitem
 - **Vous réutilisez les mêmes mots de passe :** NordPass, même en gratuit, règle le plus gros risque de piratage.
 - **Vous travaillez sur ordinateur et téléphone toute la journée :** prenez Premium, pour éviter les déconnexions.
 - **Vous gérez la sécurité de toute la famille :** l'offre Famille est la plus rentable.
-- **Vous voulez aussi un VPN :** prenez directement la formule NordVPN Complete, qui inclut NordPass Premium.
+- **Vous voulez aussi un VPN :** prenez directement la formule NordVPN Premium (anciennement Complete), qui inclut NordPass Premium.
 
 <p><a class="btn" href="/go/nordpass/avis-nordpass-texte" rel="sponsored nofollow" target="_blank">Voir les offres NordPass →</a></p>
 
@@ -123,7 +123,7 @@ Environ 1 à 1,70 € par mois hors TVA selon la durée choisie et la promotion 
 Il utilise le chiffrement XChaCha20 et une architecture « zéro connaissance » : NordPass ne peut pas lire vos mots de passe. Le point de vigilance est de votre côté : un mot de passe principal solide, son code de récupération rangé en lieu sûr, et la double authentification activée.
 
 ### Quelle différence entre NordPass et NordVPN ?
-NordPass protège vos comptes (vos mots de passe), NordVPN protège vos connexions (le Wi-Fi public, par exemple). Les deux sont réunis dans la formule NordVPN Complete.
+NordPass protège vos comptes (vos mots de passe), NordVPN protège vos connexions (le Wi-Fi public, par exemple). Les deux sont réunis dans la formule NordVPN Premium (anciennement Complete).
 
 ## Conclusion
 
