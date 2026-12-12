@@ -313,3 +313,9 @@ html.promo-ended .promo-only { display: none !important; }
 .prose figure.shot img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #ece4d8; box-shadow: 0 6px 24px rgba(29,33,48,.08); }
 .prose figure.shot figcaption { margin-top: 8px; font-size: .88rem; color: #6b6f7b; }
 .prose .note.test { border-left-color: #2f9e6e; background: #f2fbf6; }
+
+/* Étiquette de méthode sous le titre (comment-nous-testons) */
+.methode{display:inline-block;margin:.2rem 0 1rem;padding:.3rem .75rem;border-radius:999px;font-size:.88rem;line-height:1.3}
+.methode a{font-weight:700;text-decoration:none;color:inherit}
+.methode-teste{background:#e7f6ec;color:#1d6b3a}
+.methode-doc{background:#eef1f8;color:#2f3f6b}

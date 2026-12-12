@@ -6,6 +6,7 @@ description: "Tuto Systeme.io en français : page de capture, page de vente, pai
 category: vendre-en-ligne
 date: 2026-11-24
 draft: false
+methode: teste
 ---
 
 Un **tunnel de vente**, c'est simplement une suite de pages qui guide un visiteur jusqu'à l'achat. Bonne nouvelle : avec **Systeme.io**, vous pouvez en créer un **gratuitement**, sans coder et sans payer d'autre outil. Dans ce tutoriel, on vous montre comment construire votre premier tunnel, étape par étape.

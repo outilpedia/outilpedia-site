@@ -4,11 +4,9 @@ title: "Avis NordPass 2027 : le gestionnaire de mots de passe vaut-il le coup ?"
 seoTitle: "Avis NordPass 2027 : prix, offre gratuite et limites"
 description: "NordPass : ce que fait l'offre gratuite, les prix réels de Premium et Famille, la sécurité, les défauts à connaître et pour qui c'est le bon choix."
 category: securite-et-outils-pratiques
-rating: 8.5
-ratingItem: "NordPass"
-ratingCategory: SecurityApplication
 date: 2026-12-06
 draft: false
+methode: documente
 ---
 
 Un mot de passe différent et solide pour chaque site, sans avoir à les retenir : c'est la promesse d'un gestionnaire de mots de passe. **NordPass**, créé par l'équipe de NordVPN, est l'un des plus simples à prendre en main et l'un des moins chers. Voici ce que permet son offre gratuite, ce que coûte vraiment l'offre Premium, et les limites à connaître avant de vous abonner.
@@ -21,7 +19,6 @@ Un mot de passe différent et solide pour chaque site, sans avoir à les retenir
 | **Le gros plus** | Une application très simple, une offre gratuite sans date de fin et un Premium à petit prix |
 | **Le principal défaut** | En gratuit, une seule session active à la fois : passer de l'ordinateur au téléphone oblige à se reconnecter |
 | **Prix** | Gratuit, puis environ 1 à 1,70 € par mois en Premium (selon la durée et la promotion), hors TVA |
-| **Notre note** | 8,5/10 |
 
 <p><a class="btn" href="/go/nordpass/avis-nordpass-texte" rel="sponsored nofollow" target="_blank">Essayer NordPass (offre gratuite disponible) →</a></p>
 

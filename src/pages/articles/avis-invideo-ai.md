@@ -7,6 +7,7 @@ category: video-et-ia
 date: 2026-11-23
 updated: 2026-12-11
 draft: false
+methode: documente
 ---
 
 **InVideo AI** promet quelque chose de bluffant : vous écrivez ce que vous voulez en une phrase, et l'outil vous livre une vidéo complète, avec script, images, voix off, musique et sous-titres. Pour une chaîne YouTube sans visage, c'est tentant. Mais est-ce vraiment exploitable ? Voici notre avis.

@@ -111,6 +111,7 @@ Avec l'IA, une seule personne peut produire des vidéos de qualité professionne
 
 ## À lire aussi
 
+- [HeyGen ou Synthesia : quel avatar IA choisir ?](/articles/heygen-ou-synthesia/)
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [Meilleure voix off IA en français](/articles/meilleure-voix-off-ia/)
 - [Avis Pictory](/articles/avis-pictory/)

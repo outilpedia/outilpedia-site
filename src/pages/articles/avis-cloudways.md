@@ -7,6 +7,7 @@ category: creer-son-site
 date: 2026-11-24
 updated: 2026-12-11
 draft: false
+methode: teste
 ---
 
 Votre site WordPress commence à ralentir sur un hébergement à 3 € par mois ? Vous gérez plusieurs sites ou une boutique WooCommerce ? C'est exactement le moment où l'on entend parler de **Cloudways**. Voici notre avis pour savoir s'il vaut vraiment son prix.

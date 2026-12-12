@@ -10,6 +10,7 @@ ratingCategory: BusinessApplication
 date: 2026-11-21
 updated: 2026-12-09
 draft: false
+methode: teste
 ---
 
 **vidIQ** est l'un des outils les plus utilisés par les YouTubeurs pour trouver des idées de vidéos, choisir leurs mots-clés et optimiser leurs titres. On l'utilise pour choisir les sujets de notre chaîne. Voici notre avis.

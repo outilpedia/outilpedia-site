@@ -7,6 +7,7 @@ category: securite-et-outils-pratiques
 date: 2026-11-26
 updated: 2026-12-12
 draft: false
+methode: documente
 ---
 
 Vous travaillez en ligne (chaîne YouTube, boutique, formations, affiliation) et vous voulez mieux protéger vos comptes ? Vous tombez vite sur deux produits de la même entreprise : **NordVPN** et **NordPass**. Ils n'ont rien à voir l'un avec l'autre, et la question n'est pas tant « lequel » que « lequel en premier ». Voici comment trancher.

@@ -4,11 +4,9 @@ title: "Avis Brevo 2027 : l'emailing gratuit (300 e-mails par jour) vaut-il le c
 seoTitle: "Avis Brevo 2027 : offre gratuite, prix et limites"
 description: "Brevo (ex-Sendinblue) : ce que permet l'offre gratuite à 300 e-mails par jour, les vrais prix des forfaits, les limites et pour qui c'est le bon choix."
 category: marketing-et-seo
-rating: 8
-ratingItem: "Brevo"
-ratingCategory: BusinessApplication
 date: 2026-12-06
 draft: false
+methode: documente
 ---
 
 Vous voulez envoyer une newsletter, relancer vos clients ou vendre une formation par e-mail, sans payer dès le premier jour ? **Brevo** (anciennement Sendinblue) est l'un des outils d'emailing les plus utilisés par les francophones, en partie grâce à son **offre gratuite sans limite de durée**. Voici ce qu'elle permet vraiment, ce que coûtent les forfaits payants, et quand il vaut mieux choisir autre chose.
@@ -21,7 +19,6 @@ Vous voulez envoyer une newsletter, relancer vos clients ou vendre une formation
 | **Le gros plus** | Une offre gratuite durable : 300 e-mails par jour, sans carte bancaire |
 | **Le principal défaut** | La limite quotidienne : impossible d'envoyer une newsletter à toute une grande liste d'un coup en gratuit |
 | **Prix** | Gratuit, puis à partir d'environ 9 $ par mois (Starter, 5 000 e-mails par mois) |
-| **Notre note** | 8/10 pour démarrer |
 
 
 ## Qu'est-ce que Brevo ?

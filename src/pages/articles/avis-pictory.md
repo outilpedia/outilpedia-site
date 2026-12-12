@@ -10,6 +10,7 @@ ratingCategory: MultimediaApplication
 date: 2026-11-24
 updated: 2026-12-11
 draft: false
+methode: teste
 ---
 
 **Pictory** est l'outil que nous utilisons pour monter nos vidéos YouTube sans visage. On colle un script, et l'outil fabrique une vidéo complète : scènes, images, voix off, sous-titres et musique. Après des dizaines de vidéos, voici notre avis honnête, avec ses forces et ses limites.

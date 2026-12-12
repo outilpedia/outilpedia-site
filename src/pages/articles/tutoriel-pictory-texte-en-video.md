@@ -6,6 +6,7 @@ description: "Créer une vidéo YouTube à partir d'un texte avec Pictory : scri
 category: video-et-ia
 date: 2026-12-01
 draft: false
+methode: teste
 ---
 
 Vous avez un texte, un article ou un script, et vous voulez en faire une vidéo YouTube **sans filmer et sans savoir monter** ? C'est exactement ce que fait **Pictory**. Voici la méthode que nous utilisons, étape par étape, pour passer d'un script à une vidéo prête à publier.
