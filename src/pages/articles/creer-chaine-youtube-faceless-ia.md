@@ -5,6 +5,7 @@ seoTitle: "Chaîne YouTube sans montrer son visage : 4 outils IA"
 description: "La méthode complète pour une chaîne YouTube faceless : sujets, voix off IA, montage automatique, miniatures. Outils testés, prix réels et budget."
 category: video-et-ia
 date: 2026-11-19
+updated: 2026-12-13
 draft: false
 ---
 
@@ -30,7 +31,7 @@ Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode compl
 | Écrire le script | ChatGPT, Claude… | Bon pour un premier plan, à réécrire avec vos mots | Gratuit |
 | Voix off | <a href="/go/elevenlabs/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">ElevenLabs</a> | Rien à redire : simple, et des milliers de voix | Gratuit pour tester, 6 $/mois pour un usage commercial |
 | Montage | <a href="/go/pictory/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Pictory</a> | Vraiment bien, énorme banque d'images | Essai gratuit, puis environ 25 $/mois (en annuel) |
-| Montage express | InVideo AI | Une vidéo entière à partir d'une simple consigne | 20 $/mois (offre Plus) |
+| Montage express | InVideo AI | Une vidéo entière à partir d'une simple consigne | Dès 10 $/mois en annuel |
 | Miniature | Meta AI ou Ideogram + Canva | Gratuit et suffisant | Gratuit |
 
 **Budget minimum : moins de 40 $ par mois**, et vous pouvez tout tester gratuitement avant de payer. Les prix ont été vérifiés le 19 novembre 2026 ; ils changent souvent, on tient cet article à jour.
@@ -111,7 +112,7 @@ Pictory propose un **essai gratuit** ; l'offre Starter démarre autour de **25 $
 
 ## L'alternative : InVideo AI
 
-Si vous voulez aller encore plus vite, **InVideo AI** génère une vidéo entière, voix comprise, à partir d'une simple consigne, sans script. C'est plus rapide, mais moins personnalisable que Pictory. Son offre Plus démarre à **20 $/mois**.
+Si vous voulez aller encore plus vite, **InVideo AI** génère une vidéo entière, voix comprise, à partir d'une simple consigne, sans script. C'est plus rapide, mais moins personnalisable que Pictory. Son offre Starter démarre à **10 $/mois en annuel** (20 $ au mois).
 
 Lequel choisir ? On les compare en détail ici : [InVideo AI ou Pictory : lequel choisir ?](/articles/invideo-ou-pictory/)
 

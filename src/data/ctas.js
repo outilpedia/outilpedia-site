@@ -19,6 +19,7 @@ export const ARTICLE_TOOL = {
   'avis-elevenlabs': 'elevenlabs',
   'avis-invideo-ai': 'pictory',
   'avis-pictory': 'pictory',
+  'alternatives-pictory': 'pictory',
   'code-promo-pictory': 'pictory',
   'avis-opusclip': 'opusclip',
   'faire-shorts-youtube-ia': 'opusclip',

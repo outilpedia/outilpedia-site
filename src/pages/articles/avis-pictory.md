@@ -65,7 +65,7 @@ D'après notre usage au quotidien :
 
 ## Ses défauts
 
-- **Une forte hausse de prix en novembre 2026.** L'offre Starter est passée de 19 $ à 29 $ par mois, et l'offre Professional de 39 $ à 59 $. Le paiement annuel limite la casse.
+- **Une forte hausse de prix en novembre 2026.** L'offre Starter est passée de 19 $ à 29 $ par mois, et l'offre Professional de 39 $ à 59 $. Le paiement annuel limite la casse. Si le prix vous freine, comparez avec nos [5 alternatives à Pictory](/articles/alternatives-pictory/).
 - **Les choix automatiques d'images ne sont pas toujours justes** : il faut repasser sur chaque scène pour remplacer les plans hors sujet.
 - **Les crédits d'images IA partent vite** si l'on en génère beaucoup.
 - **Pas d'application mobile** : tout se fait dans le navigateur.

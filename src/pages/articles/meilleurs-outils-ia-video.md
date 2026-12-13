@@ -25,7 +25,7 @@ Une vidéo se fabrique en cinq étapes, et chacune a son outil :
 | 1. Trouver une idée qui marche | **vidIQ** | Gratuit, puis offres payantes |
 | 2. Écrire le script | Un assistant IA (ChatGPT, Claude…) | Gratuit pour démarrer |
 | 3. Créer la voix off | **ElevenLabs** | Gratuit, puis 6 $/mois |
-| 4. Monter la vidéo | **Pictory** ou **InVideo AI** | Essai gratuit, puis environ 20 à 29 $/mois |
+| 4. Monter la vidéo | **Pictory** ou **InVideo AI** | Essai gratuit, puis environ 10 à 29 $/mois |
 | 5. Créer la miniature | Un générateur d'images IA + Canva | Gratuit pour démarrer |
 
 *Prix relevés le 24 novembre 2026.*
@@ -55,11 +55,11 @@ Pour aller plus loin : [Meilleure voix off IA en français](/articles/meilleure-
 Deux approches :
 
 - **Pictory** part de **votre script** : il le découpe en scènes, propose des images et des vidéos pour chacune, synchronise votre voix off et ajoute les sous-titres. C'est notre outil de montage au quotidien. Essai gratuit de 14 jours, puis 29 $ par mois (25 $ en annuel).
-- **InVideo AI** part d'une **simple consigne** : il écrit le script, choisit les images, ajoute la voix et monte le tout. Plus rapide, mais le résultat est plus générique si on ne le retravaille pas. Offre gratuite avec filigrane, puis environ 20 à 25 $ par mois.
+- **InVideo AI** part d'une **simple consigne** : il écrit le script, choisit les images, ajoute la voix et monte le tout. Plus rapide, mais le résultat est plus générique si on ne le retravaille pas. Offres à partir de 10 $/mois en annuel (20 $ au mois).
 
 <p><a class="btn" href="/go/pictory/meilleurs-outils-ia-video-texte" rel="sponsored nofollow" target="_blank">Essayer Pictory →</a></p>
 
-Nos avis : [Avis Pictory](/articles/avis-pictory/) (et notre [code promo Pictory](/articles/code-promo-pictory/) : -20 %), [Avis InVideo AI](/articles/avis-invideo-ai/) et le duel [InVideo AI ou Pictory](/articles/invideo-ou-pictory/).
+Nos avis : [Avis Pictory](/articles/avis-pictory/) (et notre [code promo Pictory](/articles/code-promo-pictory/) : -20 %), [Avis InVideo AI](/articles/avis-invideo-ai/) et le duel [InVideo AI ou Pictory](/articles/invideo-ou-pictory/). Vous cherchez autre chose ? Voir nos [5 alternatives à Pictory](/articles/alternatives-pictory/).
 
 ## 5. La miniature
 
