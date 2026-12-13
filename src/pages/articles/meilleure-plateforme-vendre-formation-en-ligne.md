@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Meilleure plateforme pour vendre ses formations en ligne : le comparatif 2027"
-seoTitle: "Meilleure plateforme pour vendre ses cours en ligne (2027)"
+seoTitle: "Site pour vendre ses cours en ligne : 5 plateformes 2027"
 description: "Systeme.io, LearnyBox, Podia, Teachable ou Kajabi ? Prix réels, commissions sur les ventes et pour qui : la bonne plateforme pour vendre vos cours."
 category: vendre-en-ligne
 date: 2026-11-26
-updated: 2026-12-11
+updated: 2026-12-13
 draft: false
 ---
 
@@ -37,7 +37,7 @@ Avant de regarder les noms, posez-vous 4 questions :
 | Plateforme | Offre gratuite | Premier prix payant | Commission sur vos ventes | En français | Idéal pour |
 |---|---|---|---|---|---|
 | **Systeme.io** | Oui, sans limite de durée | 17 €/mois | 0 % | Oui (outil français) | Débutants, petits budgets |
-| **LearnyBox** | Oui, limitée (1 000 € de ventes) | 39 €/mois HT | Selon l'offre | Oui (outil français) | Formateurs établis, organismes de formation |
+| **LearnyBox** | Oui, limitée (1 000 € de ventes) | 39 € HT/mois (33 € HT en annuel) | 0 % | Oui (outil français) | Formateurs établis, organismes de formation |
 | **Podia** | Non (essai gratuit) | 49 $/mois (42 $ en annuel) | 5 % sur l'offre d'entrée, 0 % au-dessus | Interface en anglais | Créateurs anglophones, produits variés |
 | **Teachable** | Non (essai de 7 jours) | 39 $/mois (29 $ en annuel) | 7,5 % sur l'offre d'entrée, 0 % au-dessus | Interface en anglais | Cours vidéo classiques, marché américain |
 | **Kajabi** | Non (essai gratuit) | 179 $/mois (143 $ en annuel) | 0 % | Interface en anglais | Business déjà rentable, gros volume |
@@ -60,7 +60,7 @@ Notre test complet : [Avis Systeme.io](/articles/avis-systeme-io/), et le pas-à
 
 LearnyBox, également française, mise sur une **académie en ligne au rendu professionnel** : espace de formation très complet, communauté, application mobile pour vos élèves, webinaires en direct et automatiques, et des outils de gestion pour les organismes de formation (facturation, suivi des apprenants).
 
-**Ses limites :** l'offre gratuite est plafonnée à 1 000 € de ventes et 20 apprenants ; pour vendre sans plafond, il faut au moins 39 € HT par mois. Beaucoup de fonctions, donc un temps d'apprentissage à prévoir.
+**Ses limites :** l'offre gratuite est plafonnée à 1 000 € de ventes et 20 apprenants ; pour vendre sans plafond, il faut au moins 39 € HT par mois (33 € HT par mois en annuel). LearnyBox ne prend aucune commission sur vos ventes ; seuls les frais du moyen de paiement s'ajoutent. Beaucoup de fonctions, donc un temps d'apprentissage à prévoir.
 
 <p><a class="btn" href="/go/learnybox/meilleure-plateforme-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">Essayer LearnyBox gratuitement →</a></p>
 
@@ -99,6 +99,23 @@ Kajabi est très complète (site, tunnels, e-mails, communauté, coaching, appli
 **Notre conseil :** ne payez pas une plateforme chère avant d'avoir vendu vos 10 premières formations. Commencez avec l'offre gratuite de Systeme.io, validez que votre sujet se vend, puis montez en gamme si besoin.
 
 <p><a class="btn" href="/go/systeme/meilleure-plateforme-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">Lancer ma formation gratuitement avec Systeme.io →</a></p>
+
+## Questions fréquentes
+
+### Quel site pour vendre ses cours en ligne gratuitement ?
+Systeme.io : son offre gratuite, sans limite de durée, permet déjà de vendre une formation avec 0 % de commission. LearnyBox a aussi une offre gratuite, mais elle s'arrête à 1 000 € de ventes.
+
+### Quelle plateforme ne prend aucune commission sur les ventes ?
+Systeme.io, LearnyBox et Kajabi ne prennent pas de commission. Podia et Teachable en prennent une sur leur offre d'entrée. Partout, les frais de Stripe ou PayPal s'ajoutent.
+
+### Faut-il un site internet pour vendre une formation ?
+Non. Systeme.io et LearnyBox fournissent la page de vente, le paiement et l'espace de formation. Vous pouvez relier votre propre nom de domaine plus tard.
+
+### Udemy ou sa propre plateforme ?
+Udemy apporte des visiteurs, mais fixe souvent vos prix et garde une grande partie de chaque vente. Une plateforme comme Systeme.io vous laisse le prix, les adresses e-mail de vos élèves et la totalité du chiffre d'affaires (hors frais de paiement).
+
+### Quel statut pour vendre une formation en ligne ?
+En France, la micro-entreprise suffit pour démarrer. Dans les autres pays, renseignez-vous auprès d'un comptable local : les règles varient.
 
 ## Pour aller plus loin
 

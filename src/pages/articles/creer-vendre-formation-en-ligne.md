@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Créer et vendre sa première formation en ligne : la méthode en 7 étapes"
-seoTitle: "Créer une formation en ligne et la vendre : guide 2027"
+seoTitle: "Créer une formation en ligne : guide en 7 étapes (2027)"
 description: "Créer une formation en ligne et vendre ses cours en ligne quand on débute : sujet, enregistrement, quel site choisir, prix et budget (moins de 50 €)."
 category: vendre-en-ligne
 date: 2026-11-21
-updated: 2026-12-09
+updated: 2026-12-13
 draft: false
 ---
 

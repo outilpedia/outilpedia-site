@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Hostinger ou Wix : lequel choisir pour créer son site en 2027 ?"
-seoTitle: "Hostinger ou Wix : lequel choisir en 2027 ? Vrais prix"
+seoTitle: "Hostinger ou Wix en 2027 : vrais prix et lequel choisir"
 description: "Hostinger ou Wix ? Prix au renouvellement, facilité, référencement, liberté : notre comparatif honnête pour choisir selon votre projet en 2027."
 category: creer-son-site
 date: 2026-12-01
-updated: 2026-12-11
+updated: 2026-12-13
 draft: false
 ---
 
@@ -34,7 +34,7 @@ draft: false
 | Prix au renouvellement | Nettement plus élevé que le prix promotionnel | Stable, sans grosse surprise |
 | Référencement Google | Excellent avec WordPress | Bon |
 
-*Tarifs publics constatés début décembre 2026 : vérifiez toujours le prix exact sur le site avant de payer. Les promotions de Black Friday de Hostinger se terminent autour du 8 décembre, après quoi les tarifs remontent.*
+*Tarifs publics constatés début décembre 2026 : vérifiez toujours le prix exact sur le site avant de payer. Les prix d'appel changent souvent selon les promotions (Black Friday, soldes) : regardez surtout le prix au renouvellement.*
 
 ## Hostinger : le choix du petit prix
 
@@ -113,6 +113,23 @@ Posez-vous une seule question : **voulez-vous louer ou posséder votre site ?** 
 <p><a class="btn" href="/formation-site-wordpress/">Découvrir le guide (29 €) →</a></p>
 <p>🎁 Ou commencez par notre <a href="https://outilpedia.gumroad.com/l/check-list-securite-wordpress" target="_blank" rel="noopener">check-list sécurité WordPress gratuite</a> (25 points, PDF).</p>
 </div>
+
+## Questions fréquentes
+
+### Wix a-t-il un plan gratuit ?
+Oui, sans limite de durée, mais avec une publicité Wix sur le site et une adresse en « wixsite.com ». Pour utiliser votre propre nom de domaine et retirer la publicité, il faut une offre payante.
+
+### Peut-on transférer un site Wix vers Hostinger ?
+Pas directement : Wix ne permet pas d'exporter un site complet vers un autre hébergeur. Il faut recréer le site (par exemple sous WordPress) et reprendre les textes et les images. C'est tout l'enjeu du choix entre louer (Wix) et posséder (WordPress).
+
+### Lequel est le moins cher sur 3 ans ?
+En général Hostinger, mais seulement si l'on regarde le prix au renouvellement et pas seulement le prix d'appel. Le détail est dans la section « Le vrai coût sur 3 ans » plus haut.
+
+### Lequel est le meilleur pour le référencement ?
+Les deux permettent d'être bien classé. WordPress (chez Hostinger ou ailleurs) offre plus de contrôle et d'extensions SEO ; Wix est plus guidé mais moins souple. Le contenu compte bien plus que l'outil.
+
+### Et si je ne veux ni l'un ni l'autre ?
+Pour vendre une formation ou un produit numérique sans technique, [Systeme.io](/articles/avis-systeme-io/) est gratuit pour démarrer. Pour un site WordPress rapide sur un serveur cloud, voyez notre [avis Cloudways](/articles/avis-cloudways/).
 
 ## À lire aussi
 

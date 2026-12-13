@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Les meilleures alternatives à OpusClip en 2027 (gratuites et payantes)"
-seoTitle: "Alternative à OpusClip : 6 outils gratuits et payants (2027)"
+seoTitle: "Alternative à OpusClip : 6 outils gratuits et payants 2027"
 description: "Vizard, Klap, Submagic, Descript, CapCut, Pictory : quelle alternative à OpusClip choisir pour faire des Shorts, selon votre budget et vos vidéos ?"
 category: video-et-ia
 date: 2026-12-06

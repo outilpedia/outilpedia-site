@@ -1,10 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Créer un tunnel de vente gratuit avec Systeme.io : le tutoriel pas à pas"
-seoTitle: "Tuto Systeme.io : créer un tunnel de vente gratuit"
+seoTitle: "Tunnel de vente gratuit avec Systeme.io : tuto 2027"
 description: "Tuto Systeme.io en français : page de capture, page de vente, paiement et e-mails automatiques. Gratuit et sans coder."
 category: vendre-en-ligne
 date: 2026-11-24
+updated: 2026-12-13
 draft: false
 methode: teste
 ---

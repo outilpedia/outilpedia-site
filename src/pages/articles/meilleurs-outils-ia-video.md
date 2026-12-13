@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Quelle IA pour créer des vidéos ? Les meilleurs outils IA en 2027 (YouTube, Shorts)"
-seoTitle: "Quelle IA pour créer des vidéos ? Meilleurs outils 2027"
+seoTitle: "Quelle IA pour créer des vidéos et le montage ? (2027)"
 description: "Quelle IA pour créer des vidéos ou faire le montage ? Script, voix off, montage automatique, idées : les meilleurs outils IA, leurs prix réels et notre méthode."
 category: video-et-ia
 date: 2026-11-24
-updated: 2026-12-11
+updated: 2026-12-13
 draft: false
 ---
 
@@ -65,6 +65,18 @@ Nos avis : [Avis Pictory](/articles/avis-pictory/) (et notre [code promo Pictory
 
 La miniature décide en grande partie si l'on clique sur votre vidéo. Un générateur d'images IA permet de créer un fond ou un visuel original, que l'on termine ensuite dans Canva avec un texte court et très lisible (deux à quatre mots maximum).
 
+## Quelle est la meilleure IA pour le montage vidéo ?
+
+Tout dépend de ce que vous avez au départ :
+
+- **Vous partez d'un texte ou d'un script** : Pictory ou InVideo AI montent la vidéo pour vous (découpage en scènes, images d'illustration, sous-titres, voix). C'est le cas le plus courant pour une chaîne sans visage. Notre préférence va à Pictory pour sa simplicité ([avis Pictory](/articles/avis-pictory/)).
+- **Vous avez déjà une vidéo longue** et voulez en tirer des Shorts : OpusClip repère les meilleurs passages, recadre en vertical et ajoute les sous-titres ([avis OpusClip](/articles/avis-opusclip/)).
+- **Vous voulez monter vous-même** avec de l'aide : un éditeur classique avec fonctions IA (sous-titres automatiques, suppression des silences) suffit, et beaucoup ont une version gratuite.
+
+## Et les IA qui créent une vidéo à partir d'une phrase (Veo, Kling, Sora) ?
+
+Ces générateurs créent des plans de quelques secondes à partir d'un texte. Ils sont impressionnants pour une illustration ou une publicité courte, mais ne remplacent pas une chaîne de production : une vidéo YouTube de 8 à 12 minutes demande un script, une voix et un montage cohérents. Ils peuvent compléter Pictory pour quelques plans originaux, pas le remplacer.
+
 ## Quelle IA choisir selon votre besoin ?
 
 | Votre besoin | L'outil qu'on recommande |
@@ -104,6 +116,20 @@ Oui, pour tester : vidIQ a une offre gratuite, ElevenLabs aussi, InVideo AI prop
 | **Produire beaucoup** | ElevenLabs Creator + Pictory Professional (annuel) + vidIQ payant | à partir d'environ 60 à 80 $ |
 
 Pour une chaîne qui publie une à deux vidéos par semaine, **une trentaine de dollars par mois** suffisent. C'est beaucoup moins qu'un monteur ou un comédien voix off.
+
+## Questions fréquentes
+
+### Quelle IA gratuite pour faire des vidéos ?
+Pour tester, l'offre gratuite d'InVideo AI (avec filigrane) ou l'essai de 14 jours de Pictory, avec la voix gratuite d'ElevenLabs. Pour une chaîne monétisée, il faudra une offre payante qui inclut la licence commerciale.
+
+### Quelle IA pour monter une vidéo YouTube ?
+Pictory si vous partez d'un script, OpusClip pour découper une vidéo longue en Shorts. Le détail est dans la section « Quelle est la meilleure IA pour le montage vidéo ? » plus haut.
+
+### Peut-on monétiser une vidéo faite avec l'IA ?
+Oui, si elle est originale et apporte une vraie valeur. YouTube refuse de monétiser le contenu répétitif ou produit en masse. Les règles sont détaillées dans [Monétisation YouTube 2027](/articles/monetisation-youtube-2027/).
+
+### Faut-il un avatar IA ?
+Non, une voix off et des images suffisent pour la plupart des chaînes sans visage. Si votre format a besoin d'un présentateur, comparez [HeyGen et Synthesia](/articles/heygen-ou-synthesia/).
 
 ## Conclusion
 
