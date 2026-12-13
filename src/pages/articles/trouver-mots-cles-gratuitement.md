@@ -1,14 +1,20 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Trouver des mots-clés gratuitement : 7 outils et la méthode pas à pas (2027)"
-seoTitle: "Trouver des mots-clés gratuitement : 7 outils (2027)"
+seoTitle: "Outils pour trouver des mots-clés : 7 gratuits (2027)"
 description: "Comment trouver des mots-clés gratuitement pour Google et YouTube : 7 outils sans abonnement, la méthode pas à pas et les mots-clés à viser quand on débute."
 category: marketing-et-seo
 date: 2026-12-05
+updated: 2026-12-13
 draft: false
 ---
 
 Avant d'écrire un article ou de tourner une vidéo, une question décide presque tout : **est-ce que quelqu'un cherche ça ?** Un mot-clé, c'est simplement ce que les gens tapent dans Google ou YouTube. Bonne nouvelle : pour un site ou une chaîne qui débute, **pas besoin d'un outil à 100 € par mois** pour les trouver. Voici les 7 outils gratuits que nous utilisons, et la méthode pour choisir les bons.
+
+<div class="note">
+<p>🔎 <strong>Besoin d'idées tout de suite ?</strong> Notre <a href="/outils/generateur-mots-cles/">générateur de mots-clés gratuit</a> vous donne des centaines d'idées en français (questions, intention d'achat, longue traîne), pour Google et YouTube, sans inscription.</p>
+</div>
+
 
 ## Le résumé : 7 outils gratuits
 

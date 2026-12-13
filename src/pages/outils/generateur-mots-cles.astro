@@ -1,0 +1,159 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const FAQ = [
+  ['Ce générateur de mots-clés est-il vraiment gratuit ?', "Oui : pas d'inscription, pas de limite, pas d'e-mail demandé. Tout fonctionne dans votre navigateur, rien n'est envoyé sur nos serveurs."],
+  ['Pourquoi n\'affiche-t-il pas le volume de recherche ?', "Les volumes viennent de bases de données payantes. Notre outil vous donne les idées ; pour vérifier qu'une idée est recherchée, cliquez sur « Google » à côté : si Google propose la même expression dans ses suggestions ou si des pages y répondent précisément, la demande existe. Pour YouTube, vidIQ affiche un volume estimé."],
+  ['Combien de mots-clés viser par article ?', "Un mot-clé principal par page, plus ses variantes proches (synonymes, questions). Deux pages qui visent le même mot-clé se font concurrence."],
+  ['Ça marche pour YouTube ?', "Oui : choisissez « YouTube » avant de lancer. L'outil ajoute des formulations typiques des recherches vidéo (tuto, explication, avant/après…)."],
+  ['Comment exporter la liste ?', "Avec le bouton « Copier tout » ou « Télécharger (CSV) » : le fichier s'ouvre dans Excel, Google Sheets ou LibreOffice."],
+];
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebApplication', name: 'Générateur de mots-clés gratuit Outilpedia', url: 'https://outilpedia.com/outils/generateur-mots-cles/', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: 'fr-FR', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } },
+    { '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  ],
+};
+---
+<Base title="Générateur de mots-clés gratuit (sans inscription)" description="Générateur de mots-clés gratuit en français, sans inscription : tapez un sujet et obtenez des centaines d'idées (questions, achat, longue traîne) pour Google et YouTube." jsonld={jsonld}>
+  <div class="wrap read">
+    <p class="breadcrumb"><a href="/">Accueil</a> › <a href="/boite-a-outils/">Boîte à outils</a> › Générateur de mots-clés</p>
+    <h1>Générateur de mots-clés gratuit</h1>
+    <p class="lead">Tapez un sujet, obtenez des centaines d'idées de mots-clés en français : questions, intentions d'achat, longue traîne. Sans inscription, directement dans votre navigateur.</p>
+
+    <form class="kwg" id="kwg" onsubmit="return false">
+      <label class="kwg-label" for="kwg-seed">Votre sujet (1 à 4 mots)</label>
+      <div class="kwg-row">
+        <input id="kwg-seed" type="text" placeholder="ex. chaîne youtube, wordpress, formation en ligne" autocomplete="off" maxlength="60" />
+        <select id="kwg-mode" aria-label="Moteur">
+          <option value="google">Google</option>
+          <option value="youtube">YouTube</option>
+        </select>
+        <button class="btn" id="kwg-go" type="submit">Générer</button>
+      </div>
+      <p class="kwg-hint">Astuce : partez d'un sujet large (« voix off ») puis relancez avec l'idée qui vous plaît (« voix off ia gratuite »).</p>
+    </form>
+
+    <div id="kwg-out" class="kwg-out" hidden>
+      <div class="kwg-bar">
+        <strong id="kwg-count"></strong>
+        <span>
+          <button type="button" class="btn btn-ghost kwg-small" id="kwg-copy">Copier tout</button>
+          <button type="button" class="btn btn-ghost kwg-small" id="kwg-csv">Télécharger (CSV)</button>
+        </span>
+      </div>
+      <div id="kwg-groups"></div>
+      <p class="kwg-note" id="kwg-yt" hidden>📈 Pour voir le volume de recherche estimé et la concurrence de ces idées sur YouTube, vidIQ (version gratuite) les affiche directement : <a href="/go/vidiq/generateur-mots-cles" rel="sponsored nofollow" target="_blank">essayer vidIQ gratuitement</a>.</p>
+    </div>
+  </div>
+
+  <div class="wrap read prose">
+    <h2>Comment utiliser le générateur en 3 étapes</h2>
+    <ol>
+      <li><strong>Tapez votre sujet</strong> en 1 à 4 mots, comme le taperait votre lecteur.</li>
+      <li><strong>Parcourez les blocs</strong> : questions (articles de type guide), intention d'achat (avis, prix, alternative : les pages qui rapportent), longue traîne (moins de concurrence).</li>
+      <li><strong>Vérifiez les meilleures idées</strong> avec le bouton « Google » : si la recherche affiche des suggestions proches ou des forums, des pages anciennes ou peu précises en première page, c'est une opportunité.</li>
+    </ol>
+
+    <h2>Comment choisir un bon mot-clé quand on débute</h2>
+    <p>Un site jeune ne peut pas se classer tout de suite sur « hébergement wordpress » ou « voix off ». Visez plutôt des expressions de <strong>3 à 6 mots</strong>, précises et proches d'une décision : « voix off ia gratuite usage commercial », « systeme io ou learnybox », « alternative à opusclip ». Elles ont moins de recherches, mais beaucoup moins de concurrence et des lecteurs plus motivés.</p>
+    <p>Ensuite, surveillez votre <a href="/articles/google-search-console-debutant/">Google Search Console</a> : les requêtes où vous êtes entre la 8e et la 30e place sont les plus rentables à travailler. Notre méthode complète est dans <a href="/articles/seo-debutant-attirer-visiteurs-google/">SEO pour débutants</a>.</p>
+
+    <h2>Notre générateur face aux outils payants</h2>
+    <table>
+      <thead><tr><th></th><th>Notre générateur</th><th>Générateurs des outils SEO (Ahrefs, Semrush…)</th><th>Google Keyword Planner</th></tr></thead>
+      <tbody>
+        <tr><td>Prix</td><td>Gratuit, sans inscription</td><td>Version gratuite limitée, puis abonnement</td><td>Gratuit avec un compte Google Ads</td></tr>
+        <tr><td>Idées en français</td><td>Oui, conçues pour le français</td><td>Oui</td><td>Oui</td></tr>
+        <tr><td>Volume de recherche</td><td>Non (vérification manuelle)</td><td>Oui</td><td>Fourchettes larges sans campagne active</td></tr>
+        <tr><td>Mode YouTube</td><td>Oui</td><td>Selon l'outil</td><td>Non</td></tr>
+      </tbody>
+    </table>
+    <p>Pour aller plus loin, voici <a href="/articles/trouver-mots-cles-gratuitement/">les outils pour trouver des mots-clés gratuitement</a>, avec leurs limites.</p>
+
+    <h2>Questions fréquentes</h2>
+    {FAQ.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
+  </div>
+
+  <style>
+    .kwg { background: #fff; border: 2px solid var(--line, #e6e1da); border-radius: 18px; padding: 18px; margin: 18px 0 8px; }
+    .kwg-label { display: block; font-weight: 700; margin-bottom: 8px; }
+    .kwg-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .kwg-row input { flex: 1 1 260px; font: inherit; padding: 12px 14px; border: 2px solid var(--line, #e6e1da); border-radius: 12px; }
+    .kwg-row select { font: inherit; padding: 10px; border: 2px solid var(--line, #e6e1da); border-radius: 12px; background: #fff; }
+    .kwg-row .btn { border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+    .kwg-hint { font-size: .9rem; color: var(--ink-soft); margin: 10px 0 0; }
+    .kwg-out { margin: 10px 0 30px; }
+    .kwg-bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+    .kwg-small { padding: 7px 14px; font-size: .9rem; border: 0; cursor: pointer; font-family: inherit; }
+    .kwg-group { background: #fff; border-radius: 14px; padding: 12px 16px; margin-bottom: 12px; border: 1px solid var(--line, #e6e1da); }
+    .kwg-group h3 { margin: 4px 0 8px; font-size: 1.05rem; }
+    .kwg-group ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 24px; }
+    .kwg-group li { break-inside: avoid; display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px dashed #eee; font-size: .95rem; }
+    .kwg-group li a { font-size: .8rem; color: var(--ink-soft); white-space: nowrap; }
+    .kwg-note { background: #fff6ee; border-radius: 12px; padding: 10px 14px; }
+    @media (max-width: 640px) { .kwg-group ul { columns: 1; } }
+  </style>
+
+  <script is:inline>
+  (function(){
+    var $=function(id){return document.getElementById(id)};
+    var G={
+      'Questions (idées de guides)':['comment {s}','comment faire {s}','comment choisir {s}','pourquoi {s}','quel {s} choisir','quelle {s} choisir','quel est le meilleur {s}','combien coûte {s}','combien de temps {s}','est-ce que {s} vaut le coup','c\'est quoi {s}','{s} c\'est quoi','{s} comment ça marche','{s} pour quoi faire','faut-il {s}','{s} ou pas'],
+      'Intention d\'achat (pages qui rapportent)':['{s} avis','avis {s}','meilleur {s}','meilleure {s}','{s} prix','prix {s}','{s} pas cher','{s} gratuit','{s} gratuit ou payant','alternative {s}','alternative à {s}','{s} comparatif','{s} code promo','{s} essai gratuit','{s} remboursement','{s} abonnement','{s} {y}'],
+      'Pour qui (longue traîne)':['{s} pour débutant','{s} pour les nuls','{s} pour petite entreprise','{s} pour freelance','{s} pour youtube','{s} pour blog','{s} pour formation en ligne','{s} pour étudiant','{s} professionnel','{s} sans compétence technique'],
+      'Pratique (tutos)':['tuto {s}','{s} tutoriel','{s} étape par étape','{s} en 10 minutes','{s} sans coder','{s} en français','{s} facile','{s} exemple','{s} modèle','{s} pdf','{s} check-list','installer {s}','configurer {s}','erreur {s}','{s} astuces'],
+      'Prépositions et variantes':['{s} en ligne','{s} sur mobile','{s} sur pc','{s} 2027','{s} france','{s} belgique','{s} québec']
+    };
+    var YT={'Formats YouTube':['{s} tuto','{s} expliqué simplement','{s} en 5 minutes','{s} pour débutant','{s} avant après','{s} erreurs à éviter','{s} astuces','{s} test','{s} review','{s} vlog','{s} shorts','comment {s} youtube','{s} 2027','{s} en français','{s} réaction']};
+    var year=new Date().getFullYear(); var Y=new Date().getMonth()>=9?year+1:year;
+    function clean(s){return s.toLowerCase().replace(/\s+/g,' ').trim()}
+    function build(seed,mode){
+      var out=[];var seen={};
+      var groups=mode==='youtube'?Object.assign({},YT,G):G;
+      Object.keys(groups).forEach(function(k){
+        var list=[];groups[k].forEach(function(t){
+          var kw=clean(t.replace('{s}',seed).replace('{y}',String(Y)));
+          if(!seen[kw]&&kw!==seed){seen[kw]=1;list.push(kw)}
+        });out.push([k,list]);
+      });
+      var az=[];'abcdefghijklmnopqrstuvwxyz'.split('').forEach(function(l){var kw=seed+' '+l+'…';az.push(kw)});
+      out.push(['De A à Z (à compléter dans la recherche Google)',az]);
+      return out;
+    }
+    var last=[];
+    function render(){
+      var seed=clean($('kwg-seed').value);if(!seed){ $('kwg-seed').focus();return }
+      var mode=$('kwg-mode').value;var groups=build(seed,mode);last=[];
+      var box=$('kwg-groups');box.innerHTML='';var n=0;
+      groups.forEach(function(g){
+        var d=document.createElement('div');d.className='kwg-group';
+        var h=document.createElement('h3');h.textContent=g[0]+' ('+g[1].length+')';d.appendChild(h);
+        var ul=document.createElement('ul');
+        g[1].forEach(function(kw){
+          n++;last.push([g[0],kw]);
+          var li=document.createElement('li');var sp=document.createElement('span');sp.textContent=kw;li.appendChild(sp);
+          var a=document.createElement('a');var q=kw.replace('…','');
+          a.href=(mode==='youtube'?'https://www.youtube.com/results?search_query=':'https://www.google.fr/search?q=')+encodeURIComponent(q);
+          a.target='_blank';a.rel='noopener nofollow';a.textContent=mode==='youtube'?'YouTube ↗':'Google ↗';li.appendChild(a);ul.appendChild(li);
+        });
+        d.appendChild(ul);box.appendChild(d);
+      });
+      $('kwg-count').textContent=n+' idées pour « '+seed+' »';
+      $('kwg-yt').hidden=false;
+      $('kwg-out').hidden=false;
+    }
+    $('kwg').addEventListener('submit',render);
+    $('kwg-copy').addEventListener('click',function(){
+      var t=last.map(function(r){return r[1]}).join('\n');
+      try{navigator.clipboard.writeText(t);this.textContent='Copié ✓'}catch(e){}
+    });
+    $('kwg-csv').addEventListener('click',function(){
+      var csv='﻿categorie;mot-cle\n'+last.map(function(r){return '"'+r[0].replace(/"/g,'""')+'";"'+r[1].replace(/"/g,'""')+'"'}).join('\n');
+      var b=new Blob([csv],{type:'text/csv;charset=utf-8'});var a=document.createElement('a');
+      a.href=URL.createObjectURL(b);a.download='mots-cles-'+clean($('kwg-seed').value).replace(/[^a-z0-9]+/g,'-')+'.csv';document.body.appendChild(a);a.click();a.remove();
+    });
+  })();
+  </script>
+</Base>
