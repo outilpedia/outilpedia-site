@@ -22,6 +22,7 @@ export const ARTICLE_TOOL = {
   'alternatives-pictory': 'pictory',
   'code-promo-pictory': 'pictory',
   'avis-opusclip': 'opusclip',
+  'opusclip-ou-submagic': 'opusclip',
   'faire-shorts-youtube-ia': 'opusclip',
   'avis-brevo': 'systeme',
   'avis-nordpass': 'nordpass',
