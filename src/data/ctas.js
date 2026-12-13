@@ -20,6 +20,7 @@ export const ARTICLE_TOOL = {
   'avis-invideo-ai': 'pictory',
   'avis-pictory': 'pictory',
   'alternatives-pictory': 'pictory',
+  'prix-pictory': 'pictory',
   'code-promo-pictory': 'pictory',
   'avis-opusclip': 'opusclip',
   'opusclip-ou-submagic': 'opusclip',

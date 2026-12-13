@@ -8,6 +8,7 @@ export const CARD_LABELS = {
   'avis-invideo-ai': ['Avis', 'InVideo AI'],
   'avis-pictory': ['Avis', 'Pictory'],
   'alternatives-pictory': ['Alternatives', 'Pictory'],
+  'prix-pictory': ['Prix', 'Pictory 2027'],
   'code-promo-pictory': ['Code promo', 'Pictory -20 %'],
   'avis-opusclip': ['Avis', 'OpusClip'],
   'opusclip-ou-submagic': ['Comparatif', 'OpusClip vs Submagic'],

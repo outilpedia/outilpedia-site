@@ -1,0 +1,98 @@
+---
+layout: ../../layouts/Article.astro
+title: "Prix de Pictory en 2027 : combien ça coûte vraiment, en euros"
+seoTitle: "Prix Pictory 2027 : combien ça coûte en euros ?"
+description: "Combien coûte Pictory ? Starter, Professional et Teams : prix au mois et à l'année, convertis en euros, ce que chaque offre contient, et comment payer 20 % moins cher."
+category: video-et-ia
+date: 2026-12-15
+draft: true
+methode: teste
+---
+
+Pictory affiche ses prix en dollars, ce qui ne facilite pas les comptes quand on paie en euros. Voici **le vrai coût de chaque offre**, converti en euros, avec ce qu'elle contient et l'astuce pour payer moins cher. Nous utilisons Pictory toutes les semaines pour nos propres vidéos, c'est donc aussi notre facture.
+
+## Les prix de Pictory en bref
+
+| Offre | Au mois | À l'année | À l'année avec le code OUTILPEDIA |
+|---|---|---|---|
+| **Essai gratuit** | 0 € pendant 14 jours | — | — |
+| **Starter** | 29 $ ≈ 27 € | 300 $ ≈ 277 € (≈ 23 €/mois) | 240 $ ≈ 222 € (≈ 18,50 €/mois) |
+| **Professional** | 59 $ ≈ 54,50 € | 420 $ ≈ 388 € (≈ 32 €/mois) | 336 $ ≈ 310 € (≈ 26 €/mois) |
+| **Teams** (3 personnes et +) | 199 $ ≈ 184 € | 1 428 $ ≈ 1 319 € (≈ 110 €/mois) | 1 142 $ ≈ 1 055 € (≈ 88 €/mois) |
+| **Enterprise** | Sur devis | Sur devis | — |
+
+*Prix publics relevés le 13 décembre 2026 sur pictory.ai, convertis au taux de la Banque de France du début décembre 2026 (1 € ≈ 1,08 $). Le montant exact en euros dépend du taux du jour et de votre banque. Selon votre pays, une TVA peut s'ajouter au moment du paiement.*
+
+<div class="note promo">
+<p>🎁 <strong>Code promo Pictory : OUTILPEDIA</strong> · <strong>-20 %</strong> sur toutes les offres payantes, mensuelles ou annuelles, dès le premier paiement et à chaque renouvellement. <a href="/articles/code-promo-pictory/">Tous les détails du code</a>.</p>
+<p><a class="btn" href="/go/pictory/prix-pictory" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
+</div>
+
+## Ce que contient chaque offre
+
+### Essai gratuit (14 jours)
+
+Il sert à tester : 3 vidéos de 5 minutes maximum, export en 720p avec le filigrane Pictory. Assez pour voir si l'outil vous convient, pas pour publier.
+
+### Starter : pour démarrer une chaîne
+
+- 30 minutes de vidéo par mois (360 minutes par an en annuel, créditées dès le paiement).
+- Export en 1080p, sans filigrane.
+- Avatars de la bibliothèque (pas d'avatar personnalisé), 1 kit de marque, 1 utilisateur.
+
+C'est l'offre qu'il faut pour une à deux vidéos longues par semaine.
+
+### Professional : pour publier beaucoup
+
+- 90 minutes de vidéo par mois (1 080 par an en annuel).
+- **Clonage de voix** et voix standard illimitées, avatars clonés et 2 avatars personnalisés.
+- 5 kits de marque, plus de musiques, résumés automatiques, 29 langues.
+
+Elle devient intéressante si vous publiez presque tous les jours ou si vous gérez plusieurs chaînes.
+
+### Teams : pour une équipe
+
+À partir de 3 utilisateurs, avec 300 minutes par mois, du travail à plusieurs sur les mêmes projets et un support prioritaire. Pour une agence ou une petite équipe de montage.
+
+## Au mois ou à l'année ?
+
+À l'année, sans hésiter, si vous êtes sûr de continuer. L'écart est important :
+
+- **Starter** : 27 € par mois en mensuel, contre environ 23 € en annuel, et environ **18,50 €** avec le code OUTILPEDIA.
+- **Professional** : 54,50 € par mois en mensuel, contre environ 32 € en annuel. L'annuel coûte presque **40 % de moins**.
+
+Commencez par l'essai gratuit de 14 jours, puis passez à l'annuel une fois convaincu. Attention : Pictory ne rembourse pas les abonnements payés, et résilier supprime vos projets. Téléchargez vos vidéos avant d'arrêter.
+
+## Pictory a-t-il augmenté ses prix ?
+
+Oui. En novembre 2026, Starter est passé de 19 $ à 29 $ par mois, et Professional de 39 $ à 59 $. Avec l'abonnement annuel et le code -20 %, Starter revient à environ 20 $ par mois, soit à peu près l'ancien prix.
+
+Si le budget reste trop serré, nous avons comparé [5 alternatives à Pictory](/articles/alternatives-pictory/), dont certaines moins chères.
+
+## Notre avis sur le rapport qualité-prix
+
+Pour une chaîne YouTube sans visage, Starter en annuel suffit dans la grande majorité des cas. Pictory part de votre script et le met en images scène par scène : c'est ce qui permet de garder la main sur ce que dit la vidéo, là où les outils qui écrivent tout à votre place donnent des vidéos qui se ressemblent. Notre [avis complet sur Pictory](/articles/avis-pictory/) et notre [tutoriel pas à pas](/articles/tutoriel-pictory-texte-en-video/) montrent ce qu'on en tire.
+
+<p><a class="btn" href="/go/pictory/prix-pictory-fin" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
+
+## Questions fréquentes
+
+### Combien coûte Pictory par mois ?
+
+29 $ par mois (environ 27 €) pour Starter en paiement mensuel, 25 $ par mois (environ 23 €) en annuel. Avec le code OUTILPEDIA, l'annuel revient à environ 18,50 € par mois.
+
+### Pictory est-il gratuit ?
+
+Il existe un essai gratuit de 14 jours, sans engagement, mais avec filigrane et en 720p. Il n'y a pas d'offre gratuite permanente.
+
+### Peut-on payer Pictory en euros ?
+
+Pictory facture en dollars. Votre banque convertit au moment du paiement, avec parfois des frais de change : vérifiez ceux de votre carte.
+
+### Quelle offre Pictory choisir pour YouTube ?
+
+Starter en annuel pour une ou deux vidéos par semaine. Professional si vous publiez presque tous les jours ou si vous voulez cloner votre voix directement dans Pictory.
+
+### Le code OUTILPEDIA marche-t-il sur l'abonnement annuel ?
+
+Oui. Il donne -20 % sur toutes les offres payantes, mensuelles ou annuelles, dès le premier paiement et à chaque renouvellement.
