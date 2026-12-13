@@ -41,6 +41,7 @@ export const ARTICLE_TOOL = {
   'trouver-mots-cles-gratuitement': 'vidiq',
   'avis-systeme-io': 'systeme',
   'avis-vidiq': 'vidiq',
+  'vidiq-ou-tubebuddy': 'vidiq',
   'creer-chaine-youtube-faceless-ia': 'pictory',
   'creer-vendre-formation-en-ligne': 'systeme',
   'hebergement-wordpress-mutualise-ou-cloud': 'cloudways',

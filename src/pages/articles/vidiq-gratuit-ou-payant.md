@@ -57,6 +57,8 @@ Max devient intéressant si vous publiez plusieurs vidéos par semaine, si vous 
 <p>💡 <strong>Bon à savoir :</strong> si votre besoin principal est de découper vos vidéos longues en Shorts, un outil spécialisé comme OpusClip peut revenir moins cher que Max. Voir notre <a href="/articles/avis-opusclip/">avis sur OpusClip</a>.</p>
 </div>
 
+Vous hésitez avec son concurrent direct ? Voir [vidIQ ou TubeBuddy](/articles/vidiq-ou-tubebuddy/).
+
 ## À quel moment payer devient rentable ?
 
 Notre règle simple : **passez à Boost quand vous publiez au moins une vidéo par semaine depuis un mois**. Avant, vous n'avez pas assez de données pour que les idées personnalisées soient utiles, et vous n'utiliserez pas les crédits.

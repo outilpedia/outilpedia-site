@@ -98,7 +98,7 @@ Oui. vidIQ fait partie des services **certifiés par YouTube** : il passe par la
 Il existe une **version gratuite sans limite de durée**, suffisante pour la recherche de mots-clés de base. Les idées quotidiennes illimitées et les analyses avancées demandent l'offre Boost. Comparatif complet : [vidIQ gratuit ou payant](/articles/vidiq-gratuit-ou-payant/).
 
 ### vidIQ ou TubeBuddy ?
-Les deux sont certifiés par YouTube. TubeBuddy est fort sur la gestion en masse des vidéos (modifier plusieurs descriptions d'un coup, tests de miniatures). vidIQ est, selon nous, **meilleur pour trouver des idées de vidéos** et analyser la concurrence, ce qui compte le plus quand on démarre.
+Les deux sont certifiés par YouTube. TubeBuddy est fort sur la gestion en masse des vidéos (modifier plusieurs descriptions d'un coup, tests de miniatures). vidIQ est, selon nous, **meilleur pour trouver des idées de vidéos** et analyser la concurrence, ce qui compte le plus quand on démarre. Le détail, prix compris, est dans notre comparatif [vidIQ ou TubeBuddy](/articles/vidiq-ou-tubebuddy/).
 
 ### vidIQ sert-il aussi pour les Shorts ?
 Oui : la recherche de sujets et le suivi des concurrents fonctionnent aussi pour les vidéos courtes. Notre méthode complète pour les Shorts : [faire des Shorts YouTube avec l'IA](/articles/faire-shorts-youtube-ia/).
