@@ -5,6 +5,7 @@ seoTitle: "Meilleures extensions WordPress 2027 : les 9 indispensables"
 description: "Les meilleures extensions WordPress gratuites en 2027 : SEO, cache, sauvegardes, sécurité, formulaires, cookies. La liste courte pour un site rapide et sûr."
 category: creer-son-site
 date: 2026-12-04
+updated: 2026-12-14
 draft: false
 ---
 
@@ -30,6 +31,11 @@ Il existe plus de 60 000 extensions WordPress. La plupart des sites n'en ont bes
 <p>🎁 <strong>Guide gratuit :</strong> la check-list sécurité WordPress en 25 points, pour un site qui ne se fait pas pirater, avec les 5 erreurs à éviter.</p>
 <p><a class="btn" href="https://outilpedia.gumroad.com/l/check-list-securite-wordpress" target="_blank" rel="noopener">Recevoir la check-list gratuite →</a></p>
 </div>
+
+<figure class="video">
+<div class="video-frame" data-yt="KJQHbuSp_6g"><a class="video-play" href="https://www.youtube.com/watch?v=KJQHbuSp_6g" title="Lire la vidéo" aria-label="Lire la vidéo : Site WordPress lent ? 5 réglages gratuits pour l'accélérer (sans coder)"><img src="https://i.ytimg.com/vi/KJQHbuSp_6g/hqdefault.jpg" alt="Site WordPress lent ? 5 réglages gratuits pour l'accélérer (sans coder)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Site WordPress lent ? 5 réglages gratuits pour l'accélérer (sans coder)</figcaption>
+</figure>
 
 ## 1. Rank Math : pour être trouvé sur Google
 

@@ -5,6 +5,7 @@ seoTitle: "Accélérer un site WordPress : 10 actions sans coder (2027)"
 description: "Site WordPress lent ? Les 10 actions qui le rendent vraiment plus rapide, par ordre d’efficacité : cache, images, PHP, thème, extensions, hébergement."
 category: creer-son-site
 date: 2026-12-05
+updated: 2026-12-14
 draft: false
 ---
 
@@ -31,6 +32,11 @@ Un site lent perd des visiteurs avant même qu'ils aient lu une ligne, et Google
 <p>🎁 <strong>Guide gratuit :</strong> la check-list sécurité WordPress en 25 points. Avant de modifier votre site, assurez-vous qu'il est sauvegardé et protégé.</p>
 <p><a class="btn" href="https://outilpedia.gumroad.com/l/check-list-securite-wordpress" target="_blank" rel="noopener">Recevoir la check-list gratuite →</a></p>
 </div>
+
+<figure class="video">
+<div class="video-frame" data-yt="KJQHbuSp_6g"><a class="video-play" href="https://www.youtube.com/watch?v=KJQHbuSp_6g" title="Lire la vidéo" aria-label="Lire la vidéo : Site WordPress lent ? 5 réglages gratuits pour l'accélérer (sans coder)"><img src="https://i.ytimg.com/vi/KJQHbuSp_6g/hqdefault.jpg" alt="Site WordPress lent ? 5 réglages gratuits pour l'accélérer (sans coder)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Site WordPress lent ? 5 réglages gratuits pour l'accélérer (sans coder)</figcaption>
+</figure>
 
 ## 1. Mesurer d'abord (5 minutes)
 
