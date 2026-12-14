@@ -83,6 +83,8 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 <figcaption>En vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?</figcaption>
 </figure>
 
+Un exemple concret, prix compris : notre comparatif [Cloudways ou o2switch](/articles/cloudways-ou-o2switch/) met face à face le mutualisé français le plus connu et un serveur cloud géré.
+
 ## Alors, lequel choisir ?
 
 - **Vous lancez votre premier site, avec un petit budget :** un mutualisé suffit largement. Notez simplement le prix de renouvellement avant de payer.

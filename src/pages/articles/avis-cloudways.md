@@ -71,6 +71,8 @@ Les prix dépendent du fournisseur et de la taille du serveur choisis. Pour un p
 
 *Prix relevés le 24 novembre 2026. Cloudways affiche ses prix en dollars et propose régulièrement des promotions : vérifiez le tarif exact sur son site.*
 
+Vous hésitez avec l'hébergeur français le plus connu ? Voir notre comparatif [Cloudways ou o2switch](/articles/cloudways-ou-o2switch/), avec le coût réel sur 2 ans.
+
 ## Cloudways ou un hébergement mutualisé ?
 
 - **Vous lancez votre premier site avec un tout petit budget :** un mutualisé suffit au début.
