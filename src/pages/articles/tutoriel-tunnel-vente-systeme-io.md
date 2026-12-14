@@ -5,7 +5,7 @@ seoTitle: "Tunnel de vente gratuit avec Systeme.io : tuto 2027"
 description: "Tuto Systeme.io en français : page de capture, page de vente, paiement et e-mails automatiques. Gratuit et sans coder."
 category: vendre-en-ligne
 date: 2026-11-24
-updated: 2026-12-13
+updated: 2026-12-14
 draft: false
 methode: teste
 ---
@@ -57,6 +57,8 @@ Dans le menu des tunnels, cliquez pour **créer un nouveau tunnel**. Systeme.io 
 
 Pour un premier tunnel, partez sur la **collecte d'e-mails** : c'est le plus simple, et c'est la base de toutes vos ventes futures. Donnez-lui un nom clair, par exemple « Guide gratuit – Chaîne YouTube ».
 
+<figure class="shot"><img src="/img/tests/systeme-io-liste-tunnels.webp" alt="Liste des tunnels de vente dans notre compte Systeme.io" width="1366" height="252" loading="lazy" decoding="async" /><figcaption>Nos deux tunnels Outilpedia dans Systeme.io (offre gratuite) : le bouton « Créer » en haut à droite lance un nouveau tunnel. Capture du 14 décembre 2026.</figcaption></figure>
+
 ## Étape 3 : la page de capture
 
 C'est la page la plus importante. Choisissez un **modèle** proposé par Systeme.io, puis ouvrez l'éditeur et personnalisez :
@@ -68,6 +70,8 @@ C'est la page la plus importante. Choisissez un **modèle** proposé par Systeme
 
 Gardez la page courte : son seul but est de récupérer l'e-mail.
 
+<figure class="shot"><img src="/img/tests/systeme-io-editeur-page-capture.webp" alt="Éditeur de page de Systeme.io ouvert sur notre page de capture" width="1366" height="599" loading="lazy" decoding="async" /><figcaption>L'éditeur de Systeme.io sur notre vraie page de capture : les éléments à glisser à gauche, la page à droite. Un titre qui promet un résultat, un texte court, puis le formulaire.</figcaption></figure>
+
 ## Étape 4 : la page de remerciement
 
 Ajoutez une deuxième étape au tunnel : la **page de remerciement**. Elle doit :
@@ -76,9 +80,13 @@ Ajoutez une deuxième étape au tunnel : la **page de remerciement**. Elle doit 
 - donner un lien direct vers le cadeau ;
 - et, idéalement, **présenter déjà votre offre payante** en quelques lignes, avec un bouton vers la page de vente.
 
+<figure class="shot"><img src="/img/tests/systeme-io-etapes-tunnel.webp" alt="Étapes d'un tunnel Systeme.io : page de capture puis page de remerciement" width="1366" height="551" loading="lazy" decoding="async" /><figcaption>Notre tunnel en deux étapes : la page de capture, puis la page de remerciement. Chaque étape a sa propre adresse, réglable dans « Paramètres ».</figcaption></figure>
+
 ## Étape 5 : l'e-mail automatique de bienvenue
 
 Allez dans les **règles d'automatisation** (ou dans les réglages de la page de capture) et créez la règle suivante : « quand un visiteur s'inscrit sur cette page, alors lui envoyer cet e-mail ». Cet e-mail livre le cadeau.
+
+<figure class="shot"><img src="/img/tests/systeme-io-regle-automatisation.webp" alt="Règle d'automatisation Systeme.io déclenchée par l'inscription sur la page" width="1366" height="282" loading="lazy" decoding="async" /><figcaption>Dans l'onglet « Règles d'automatisation » de la page de capture : le déclencheur « Inscription sur la page (optin) » abonne le contact à notre campagne d'e-mails.</figcaption></figure>
 
 Puis créez une **campagne de 3 à 5 e-mails**, envoyés sur une semaine :
 
@@ -86,6 +94,8 @@ Puis créez une **campagne de 3 à 5 e-mails**, envoyés sur une semaine :
 2. jour 2 : un conseil utile, lié au cadeau ;
 3. jour 4 : une erreur fréquente à éviter, et comment votre offre la résout ;
 4. jour 6 : la présentation de votre offre payante, avec le lien vers la page de vente.
+
+<figure class="shot"><img src="/img/tests/systeme-io-campagne-emails.webp" alt="Campagne d'e-mails automatiques dans Systeme.io avec les délais entre chaque e-mail" width="1366" height="551" loading="lazy" decoding="async" /><figcaption>Notre vraie campagne : un e-mail de bienvenue, 5 leçons envoyées à un jour d'intervalle, puis 2 e-mails de présentation. Les chiffres sont ceux de nos tests, la campagne vient d'être lancée.</figcaption></figure>
 
 Ajoutez une règle pour **inscrire automatiquement** chaque nouveau contact à cette campagne.
 
