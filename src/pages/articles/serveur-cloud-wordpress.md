@@ -51,7 +51,7 @@ Le petit serveur DigitalOcean démarre autour de 11 à 14 $ par mois. Vous payez
 
 - un vrai serveur réservé à vos sites, donc nettement plus rapide qu'un mutualisé ;
 - aucune compétence technique nécessaire ;
-- un essai gratuit de 3 jours, sans carte bancaire ;
+- un essai gratuit de 5 jours, sans carte bancaire ;
 - facturation au mois : vous arrêtez quand vous voulez.
 
 **Ses points faibles :**

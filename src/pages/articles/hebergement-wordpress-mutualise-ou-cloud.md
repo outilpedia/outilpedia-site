@@ -68,7 +68,7 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 - autant de sites WordPress que vous voulez sur le même serveur ;
 - pas de contrat annuel, pas de hausse au renouvellement ;
 - une facturation à l'heure : un serveur supprimé arrête immédiatement d'être facturé ;
-- un essai gratuit de 3 jours, sans carte bancaire.
+- un essai gratuit de 5 jours, sans carte bancaire.
 
 **Ses points faibles :**
 

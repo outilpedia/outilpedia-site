@@ -97,7 +97,7 @@ Les deux peuvent se classer sur Google. Mais pour un **blog**, un **site d'affil
 
 ## Une troisième voie : le cloud géré
 
-Si votre site grossit, l'hébergement mutualisé d'entrée de gamme finit par ralentir. Un **serveur cloud géré** comme **Cloudways** (environ 11 à 14 $ par mois, sans engagement) offre un site nettement plus rapide, avec sécurité, sauvegardes et cache gérés pour vous. Un essai de 3 jours sans carte bancaire permet de tester.
+Si votre site grossit, l'hébergement mutualisé d'entrée de gamme finit par ralentir. Un **serveur cloud géré** comme **Cloudways** (à partir de 14 $ par mois, sans engagement) offre un site nettement plus rapide, avec sécurité, sauvegardes et cache gérés pour vous. Un essai de 5 jours sans carte bancaire permet de tester.
 
 <p><a class="btn" href="/go/cloudways/hostinger-ou-wix-texte" rel="sponsored nofollow" target="_blank">Essayer Cloudways gratuitement →</a></p>
 

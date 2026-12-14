@@ -72,7 +72,7 @@ Notre comparatif détaillé : [Systeme.io ou LearnyBox ?](/articles/systeme-io-o
 
 Avec **WordPress**, un hébergement performant et quelques extensions (constructeur de pages, boutique, e-mails), on peut reproduire un tunnel de vente complet. C'est la solution la plus flexible, mais aussi la plus technique : il faut assembler et maintenir plusieurs outils.
 
-Côté hébergement, un serveur cloud géré comme **Cloudways** coûte environ 11 à 14 $ par mois et propose un essai de 3 jours sans carte bancaire.
+Côté hébergement, un serveur cloud géré comme **Cloudways** coûte à partir de 14 $ par mois et propose un essai de 5 jours sans carte bancaire.
 
 <p><a class="btn" href="/go/cloudways/alternatives-clickfunnels-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement →</a></p>
 
