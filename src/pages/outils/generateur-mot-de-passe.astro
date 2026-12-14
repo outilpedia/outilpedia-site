@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 const FAQ = [
   ['Ce générateur de mot de passe est-il sûr ?', "Oui. Les mots de passe sont créés dans votre navigateur avec le générateur aléatoire cryptographique de celui-ci (crypto.getRandomValues). Rien n'est envoyé ni enregistré sur nos serveurs : vous pouvez même couper Internet après le chargement de la page."],
   ['Quelle longueur choisir pour un mot de passe solide ?', "Au moins 14 caractères pour un compte ordinaire, 16 à 20 pour vos comptes importants (e-mail, banque, gestionnaire de mots de passe). La longueur compte plus que la complexité : chaque caractère ajouté multiplie le nombre de combinaisons."],
-  ['Phrase de passe ou mot de passe aléatoire ?', "Les deux sont solides s'ils sont assez longs. Un mot de passe aléatoire est idéal quand un gestionnaire le retient pour vous. Une phrase de passe de 5 ou 6 mots est plus facile à taper et à retenir : c'est le bon choix pour le mot de passe principal de votre gestionnaire."],
+  ['Phrase de passe ou mot de passe aléatoire ?', "Les deux sont solides s'ils sont assez longs. Un mot de passe aléatoire est idéal quand un gestionnaire le retient pour vous. Une phrase de passe de 7 mots ou plus est plus facile à taper et à retenir : c'est le bon choix pour le mot de passe principal de votre gestionnaire."],
   ['Faut-il un mot de passe différent pour chaque site ?', "Oui, c'est la règle la plus importante. Quand un site se fait pirater, les pirates essaient le même e-mail et le même mot de passe partout ailleurs. Un mot de passe unique par site bloque ce type d'attaque."],
   ['Comment retenir des dizaines de mots de passe différents ?', "On ne les retient pas : on les confie à un gestionnaire de mots de passe (Bitwarden, NordPass…), qui les remplit à votre place. Vous ne retenez plus qu'un seul mot de passe principal, long et unique."],
 ];
@@ -49,8 +49,8 @@ const jsonld = {
       </div>
 
       <div id="pwg-phrase" hidden>
-        <label class="pwg-label" for="pwg-words">Nombre de mots : <strong id="pwg-words-v">5</strong></label>
-        <input id="pwg-words" type="range" min="3" max="8" value="5" />
+        <label class="pwg-label" for="pwg-words">Nombre de mots : <strong id="pwg-words-v">7</strong></label>
+        <input id="pwg-words" type="range" min="4" max="12" value="7" />
         <div class="pwg-opts">
           <label>Séparateur
             <select id="pwg-sep">
@@ -84,19 +84,19 @@ const jsonld = {
     <table>
       <thead><tr><th></th><th>Mot de passe aléatoire</th><th>Phrase de passe</th></tr></thead>
       <tbody>
-        <tr><td>Exemple</td><td>k7#Qm!2vRz9@Lp4w</td><td>Cerise-Nuage-Tambour-Valise-Plume7</td></tr>
-        <tr><td>Solidité</td><td>Très forte dès 16 caractères</td><td>Très forte dès 5 mots</td></tr>
+        <tr><td>Exemple</td><td>k7#Qm!2vRz9@Lp4w</td><td>Cerise-Nuage-Tambour-Valise-Plume-Galet-Lune7</td></tr>
+        <tr><td>Solidité</td><td>Très forte dès 16 caractères</td><td>Forte dès 7 mots, très forte dès 10</td></tr>
         <tr><td>Facile à retenir</td><td>Non</td><td>Oui</td></tr>
         <tr><td>Idéal pour</td><td>Les comptes enregistrés dans un gestionnaire</td><td>Le mot de passe principal, l'ordinateur, le téléphone</td></tr>
       </tbody>
     </table>
 
     <h2>Comment fonctionne ce générateur</h2>
-    <p>Le mot de passe est tiré au hasard dans votre navigateur avec <code>crypto.getRandomValues</code>, le générateur aléatoire prévu pour la sécurité, et non avec un hasard « simple » prévisible. L'indicateur de solidité calcule l'entropie, c'est-à-dire le nombre de combinaisons qu'un pirate devrait tester : au-delà de 80 bits, un mot de passe est hors de portée des attaques connues. Les phrases de passe utilisent une liste de près de 300 mots français simples.</p>
+    <p>Le mot de passe est tiré au hasard dans votre navigateur avec <code>crypto.getRandomValues</code>, le générateur aléatoire prévu pour la sécurité, et non avec un hasard « simple » prévisible. L'indicateur de solidité calcule l'entropie, c'est-à-dire le nombre de combinaisons qu'un pirate devrait tester : au-delà de 80 bits, un mot de passe est hors de portée des attaques connues. Les phrases de passe utilisent une liste de près de 300 mots français simples : chaque mot ajoute environ 8 bits, d'où les 7 mots conseillés au minimum.</p>
     <p>Rien n'est envoyé sur Internet. Vous pouvez le vérifier en coupant votre connexion après le chargement de la page : le générateur continue de fonctionner.</p>
 
     <h2>Et ensuite ? Retenir tous ces mots de passe</h2>
-    <p>Personne ne retient 50 mots de passe différents de 16 caractères. La solution, c'est un <strong>gestionnaire de mots de passe</strong> : il génère, enregistre et remplit vos mots de passe sur l'ordinateur et le téléphone. Vous n'avez plus qu'un mot de passe principal à retenir (une phrase de passe de 5 ou 6 mots, créée ci-dessus, est parfaite).</p>
+    <p>Personne ne retient 50 mots de passe différents de 16 caractères. La solution, c'est un <strong>gestionnaire de mots de passe</strong> : il génère, enregistre et remplit vos mots de passe sur l'ordinateur et le téléphone. Vous n'avez plus qu'un mot de passe principal à retenir (une phrase de passe de 7 mots ou plus, créée ci-dessus, est parfaite).</p>
     <p>Pour choisir, voir notre <a href="/articles/avis-nordpass/">avis sur NordPass</a> et notre comparatif <a href="/articles/nordvpn-ou-nordpass/">NordVPN ou NordPass : lequel prendre en premier ?</a>.</p>
 
     <h2>Questions fréquentes</h2>
@@ -150,7 +150,7 @@ const jsonld = {
       var r = mode === 'random' ? genRandom() : genPhrase();
       $('pwg-value').value = r.v;
       var b = Math.round(r.bits), pct = Math.min(100, b / 1.2), lab, col;
-      if (b < 50) { lab = 'Faible'; col = '#d9534f'; } else if (b < 70) { lab = 'Moyen'; col = '#f0ad4e'; } else if (b < 90) { lab = 'Fort'; col = '#5cb85c'; } else { lab = 'Très fort'; col = '#2e7d32'; }
+      if (b < 45) { lab = 'Faible'; col = '#d9534f'; } else if (b < 60) { lab = 'Moyen'; col = '#f0ad4e'; } else if (b < 80) { lab = 'Fort'; col = '#5cb85c'; } else { lab = 'Très fort'; col = '#2e7d32'; }
       $('pwg-bar').style.width = pct + '%'; $('pwg-bar').style.background = col;
       $('pwg-strength').textContent = 'Solidité : ' + lab + ' (environ ' + b + ' bits d’entropie)';
     }
