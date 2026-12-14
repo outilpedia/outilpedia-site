@@ -78,7 +78,7 @@ La méthode complète pour enchaîner tout ça est dans notre guide [faire des S
 Oui : Vizard a une offre gratuite pour tester le découpage automatique, et CapCut permet de faire ses Shorts gratuitement à la main. OpusClip garde aussi une offre gratuite de 60 crédits par mois, avec filigrane.
 
 ### Quelle est la différence entre OpusClip et Submagic ?
-OpusClip trouve les bons passages dans une vidéo longue et les découpe ; Submagic sert surtout à habiller un clip avec des sous-titres animés et des effets.
+OpusClip trouve les bons passages dans une vidéo longue et les découpe ; Submagic sert surtout à habiller un clip avec des sous-titres animés et des effets. Le détail, prix compris, est dans notre comparatif [OpusClip ou Submagic](/articles/opusclip-ou-submagic/).
 
 ## Conclusion
 

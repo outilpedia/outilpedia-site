@@ -5,7 +5,7 @@ seoTitle: "OpusClip ou Submagic : lequel choisir en 2027 ?"
 description: "OpusClip ou Submagic ? L'un découpe vos vidéos longues en Shorts, l'autre soigne les sous-titres. Prix réels, limites et verdict selon votre façon de travailler."
 category: video-et-ia
 date: 2026-12-14
-draft: true
+draft: false
 methode: documente
 ---
 

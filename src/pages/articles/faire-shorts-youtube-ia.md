@@ -97,6 +97,7 @@ Pour faire des Shorts avec l'IA sans montrer son visage, partez de ce que vous a
 
 - [OpusClip gratuit : quelles limites ?](/articles/opusclip-gratuit-limites/)
 - [Les meilleures alternatives à OpusClip](/articles/alternatives-opusclip/)
+- [OpusClip ou Submagic : lequel choisir ?](/articles/opusclip-ou-submagic/)
 - [Avis OpusClip : transformer une vidéo longue en Shorts](/articles/avis-opusclip/)
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [Monétisation YouTube 2027 : les nouvelles conditions](/articles/monetisation-youtube-2027/)
