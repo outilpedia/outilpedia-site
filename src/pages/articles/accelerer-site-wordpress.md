@@ -122,7 +122,7 @@ C'est typique des **hébergements mutualisés très bon marché** : des centaine
 
 La solution est de passer à un **hébergement cloud géré**, comme **Cloudways** : un serveur dont les ressources sont réservées à vos sites, avec le cache, les sauvegardes automatiques, le certificat SSL et un site de test inclus, sans avoir à gérer le serveur vous-même. Et la migration de votre site existant est gratuite. Nous l'expliquons en détail dans notre [avis sur Cloudways](/articles/avis-cloudways/) et dans notre comparatif [hébergement mutualisé ou cloud](/articles/hebergement-wordpress-mutualise-ou-cloud/).
 
-<p><a class="btn" href="/go/cloudways/accelerer-site-wordpress-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours, sans carte) →</a></p>
+<p><a class="btn" href="/go/cloudways/accelerer-site-wordpress-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (5 jours, sans carte) →</a></p>
 
 ## Les erreurs qui ralentissent au lieu d'accélérer
 
@@ -149,7 +149,7 @@ Les téléphones ont des processeurs moins puissants et des connexions plus vari
 
 Dans l'ordre : **mesurez**, activez **le cache de votre hébergeur**, passez vos **images en WebP**, mettez **PHP à jour**, puis faites le tri dans **le thème et les extensions**. Ces cinq étapes, gratuites, règlent la majorité des sites lents.
 
-Si le temps de réponse du serveur reste élevé après tout ça, inutile de chercher plus loin : c'est l'hébergement. Un cloud géré comme **Cloudways** se teste gratuitement pendant 3 jours, sans carte bancaire, le temps de comparer la vitesse de votre site avant et après.
+Si le temps de réponse du serveur reste élevé après tout ça, inutile de chercher plus loin : c'est l'hébergement. Un cloud géré comme **Cloudways** se teste gratuitement pendant 5 jours, sans carte bancaire, le temps de comparer la vitesse de votre site avant et après.
 
 <p class="small">Informations vérifiées en décembre 2026 (recommandations officielles de WordPress.org, seuils des Core Web Vitals publiés par Google, pages des extensions) ; les outils et les prix peuvent évoluer. Certains liens de cette page sont des liens partenaires : si vous vous abonnez, nous touchons une commission, sans surcoût pour vous. <a href="/mention-affiliation/">En savoir plus</a>.</p>
 

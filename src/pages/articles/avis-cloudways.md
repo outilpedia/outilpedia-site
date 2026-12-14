@@ -27,9 +27,9 @@ Précision sur notre méthode : cet avis s'appuie sur l'offre officielle de Clou
 | **Le gros plus** | La puissance d'un serveur cloud dédié, sans avoir à le gérer soi-même |
 | **Le principal défaut** | Pas de nom de domaine ni d'e-mails inclus, et plus cher qu'un mutualisé pour un tout petit site |
 | **Prix** | À partir d'environ 11 à 14 $ par mois, facturé à l'usage, sans engagement |
-| **Essai** | 3 jours gratuits, sans carte bancaire |
+| **Essai** | 5 jours gratuits, sans carte bancaire |
 
-<p><a class="btn" href="/go/cloudways/avis-cloudways-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement pendant 3 jours →</a></p>
+<p><a class="btn" href="/go/cloudways/avis-cloudways-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement pendant 5 jours →</a></p>
 
 ## Comment fonctionne Cloudways ?
 

@@ -24,6 +24,6 @@ export const GOALS = [
 export const PICKS = [
   { name: 'Systeme.io', emoji: '💰', badge: 'Offre gratuite', text: 'Tunnels de vente, formations et e-mails au même endroit. Le plus simple pour vendre en ligne.', cta: 'Créer mon compte gratuit', href: '/go/systeme/accueil-coups-de-coeur', review: '/articles/avis-systeme-io/' },
   { name: 'ElevenLabs', emoji: '🎙️', badge: 'Essai gratuit', text: 'Des voix off IA naturelles en français, pour vos vidéos sans montrer votre visage.', cta: 'Essayer ElevenLabs', href: '/go/elevenlabs/accueil-coups-de-coeur', review: '/articles/avis-elevenlabs/' },
-  { name: 'Cloudways', emoji: '⚡', badge: '3 jours offerts', text: 'Un site WordPress ultra rapide, sans gérer de serveur. Sans carte bancaire pour l’essai.', cta: 'Tester gratuitement', href: '/go/cloudways/accueil-coups-de-coeur', review: '/articles/avis-cloudways/' },
+  { name: 'Cloudways', emoji: '⚡', badge: '5 jours offerts', text: 'Un site WordPress ultra rapide, sans gérer de serveur. Sans carte bancaire pour l’essai.', cta: 'Tester gratuitement', href: '/go/cloudways/accueil-coups-de-coeur', review: '/articles/avis-cloudways/' },
   { name: 'Pictory', emoji: '🎬', badge: 'Essai gratuit', text: 'Transformez un simple texte en vidéo YouTube en quelques minutes grâce à l’IA. Code OUTILPEDIA : -20 % sur l’abonnement.', cta: 'Essayer Pictory', href: '/go/pictory/accueil-coups-de-coeur', review: '/articles/avis-pictory/' },
 ];

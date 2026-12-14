@@ -1,10 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Hébergement WordPress : mutualisé ou cloud géré, lequel choisir ?"
-seoTitle: "Hébergement WordPress : mutualisé ou cloud, que choisir ?"
+seoTitle: "Hébergement mutualisé ou cloud pour WordPress : que choisir ?"
 description: "Hébergement mutualisé (Hostinger) ou cloud géré (Cloudways) pour un site WordPress : différences, prix réels, avantages et pour qui."
 category: creer-son-site
 date: 2026-11-22
+updated: 2026-12-14
 draft: false
 ---
 
@@ -36,7 +37,7 @@ Vous voulez lancer un site **WordPress** (blog, site d'affiliation, boutique Woo
 | Nombre de sites | Limité selon l'offre | Illimité sur votre serveur |
 | Montée en puissance | Changer d'offre | Augmenter la taille du serveur en quelques clics |
 | Domaine et e-mails | Souvent inclus | Domaine à acheter à part, e-mails en option |
-| Essai | Garantie satisfait ou remboursé 30 jours | Essai gratuit de 3 jours, sans carte bancaire |
+| Essai | Garantie satisfait ou remboursé 30 jours | Essai gratuit de 5 jours, sans carte bancaire |
 | Idéal pour | Premier site, petit budget | Site qui grandit, plusieurs sites, boutique |
 
 *Prix relevés le 22 novembre 2026. Les hébergeurs font très souvent des promotions : vérifiez le prix exact avant de commander.*
@@ -76,7 +77,7 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 - le nom de domaine et les boîtes e-mail sont à prévoir à part ;
 - une interface plus technique au premier abord.
 
-<p><a class="btn" href="/go/cloudways/hebergement-wordpress-mutualise-ou-cloud-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (3 jours) →</a></p>
+<p><a class="btn" href="/go/cloudways/hebergement-wordpress-mutualise-ou-cloud-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (5 jours) →</a></p>
 
 <figure class="video">
 <div class="video-frame" data-yt="GgcBs5GLMps"><a class="video-play" href="https://www.youtube.com/watch?v=GgcBs5GLMps" title="Lire la vidéo" aria-label="Lire la vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?"><img src="https://i.ytimg.com/vi/GgcBs5GLMps/hqdefault.jpg" alt="Wix ou WordPress : lequel choisir pour créer son site en 2026 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -115,4 +116,4 @@ Un exemple concret, prix compris : notre comparatif [Cloudways ou o2switch](/art
 - [Quel est le meilleur créateur de site internet ?](/articles/meilleur-createur-site-internet/)
 - [Shopify ou Wix pour une boutique en ligne ?](/articles/shopify-ou-wix-boutique-en-ligne/)
 - [SEO pour débutant : attirer des visiteurs depuis Google](/articles/seo-debutant-attirer-visiteurs-google/)
-- [Serveur cloud pour WordPress : lequel choisir ?](/articles/serveur-cloud-wordpress/)
+- [Serveur cloud pour WordPress : dédié, VPS ou géré ? (le guide technique)](/articles/serveur-cloud-wordpress/)
