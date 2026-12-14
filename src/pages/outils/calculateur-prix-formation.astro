@@ -1,0 +1,135 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const FAQ = [
+  ['Combien vendre sa formation en ligne ?', "La plupart des formations francophones pour débutants se vendent entre 27 et 197 €. Le bon prix dépend du résultat promis, pas du nombre d'heures de vidéo : une formation qui fait gagner du temps ou de l'argent à un professionnel peut se vendre plus cher qu'un cours de loisir plus long. Testez un prix, mesurez vos ventes, ajustez."],
+  ['Combien de ventes faut-il pour être rentable ?', "Le calculateur l'affiche : c'est le nombre de ventes qui couvre l'abonnement de la plateforme et vos dépenses fixes (publicité, outils). Avec une plateforme gratuite comme Systeme.io, la première vente est déjà rentable, puisqu'il n'y a aucun coût fixe à couvrir."],
+  ['Quels frais sont prélevés sur une vente ?', "Deux sortes de frais : ceux du moyen de paiement (Stripe ou PayPal, en général 1,5 à 3 % plus une petite somme fixe par vente) et la commission de la plateforme, si elle en prend une (0 % chez Systeme.io et LearnyBox, 5 à 7,5 % sur les offres d'entrée de Podia et Teachable)."],
+  ['Faut-il compter la TVA ?', "Si vous êtes assujetti à la TVA, une partie du prix payé par le client revient à l'État. Cochez « Mes prix sont TTC, je reverse la TVA » et indiquez le taux : le calculateur retire la TVA avant de calculer votre bénéfice. En France, une micro-entreprise en franchise de TVA n'est pas concernée tant qu'elle reste sous les seuils."],
+  ['Mes données sont-elles enregistrées ?', "Non. Le calcul se fait dans votre navigateur ; rien n'est envoyé ni enregistré sur nos serveurs."],
+];
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebApplication', name: 'Calculateur de prix et de rentabilité d\'une formation en ligne', url: 'https://outilpedia.com/outils/calculateur-prix-formation/', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: 'fr-FR', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' } },
+    { '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  ],
+};
+---
+<Base title="Calculateur de rentabilité d'une formation en ligne (gratuit)" description="Calculez ce que vous rapporte vraiment votre formation en ligne : prix, frais de paiement, commission de la plateforme, TVA et nombre de ventes pour être rentable. Gratuit, sans inscription." jsonld={jsonld}>
+  <div class="wrap read">
+    <p class="breadcrumb"><a href="/">Accueil</a> › <a href="/boite-a-outils/">Boîte à outils</a> › Calculateur de rentabilité d'une formation</p>
+    <h1>Calculateur de rentabilité d'une formation en ligne</h1>
+    <p class="lead">Combien vous rapporte vraiment chaque vente, une fois les frais retirés ? Et combien de ventes faut-il pour couvrir vos coûts ? Entrez vos chiffres, le calcul se met à jour tout seul.</p>
+
+    <form class="pfc" id="pfc" onsubmit="return false">
+      <div class="pfc-grid">
+        <label>Prix de vente (€)<input id="f-price" type="number" min="1" step="1" value="97" /></label>
+        <label>Ventes par mois<input id="f-sales" type="number" min="0" step="1" value="10" /></label>
+        <label class="pfc-wide">Plateforme
+          <select id="f-plat">
+            <option value="0|0|">Systeme.io gratuit (0 €/mois, 0 % de commission)</option>
+            <option value="17|0|">Systeme.io Startup (17 €/mois, 0 %)</option>
+            <option value="39|0|ht">LearnyBox (39 € HT/mois, 0 %)</option>
+            <option value="45|5|usd">Podia Mover (49 $/mois ≈ 45 €, 5 % de commission)</option>
+            <option value="36|7.5|usd">Teachable Starter (39 $/mois ≈ 36 €, 7,5 %)</option>
+            <option value="custom">Autre (je saisis moi-même)</option>
+          </select>
+        </label>
+        <label id="c-fee" hidden>Abonnement (€/mois)<input id="f-fee" type="number" min="0" step="1" value="0" /></label>
+        <label id="c-com" hidden>Commission (%)<input id="f-com" type="number" min="0" max="50" step="0.5" value="0" /></label>
+        <label>Frais de paiement (%)<input id="f-pay" type="number" min="0" max="10" step="0.1" value="1.5" /></label>
+        <label>+ par vente (€)<input id="f-payfix" type="number" min="0" max="5" step="0.05" value="0.25" /></label>
+        <label class="pfc-wide">Autres dépenses fixes par mois (€) <small>publicité, outils, voix off…</small><input id="f-other" type="number" min="0" step="1" value="0" /></label>
+        <label class="pfc-check pfc-wide"><input type="checkbox" id="f-vat" /> Mes prix sont TTC, je reverse la TVA au taux de <input id="f-vatrate" type="number" min="0" max="30" step="0.5" value="20" class="pfc-mini" /> %</label>
+      </div>
+    </form>
+
+    <div class="pfc-out" id="pfc-out">
+      <div class="pfc-card"><span>Ce qui vous reste par vente</span><strong id="o-unit">–</strong></div>
+      <div class="pfc-card"><span>Chiffre d'affaires par mois</span><strong id="o-ca">–</strong></div>
+      <div class="pfc-card pfc-main"><span>Bénéfice par mois</span><strong id="o-profit">–</strong></div>
+      <div class="pfc-card"><span>Ventes pour être rentable</span><strong id="o-be">–</strong></div>
+    </div>
+    <p class="pfc-detail" id="o-detail"></p>
+    <p class="pfc-detail" id="o-year"></p>
+
+    <div class="pfc-note">
+      <p>💡 <strong>Pas encore de plateforme ?</strong> Systeme.io permet de vendre une formation gratuitement, sans limite de durée et sans commission sur vos ventes : <a href="/go/systeme/calculateur-prix-formation" rel="sponsored nofollow" target="_blank">créer un compte Systeme.io gratuit</a>. Notre <a href="/articles/meilleure-plateforme-vendre-formation-en-ligne/">comparatif des plateformes</a> compare les 5 principales.</p>
+    </div>
+  </div>
+
+  <div class="wrap read prose">
+    <h2>Comment lire le résultat</h2>
+    <ul>
+      <li><strong>Ce qui vous reste par vente</strong> : le prix, moins la TVA éventuelle, les frais de paiement et la commission de la plateforme.</li>
+      <li><strong>Bénéfice par mois</strong> : ce qui reste après avoir aussi payé l'abonnement de la plateforme et vos autres dépenses fixes. Les impôts et cotisations sociales ne sont pas comptés : ils dépendent de votre statut.</li>
+      <li><strong>Ventes pour être rentable</strong> : le nombre de ventes par mois qui couvre vos coûts fixes. En dessous, vous perdez de l'argent ; au-dessus, chaque vente est du bénéfice.</li>
+    </ul>
+
+    <h2>Comment fixer le prix de sa formation</h2>
+    <p>Partez du résultat que la formation apporte, pas du temps passé à la créer. Trois repères simples :</p>
+    <ol>
+      <li><strong>Mini-formation ou guide (moins de 2 heures)</strong> : 19 à 49 €. Parfait pour démarrer et constituer une liste de clients.</li>
+      <li><strong>Formation complète qui mène à un résultat concret</strong> : 97 à 297 €.</li>
+      <li><strong>Accompagnement ou formation professionnelle</strong> : 300 € et plus, souvent payable en plusieurs fois.</li>
+    </ol>
+    <p>Comparez ensuite avec les formations concurrentes sur le même sujet, et testez : un prix trop bas fait parfois moins vendre qu'un prix juste, parce qu'il inspire moins confiance.</p>
+
+    <h2>Le piège des petites plateformes « gratuites » à commission</h2>
+    <p>Une plateforme sans abonnement mais avec 7,5 % de commission paraît moins chère au début. Mais à 20 ventes de 97 € par mois, ces 7,5 % coûtent environ 145 € par mois, bien plus qu'un abonnement fixe. Jouez avec le calculateur en changeant de plateforme pour voir à partir de combien de ventes l'une devient plus rentable que l'autre.</p>
+    <p>Pour aller plus loin : <a href="/articles/creer-vendre-formation-en-ligne/">créer et vendre une formation en ligne en 7 étapes</a> et notre <a href="/articles/tutoriel-tunnel-vente-systeme-io/">tutoriel de tunnel de vente gratuit avec Systeme.io</a>.</p>
+
+    <h2>Questions fréquentes</h2>
+    {FAQ.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
+    <p><small>Tarifs des plateformes relevés en décembre 2026 (dollars convertis à environ 1 € = 1,08 $). Vérifiez le prix affiché sur le site de chaque plateforme avant de vous abonner.</small></p>
+  </div>
+
+  <style>
+    .pfc { background: #fff; border: 2px solid var(--line, #e6e1da); border-radius: 18px; padding: 18px; margin: 18px 0 14px; }
+    .pfc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px 16px; }
+    .pfc-grid label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: .95rem; }
+    .pfc-grid small { font-weight: 400; color: var(--ink-soft); }
+    .pfc-grid input, .pfc-grid select { font: inherit; font-weight: 400; padding: 10px 12px; border: 2px solid var(--line, #e6e1da); border-radius: 12px; background: #fff; }
+    .pfc-wide { grid-column: 1 / -1; }
+    .pfc-check { flex-direction: row !important; align-items: center; flex-wrap: wrap; font-weight: 400 !important; }
+    .pfc-mini { width: 80px; padding: 6px 8px !important; }
+    .pfc-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+    .pfc-card { background: #fff; border: 1px solid var(--line, #e6e1da); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+    .pfc-card span { font-size: .85rem; color: var(--ink-soft); }
+    .pfc-card strong { font-size: 1.35rem; }
+    .pfc-main { background: var(--ink, #1d2130); color: #fff; }
+    .pfc-main span { color: #ddd; }
+    .pfc-detail { font-size: .92rem; color: var(--ink-soft); margin: 10px 0 0; }
+    .pfc-note { background: #fff6ee; border-radius: 12px; padding: 4px 16px; margin: 18px 0 28px; }
+  </style>
+
+  <script is:inline>
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    var eur = function (v) { return v.toLocaleString('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: v < 100 && v % 1 ? 2 : 0 }); };
+    var num = function (id) { var v = parseFloat(String($(id).value).replace(',', '.')); return isNaN(v) ? 0 : v; };
+    function calc() {
+      var plat = $('f-plat').value, fee, com, ht = false;
+      $('c-fee').hidden = $('c-com').hidden = plat !== 'custom';
+      if (plat === 'custom') { fee = num('f-fee'); com = num('f-com'); }
+      else { var p = plat.split('|'); fee = +p[0]; com = +p[1]; ht = p[2] === 'ht'; }
+      if (ht) fee = fee * 1.2;
+      var price = num('f-price'), sales = num('f-sales'), other = num('f-other');
+      var vat = $('f-vat').checked ? price - price / (1 + num('f-vatrate') / 100) : 0;
+      var payFees = price * num('f-pay') / 100 + num('f-payfix');
+      var platCom = price * com / 100;
+      var unit = price - vat - payFees - platCom;
+      var fixed = fee + other, ca = price * sales, profit = unit * sales - fixed;
+      $('o-unit').textContent = eur(unit);
+      $('o-ca').textContent = eur(ca);
+      $('o-profit').textContent = eur(profit);
+      $('o-be').textContent = fixed <= 0 ? 'Dès la 1re' : (unit > 0 ? Math.ceil(fixed / unit) + ' / mois' : 'Impossible');
+      $('o-detail').textContent = 'Sur une vente à ' + eur(price) + ' : ' + (vat ? 'TVA ' + eur(vat) + ', ' : '') + 'frais de paiement ' + eur(payFees) + ', commission de la plateforme ' + eur(platCom) + '. Coûts fixes : ' + eur(fixed) + ' par mois' + (ht ? ' (abonnement LearnyBox compté avec 20 % de TVA)' : '') + '.';
+      $('o-year').textContent = 'Sur 12 mois au même rythme : ' + eur(profit * 12) + ' de bénéfice, avant impôts et cotisations.';
+    }
+    ['f-price', 'f-sales', 'f-plat', 'f-fee', 'f-com', 'f-pay', 'f-payfix', 'f-other', 'f-vat', 'f-vatrate'].forEach(function (id) { $(id).addEventListener('input', calc); $(id).addEventListener('change', calc); });
+    calc();
+  })();
+  </script>
+</Base>

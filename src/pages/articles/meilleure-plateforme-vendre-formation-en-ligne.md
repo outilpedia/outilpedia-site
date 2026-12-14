@@ -100,6 +100,8 @@ Kajabi est très complète (site, tunnels, e-mails, communauté, coaching, appli
 
 <p><a class="btn" href="/go/systeme/meilleure-plateforme-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">Lancer ma formation gratuitement avec Systeme.io →</a></p>
 
+🧮 Pour savoir ce que vous rapportera chaque vente selon la plateforme choisie, utilisez notre [calculateur de rentabilité d'une formation](/outils/calculateur-prix-formation/) (gratuit, sans inscription).
+
 ## Questions fréquentes
 
 ### Quel site pour vendre ses cours en ligne gratuitement ?

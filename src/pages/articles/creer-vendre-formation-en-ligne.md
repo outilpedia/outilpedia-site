@@ -117,6 +117,8 @@ Créer une formation en ligne est à la portée de tous, à condition de **valid
 
 <p><a class="btn" href="/go/systeme/creer-vendre-formation-en-ligne-texte" rel="sponsored nofollow" target="_blank">Lancer ma formation gratuitement avec Systeme.io →</a></p>
 
+🧮 Pour savoir ce que vous rapportera chaque vente selon la plateforme choisie, utilisez notre [calculateur de rentabilité d'une formation](/outils/calculateur-prix-formation/) (gratuit, sans inscription).
+
 ## Questions fréquentes
 
 ### Combien coûte la création d'une formation en ligne ?
