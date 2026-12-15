@@ -2,7 +2,7 @@
 layout: ../../layouts/Article.astro
 title: "Publier un livre sur Amazon KDP : le guide débutant, avec nos vrais chiffres"
 seoTitle: "Publier un livre sur Amazon KDP : guide + nos chiffres"
-description: "Comment publier un livre sur Amazon KDP en 2027 : les étapes, les redevances, les nouvelles règles sur l'IA et nos vrais résultats après 6 semaines (9 livres, 292 € de redevances)."
+description: "Comment publier un livre sur Amazon KDP en 2027 : les étapes, les redevances, les nouvelles règles sur l'IA et nos vrais résultats après 6 semaines, pub et erreurs comprises."
 category: vendre-en-ligne
 date: 2026-12-15
 draft: false
@@ -15,13 +15,14 @@ Nous ne parlons pas de KDP en théorie : **nous avons publié nos premiers livre
 
 ## Nos résultats après 6 semaines
 
-| Période | Livres en ligne | Redevances |
-|---|---|---|
-| Novembre 2026 (1er mois) | de 2 à 6 | **89 €** |
-| 1er au 15 décembre 2026 | 9 | **203 €** |
-| Total après 6 semaines | 9 | **≈ 292 €** |
+| Période | Livres en ligne | Redevances | Publicité payée | Résultat net |
+|---|---|---|---|---|
+| Novembre 2026 (1er mois) | de 2 à 6 | 89 € | ≈ 245 € | **≈ −156 €** |
+| 1er au 15 décembre 2026 | 9 | 203 € | bilan en janvier | à venir |
 
-*Chiffres relevés dans notre tableau de bord KDP le 15 décembre 2026 (redevances estimées par Amazon).*
+*Redevances relevées dans notre tableau de bord KDP le 15 décembre 2026 (estimations Amazon). Publicité : Amazon Ads et Facebook/Instagram, TVA comprise. Ces résultats sont les nôtres : ils ne sont ni typiques ni garantis.*
+
+**Notre premier mois est donc en perte.** Sur les 245 € de pub de novembre, environ 130 à 140 € venaient d'**erreurs de réglage** : une campagne Amazon sans mots-clés négatifs qui s'est emballée pendant le Black Friday, de la diffusion hors d'Amazon laissée active, et une pub Facebook vers des livres sans aucun avis. Publier sur KDP ne coûte rien ; c'est la pub mal réglée qui coûte cher. Sans pub, notre premier mois aurait été positif.
 
 Ce qu'il faut retenir de ces chiffres :
 
@@ -29,7 +30,7 @@ Ce qu'il faut retenir de ces chiffres :
 - **Décembre est gonflé par Noël** : une partie de nos livres sont des livres cadeaux et des livres pour enfants. Nous verrons en janvier ce qui tient vraiment.
 - **Tous les livres ne vendent pas** : nos 4 meilleurs livres font plus de 70 % des redevances, et notre dernier livre, sorti le 14 décembre, n'a encore rien vendu.
 
-Ce n'est pas un salaire. Mais c'est un revenu qui grandit chaque semaine, avec un catalogue qui continue de vendre sans travail supplémentaire. Nous publierons la suite de ces chiffres chaque mois.
+Ce n'est pas un salaire. Mais les redevances grandissent chaque semaine, et un livre publié continue de se vendre sans travail supplémentaire. Nous publierons chaque mois la suite de ces chiffres, redevances, pub et net.
 
 ## Comment KDP vous paie
 
@@ -37,14 +38,14 @@ Ce n'est pas un salaire. Mais c'est un revenu qui grandit chaque semaine, avec u
 
 Votre redevance = **taux de redevance × prix hors TVA − coût d'impression**.
 
-- Le taux est de **60 % si votre prix est de 9,99 € ou plus** sur Amazon.fr, et de **50 % en dessous**.
+- Le taux est de **60 % si votre prix hors TVA est de 9,99 € ou plus**, et de **50 % en dessous**. Attention, c'est le piège classique : sur Amazon.fr, 9,99 € hors TVA donne **10,54 € TTC** affiché au client.
 - Le coût d'impression dépend du nombre de pages et de l'encre (noir et blanc ou couleur). KDP le calcule pour vous dans l'onglet « Droits et prix ».
 
-Conséquence pratique : **un prix juste au-dessus de 9,99 €** est souvent le bon point de départ pour un livre de moins de 150 pages en noir et blanc. Nos livres papier sont entre 9,50 € et 12,50 €.
+Conséquence pratique : un prix d'au moins **10,54 € TTC** est souvent le bon point de départ pour un livre de moins de 150 pages en noir et blanc. Nos livres papier sont affichés entre 9,50 € et 12,50 € TTC.
 
 ### L'ebook Kindle
 
-Deux formules : **35 %** ou **70 %** du prix. Le taux de 70 % n'est possible que dans une fourchette de prix, élargie en juillet 2026 à **2,99 $ – 12,99 $** sur Amazon.com (avec l'équivalent sur les autres sites Amazon).
+Deux formules : **35 %** ou **70 %** du prix. Le taux de 70 % n'est possible que dans une fourchette de prix, élargie le 7 juillet 2026 à **2,99 $ – 12,99 $** sur Amazon.com, soit **2,69 € – 12,99 €** sur les sites européens.
 
 ### Kindle Unlimited (KDP Select)
 
@@ -113,6 +114,8 @@ Pour un débutant, ce n'est pas un frein : **mieux vaut un bon livre par semaine
 - **Publier deux versions du même livre** : nous avons créé des doublons en modifiant un titre, qu'il a fallu dépublier. Modifiez la fiche existante plutôt que d'en créer une nouvelle.
 - **Miser sur l'ebook seul** : chez nous, l'ebook pèse 1 % des redevances. En France, pour les cadeaux et la jeunesse, **le papier est indispensable**.
 - **Juger trop vite** : un livre peut ne rien vendre pendant 2 semaines puis démarrer. Attendez au moins un mois avant de conclure.
+- **Lancer de la pub mal réglée** : sans mots-clés négatifs ni surveillance pendant les grosses journées de soldes, une campagne Amazon peut passer de 3 € à plus de 90 € par semaine sur des recherches sans rapport. Commencez par une seule campagne par livre, limitée à Amazon, avec un budget quotidien bas.
+- **Payer de la pub pour un livre sans avis** : notre pub Facebook vers des livres sans avis a coûté environ 55 € pour aucune vente mesurable.
 
 ## Questions fréquentes
 
@@ -130,7 +133,7 @@ Oui. Le nom d'auteur affiché sur le livre peut être un pseudonyme. Vos vraies 
 
 ### Combien peut-on gagner avec KDP ?
 
-Cela dépend surtout du nombre de livres et des sujets choisis. Chez nous : **89 € le premier mois, 203 € sur la première quinzaine du deuxième**, avec 9 livres. Méfiez-vous des promesses de milliers d'euros par mois en quelques semaines.
+Cela dépend surtout du nombre de livres et des sujets choisis. Chez nous : **89 € le premier mois, 203 € sur la première quinzaine du deuxième**, avec 9 livres, mais un premier mois en perte à cause de la pub. Méfiez-vous des promesses de milliers d'euros par mois en quelques semaines.
 
 ## Pour aller plus loin
 
