@@ -35,7 +35,7 @@ Trois questions pour valider votre sujet :
 
 Erreur classique : passer trois mois à enregistrer une formation que personne n'achète. Validez d'abord :
 
-- proposez une **page de présentation** avec une liste d'attente ou une prévente à prix réduit ;
+- proposez une **page de présentation** avec une liste d'attente ou une prévente à prix réduit (voir [comment créer une page de capture gratuitement](/articles/creer-page-de-capture-gratuitement/)) ;
 - si 10 à 20 personnes s'inscrivent ou achètent, lancez la production.
 
 Systeme.io permet de créer cette page et de récolter les emails **gratuitement**.

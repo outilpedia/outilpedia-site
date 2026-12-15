@@ -70,7 +70,7 @@ C'est la page la plus importante. Choisissez un **modèle** proposé par Systeme
 - **un formulaire** avec seulement le prénom et l'e-mail (moins il y a de champs, plus les gens s'inscrivent) ;
 - **un bouton clair** : « Je veux la checklist ».
 
-Gardez la page courte : son seul but est de récupérer l'e-mail.
+Gardez la page courte : son seul but est de récupérer l'e-mail. Les 4 éléments d'une page qui convertit, et le choix du cadeau, sont détaillés dans [créer une page de capture gratuitement](/articles/creer-page-de-capture-gratuitement/).
 
 <figure class="shot"><img src="/img/tests/systeme-io-editeur-page-capture.webp" alt="Éditeur de page de Systeme.io ouvert sur notre page de capture" width="1366" height="599" loading="lazy" decoding="async" /><figcaption>L'éditeur de Systeme.io sur notre vraie page de capture : les éléments à glisser à gauche, la page à droite. Un titre qui promet un résultat, un texte court, puis le formulaire.</figcaption></figure>
 

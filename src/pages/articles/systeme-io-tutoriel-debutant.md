@@ -55,7 +55,7 @@ C'est l'étape que la plupart des tutoriels oublient, et c'est elle qui fait arr
 
 ## Étape 4 : votre premier tunnel (page de capture + remerciement)
 
-Commencez par récupérer des e-mails avant de vendre : c'est la base de tout le reste. Créez un tunnel « Construire une liste », choisissez un modèle, puis personnalisez la page dans l'éditeur par glisser-déposer.
+Commencez par récupérer des e-mails avant de vendre : c'est la base de tout le reste (voir aussi [comment créer une page de capture gratuitement](/articles/creer-page-de-capture-gratuitement/)). Créez un tunnel « Construire une liste », choisissez un modèle, puis personnalisez la page dans l'éditeur par glisser-déposer.
 
 <figure class="shot"><img src="/img/tests/systeme-io-editeur-page-capture.webp" alt="Éditeur de page de Systeme.io ouvert sur notre page de capture" width="1366" height="599" loading="lazy" decoding="async" /><figcaption>L'éditeur sur notre vraie page de capture : les éléments à glisser à gauche, la page à droite.</figcaption></figure>
 
