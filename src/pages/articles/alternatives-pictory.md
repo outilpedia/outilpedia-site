@@ -89,6 +89,8 @@ Pictory reste notre outil de tous les jours pour une raison simple : **il part d
 - **Budget zéro et du temps devant vous** : **CapCut**.
 - **Vous voulez un présentateur à l'écran** : **HeyGen** ou **Synthesia**.
 
+Le détail de chaque offre, converti en euros, est dans notre page [prix de Pictory en 2027](/articles/prix-pictory/).
+
 ## Questions fréquentes
 
 ### Quelle est la meilleure alternative gratuite à Pictory ?

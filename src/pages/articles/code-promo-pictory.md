@@ -95,6 +95,7 @@ Le code **OUTILPEDIA** est le seul code Pictory exclusif pour un public francoph
 
 ## À lire aussi
 
+- [Prix de Pictory en 2027 : combien ça coûte en euros](/articles/prix-pictory/)
 - [Avis Pictory : prix, points forts et défauts](/articles/avis-pictory/)
 - [Transformer un texte en vidéo avec Pictory : le tutoriel](/articles/tutoriel-pictory-texte-en-video/)
 - [Pictory en français : est-ce que ça marche vraiment ?](/articles/pictory-en-francais/)

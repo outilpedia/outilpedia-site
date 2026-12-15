@@ -5,7 +5,7 @@ seoTitle: "Prix Pictory 2027 : combien ça coûte en euros ?"
 description: "Combien coûte Pictory ? Starter, Professional et Teams : prix au mois et à l'année, convertis en euros, ce que chaque offre contient, et comment payer 20 % moins cher."
 category: video-et-ia
 date: 2026-12-15
-draft: true
+draft: false
 methode: teste
 ---
 
