@@ -7,6 +7,7 @@ category: marketing-et-seo
 date: 2026-12-04
 updated: 2026-12-15
 draft: false
+methode: teste
 ---
 
 **Google Search Console** est un outil **gratuit** de Google qui montre comment votre site apparaît dans les résultats de recherche : sur quelles recherches il s'affiche, à quelle position, combien de personnes cliquent, et quelles pages posent problème. Si vous avez un site, c'est le premier outil à installer. Voici comment le mettre en place et, surtout, **comment s'en servir pour gagner des visiteurs**.
