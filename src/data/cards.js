@@ -38,6 +38,7 @@ export const CARD_LABELS = {
   'creer-page-de-capture-gratuitement': ['Guide', 'Page de capture'],
   'vendre-ebook-pdf-en-ligne': ['Comparatif', 'Vendre un ebook'],
   'publier-livre-amazon-kdp': ['Guide', 'Publier sur Amazon KDP'],
+  'kdp-broche-ou-ebook': ['Comparatif', 'KDP : broché ou ebook'],
   'avis-vidiq': ['Avis', 'vidIQ'],
   'vidiq-ou-tubebuddy': ['Comparatif', 'vidIQ vs TubeBuddy'],
   'creer-chaine-youtube-faceless-ia': ['Guide', 'Chaîne YouTube sans visage'],

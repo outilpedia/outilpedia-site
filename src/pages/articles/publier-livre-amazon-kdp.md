@@ -112,7 +112,7 @@ Pour un débutant, ce n'est pas un frein : **mieux vaut un bon livre par semaine
 ## Les erreurs qu'on a faites (et que vous pouvez éviter)
 
 - **Publier deux versions du même livre** : nous avons créé des doublons en modifiant un titre, qu'il a fallu dépublier. Modifiez la fiche existante plutôt que d'en créer une nouvelle.
-- **Miser sur l'ebook seul** : chez nous, l'ebook pèse 1 % des redevances. En France, pour les cadeaux et la jeunesse, **le papier est indispensable**.
+- **Miser sur l'ebook seul** : chez nous, l'ebook pèse 1 % des redevances. En France, pour les cadeaux et la jeunesse, **le papier est indispensable**. Détail des chiffres dans [KDP : livre broché ou ebook ?](/articles/kdp-broche-ou-ebook/).
 - **Juger trop vite** : un livre peut ne rien vendre pendant 2 semaines puis démarrer. Attendez au moins un mois avant de conclure.
 - **Lancer de la pub mal réglée** : sans mots-clés négatifs ni surveillance pendant les grosses journées de soldes, une campagne Amazon peut passer de 3 € à plus de 90 € par semaine sur des recherches sans rapport. Commencez par une seule campagne par livre, limitée à Amazon, avec un budget quotidien bas.
 - **Payer de la pub pour un livre sans avis** : notre pub Facebook vers des livres sans avis a coûté environ 55 € pour aucune vente mesurable.
