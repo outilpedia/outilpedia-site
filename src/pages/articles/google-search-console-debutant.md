@@ -5,6 +5,7 @@ seoTitle: "Google Search Console : le guide pour débutants (2027)"
 description: "Google Search Console expliqué simplement : installer l'outil, lire les rapports Performances, Pages et Inspection de l'URL, et trouver quoi améliorer."
 category: marketing-et-seo
 date: 2026-12-04
+updated: 2026-12-15
 draft: false
 ---
 
@@ -38,6 +39,8 @@ Rendez-vous sur Google Search Console avec votre compte Google, puis ajoutez une
 
 Dans le menu **Sitemaps**, collez l'adresse du plan de votre site (souvent `sitemap.xml` ou `sitemap_index.xml`) et cliquez sur « Envoyer ». Ce fichier liste toutes vos pages : Google les découvre plus vite. Les extensions de référencement WordPress, Wix et Shopify le créent automatiquement.
 
+<figure class="shot"><img src="/img/tests/search-console-sitemaps.webp" alt="Rapport Sitemaps de Search Console pour outilpedia.com" width="988" height="573" loading="lazy" decoding="async" /><figcaption>Le rapport Sitemaps de notre propre site, outilpedia.com : le plan du site est lu chaque jour par Google, 74 pages découvertes. Capture du 15 décembre 2026.</figcaption></figure>
+
 Les données apparaissent en général **quelques jours** après l'ajout du site. Pas d'inquiétude si tout est vide le premier jour.
 
 ## Étape 3 : lire le rapport Performances
@@ -51,9 +54,13 @@ C'est le rapport le plus utile. Il montre 4 chiffres :
 | **CTR** (taux de clic) | Clics ÷ impressions : la part des gens qui cliquent quand ils voient votre page |
 | **Position moyenne** | Votre place moyenne dans les résultats (1 = tout en haut) |
 
+<figure class="shot"><img src="/img/tests/search-console-performances.webp" alt="Rapport Performances de Search Console d'outilpedia.com sur 28 jours" width="988" height="573" loading="lazy" decoding="async" /><figcaption>Nos vrais chiffres sur 28 jours, mi-décembre 2026 : 3 clics, 2 870 impressions, position moyenne 72,6. La courbe violette (impressions) décolle à partir du 6 décembre : c'est exactement le profil d'un site jeune.</figcaption></figure>
+
 En dessous, le tableau liste les **requêtes** (ce que les gens ont tapé) et les **pages**. Vous pouvez aussi filtrer par pays, par appareil (mobile ou ordinateur) et par date. Par défaut, le rapport affiche les 3 derniers mois ; changez la période pour voir jusqu'à **16 mois** d'historique.
 
 **Bon à savoir :** un site jeune commence presque toujours avec des impressions et zéro clic. C'est normal : vos pages apparaissent d'abord loin dans les résultats, là où personne ne clique. Les impressions qui montent sont le premier signe que Google commence à vous faire confiance.
+
+<figure class="shot"><img src="/img/tests/search-console-requetes.webp" alt="Tableau des requêtes dans Search Console" width="988" height="353" loading="lazy" decoding="async" /><figcaption>Le tableau des requêtes de notre site : « générateur mot clé gratuit » apparaît 94 fois, mais en position 90, donc personne ne clique. C'est ce genre de ligne qu'il faut repérer pour savoir quel contenu améliorer (ici, nous avons créé un vrai générateur).</figcaption></figure>
 
 ## Étape 4 : la technique des positions 8 à 30
 
@@ -75,7 +82,11 @@ Quand vous publiez une nouvelle page ou que vous en améliorez une, cliquez sur 
 
 ## Étape 6 : le rapport Pages
 
-Le rapport **Pages** (dans « Indexation ») liste les pages indexées et celles qui ne le sont pas, avec la raison. Les plus fréquentes :
+Le rapport **Pages** (dans « Indexation ») liste les pages indexées et celles qui ne le sont pas, avec la raison.
+
+<figure class="shot"><img src="/img/tests/search-console-indexation-pages.webp" alt="Rapport d'indexation des pages de Search Console" width="988" height="573" loading="lazy" decoding="async" /><figcaption>Notre rapport Pages : 60 pages dans l'index, 6 non indexées (3 motifs). Le nombre de pages indexées monte au fil des publications.</figcaption></figure>
+
+Les messages les plus fréquents :
 
 | Message | Ce que ça veut dire | Que faire ? |
 |---|---|---|
