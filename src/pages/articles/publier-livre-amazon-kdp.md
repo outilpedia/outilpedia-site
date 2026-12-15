@@ -72,7 +72,7 @@ Ce qui a le mieux marché chez nous :
 - **les séries** : quand un tome se vend, le suivant profite de ses lecteurs ;
 - **un public précis** plutôt que « tout le monde ».
 
-Pour trouver les mots que tapent les acheteurs, la méthode est la même que pour Google : voir notre guide pour [trouver des mots-clés gratuitement](/articles/trouver-mots-cles-gratuitement/).
+Notre méthode complète, avec la règle de décision écrite à l'avance, est dans [Trouver une niche KDP qui se vend](/articles/trouver-niche-kdp/). Pour trouver les mots que tapent les acheteurs, la méthode est la même que pour Google : voir notre guide pour [trouver des mots-clés gratuitement](/articles/trouver-mots-cles-gratuitement/).
 
 ### 3. Préparer l'intérieur du livre
 

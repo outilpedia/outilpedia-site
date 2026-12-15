@@ -40,6 +40,7 @@ export const CARD_LABELS = {
   'vendre-ebook-pdf-en-ligne': ['Comparatif', 'Vendre un ebook'],
   'publier-livre-amazon-kdp': ['Guide', 'Publier sur Amazon KDP'],
   'kdp-broche-ou-ebook': ['Comparatif', 'KDP : broché ou ebook'],
+  'trouver-niche-kdp': ['Guide', 'Trouver une niche KDP'],
   'avis-vidiq': ['Avis', 'vidIQ'],
   'vidiq-ou-tubebuddy': ['Comparatif', 'vidIQ vs TubeBuddy'],
   'creer-chaine-youtube-faceless-ia': ['Guide', 'Chaîne YouTube sans visage'],
