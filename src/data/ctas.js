@@ -15,6 +15,7 @@ export const TOOLS = {
 // Nom du fichier de l'article → outil mis en avant (absent = pas de barre).
 export const ARTICLE_TOOL = {
   'alternatives-clickfunnels': 'systeme',
+  'tuto-cloudways-installer-wordpress': 'cloudways',
   'avis-cloudways': 'cloudways',
   'cloudways-ou-o2switch': 'cloudways',
   'avis-elevenlabs': 'elevenlabs',
