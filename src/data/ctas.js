@@ -46,6 +46,7 @@ export const ARTICLE_TOOL = {
   'avis-systeme-io': 'systeme',
   'systeme-io-tutoriel-debutant': 'systeme',
   'creer-page-de-capture-gratuitement': 'systeme',
+  'vendre-ebook-pdf-en-ligne': 'systeme',
   'avis-vidiq': 'vidiq',
   'vidiq-ou-tubebuddy': 'vidiq',
   'creer-chaine-youtube-faceless-ia': 'pictory',

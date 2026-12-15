@@ -102,6 +102,8 @@ Kajabi est très complète (site, tunnels, e-mails, communauté, coaching, appli
 
 🧮 Pour savoir ce que vous rapportera chaque vente selon la plateforme choisie, utilisez notre [calculateur de rentabilité d'une formation](/outils/calculateur-prix-formation/) (gratuit, sans inscription).
 
+Vous vendez plutôt un guide PDF ou un ebook qu'un cours vidéo ? Voir notre comparatif [où vendre un ebook ou un PDF en ligne](/articles/vendre-ebook-pdf-en-ligne/).
+
 ## Questions fréquentes
 
 ### Quel site pour vendre ses cours en ligne gratuitement ?

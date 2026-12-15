@@ -42,7 +42,7 @@ Notre choix : **Systeme.io**. C'est le seul qui donne gratuitement la page, l'e-
 
 ### 1. Choisir le cadeau
 
-Le cadeau (on dit aussi « aimant à prospects ») doit résoudre un petit problème, vite. Les formats qui marchent le mieux : une check-list d'une page, un mini-guide PDF, une mini-formation par e-mail sur quelques jours, un modèle prêt à l'emploi. Il doit être lié à ce que vous vendrez plus tard : un inscrit attiré par une check-list YouTube achètera une formation YouTube, pas une formation de cuisine.
+Le cadeau (on dit aussi « aimant à prospects ») doit résoudre un petit problème, vite. Les formats qui marchent le mieux : une check-list d'une page, un mini-guide PDF, une mini-formation par e-mail sur quelques jours, un modèle prêt à l'emploi. Il doit être lié à ce que vous vendrez plus tard (par exemple un guide payant : voir [où vendre un ebook ou un PDF](/articles/vendre-ebook-pdf-en-ligne/)) : un inscrit attiré par une check-list YouTube achètera une formation YouTube, pas une formation de cuisine.
 
 ### 2. Créer le tunnel
 
