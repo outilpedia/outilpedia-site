@@ -44,6 +44,7 @@ export const ARTICLE_TOOL = {
   'theme-wordpress-leger': 'cloudways',
   'trouver-mots-cles-gratuitement': 'vidiq',
   'avis-systeme-io': 'systeme',
+  'systeme-io-tutoriel-debutant': 'systeme',
   'avis-vidiq': 'vidiq',
   'vidiq-ou-tubebuddy': 'vidiq',
   'creer-chaine-youtube-faceless-ia': 'pictory',

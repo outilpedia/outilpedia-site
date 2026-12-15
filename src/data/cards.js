@@ -32,6 +32,7 @@ export const CARD_LABELS = {
   'accelerer-site-wordpress': ['Guide', 'WordPress plus rapide'],
   'theme-wordpress-leger': ['Comparatif', 'Thèmes WordPress légers'],
   'avis-systeme-io': ['Avis', 'Systeme.io'],
+  'systeme-io-tutoriel-debutant': ['Tutoriel', 'Systeme.io débutant'],
   'avis-vidiq': ['Avis', 'vidIQ'],
   'vidiq-ou-tubebuddy': ['Comparatif', 'vidIQ vs TubeBuddy'],
   'creer-chaine-youtube-faceless-ia': ['Guide', 'Chaîne YouTube sans visage'],

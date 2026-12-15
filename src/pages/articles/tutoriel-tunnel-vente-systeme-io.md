@@ -39,6 +39,8 @@ Ensuite, une **séquence d'e-mails automatiques** fait le lien entre le cadeau g
 
 ## Étape 1 : créer votre compte et vos réglages de base
 
+Vous découvrez l'outil ? Commencez par notre [tutoriel Systeme.io pour débutants](/articles/systeme-io-tutoriel-debutant/), qui présente le tableau de bord et les réglages à faire en premier.
+
 Créez votre compte gratuit (aucune carte bancaire demandée), puis remplissez vos paramètres de base :
 
 - votre **nom d'expéditeur** et l'adresse e-mail qui enverra vos messages ;

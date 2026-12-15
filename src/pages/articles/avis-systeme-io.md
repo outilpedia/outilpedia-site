@@ -119,6 +119,9 @@ Le point fort : **Systeme.io ne prend aucune commission sur vos ventes**, même 
 <p><a class="btn" href="/formation-creer-vendre-formation-en-ligne/">Découvrir le guide (39 €) →</a></p>
 </div>
 
+
+Pour la prise en main pas à pas, avec nos captures, voir notre [tutoriel Systeme.io pour débutants](/articles/systeme-io-tutoriel-debutant/).
+
 ## Notre verdict
 
 Systeme.io est **le meilleur point de départ pour vendre un produit numérique en ligne** quand on a peu de budget. L'offre gratuite est généreuse, l'absence de commission sur les ventes est un vrai avantage, et tout est relié dans un seul outil en français. Son seul vrai défaut est la courbe d'apprentissage : acceptez de passer quelques heures à le comprendre, et il vous fera gagner beaucoup de temps et d'argent ensuite.

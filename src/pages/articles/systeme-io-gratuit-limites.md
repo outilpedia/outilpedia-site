@@ -5,6 +5,7 @@ seoTitle: "Systeme.io gratuit : limites et quand passer au payant"
 description: "Ce que permet vraiment l'offre gratuite de Systeme.io, les limites qui bloquent, et à quel moment passer à Startup (17 €/mois) devient rentable."
 category: vendre-en-ligne
 date: 2026-12-07
+updated: 2026-12-15
 draft: false
 ---
 
@@ -19,6 +20,8 @@ L'offre gratuite de Systeme.io est l'une des plus généreuses du marché : pas 
 | Tunnels de vente | 3 | 10 | 50 | Illimités |
 | Formations | 1 | 5 | 20 | Illimitées |
 | Règles d'automatisation | 1 | 10 | 100 | Illimitées |
+| Campagnes d'e-mails | 1 | 10 | 100 | Illimitées |
+| Élèves par formation | 500 | Illimités | Illimités | Illimités |
 | Domaines personnalisés | 1 | 3 | 10 | Illimités |
 | E-mails envoyés | Illimités | Illimités | Illimités | Illimités |
 | Commission sur vos ventes | 0 % | 0 % | 0 % | 0 % |
@@ -41,7 +44,9 @@ Pour tester une idée de formation et faire vos premières ventes, c'est largeme
 
 Sur le papier, la limite la plus visible est celle des 2 000 contacts. En pratique, ce n'est pas elle qui bloque en premier.
 
-**1. Une seule règle d'automatisation.** C'est la vraie limite. Une règle, c'est par exemple « quand quelqu'un s'inscrit, lui ajouter un tag ». Avec une seule, vous ne pouvez pas construire un parcours complet : inscription au guide gratuit, puis inscription à la formation après l'achat, puis retrait de la séquence de relance. Dès que vous voulez automatiser plus d'une étape, il faut Startup.
+**1. Une seule règle d'automatisation.** C'est la vraie limite. Une règle, c'est par exemple « quand quelqu'un s'inscrit, lui ajouter un tag ». Avec une seule, vous ne pouvez pas construire un parcours complet : inscription au guide gratuit, puis inscription à la formation après l'achat, puis retrait de la séquence de relance. Dès que vous voulez automatiser plus d'une étape, il faut Startup. Astuce testée sur notre propre compte : une règle peut avoir **plusieurs déclencheurs**, ce qui permet de brancher plusieurs pages de capture sur la même séquence.
+
+**1 bis. Une seule campagne d'e-mails.** Toutes vos séquences automatiques doivent tenir dans une seule campagne : bienvenue, leçons, présentation de l'offre. Impossible d'avoir une séquence pour les prospects et une autre pour les clients sans passer à Startup. Notre [tutoriel Systeme.io pour débutants](/articles/systeme-io-tutoriel-debutant/) montre comment nous avons contourné ces deux limites.
 
 **2. Trois tunnels.** Un guide gratuit, une offre, et c'est presque fini. Si vous voulez tester deux pages de vente ou lancer un deuxième produit, vous êtes à court.
 
