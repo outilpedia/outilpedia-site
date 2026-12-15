@@ -16,6 +16,7 @@ export const CARD_LABELS = {
   'faire-shorts-youtube-ia': ['Guide', 'Shorts avec l\'IA'],
   'avis-brevo': ['Avis', 'Brevo'],
   'avis-nordpass': ['Avis', 'NordPass'],
+  'meilleur-gestionnaire-mot-de-passe-gratuit': ['Comparatif', 'Gestionnaire gratuit'],
   'avis-nordvpn': ['Avis', 'NordVPN'],
   'heygen-ou-synthesia': ['Comparatif', 'HeyGen vs Synthesia'],
   'code-promo-nordvpn': ['Code promo', 'NordVPN'],

@@ -28,6 +28,7 @@ export const ARTICLE_TOOL = {
   'faire-shorts-youtube-ia': 'opusclip',
   'avis-brevo': 'systeme',
   'avis-nordpass': 'nordpass',
+  'meilleur-gestionnaire-mot-de-passe-gratuit': 'nordpass',
   'elevenlabs-gratuit-usage-commercial': 'elevenlabs',
   'opusclip-gratuit-limites': 'opusclip',
   'pictory-en-francais': 'pictory',

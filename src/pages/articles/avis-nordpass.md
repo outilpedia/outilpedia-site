@@ -48,6 +48,8 @@ L'offre gratuite de NordPass est **sans limite de durée** et sans carte bancair
 
 **Sa vraie limite :** une seule session active à la fois. Si vous êtes connecté sur votre ordinateur et que vous ouvrez NordPass sur votre téléphone, la session de l'ordinateur se ferme. Pour une personne qui jongle sans arrêt entre plusieurs appareils, ça devient vite pénible. C'est la principale raison de passer à Premium.
 
+Vous hésitez avec d'autres outils gratuits ? Voir notre comparatif du [meilleur gestionnaire de mots de passe gratuit](/articles/meilleur-gestionnaire-mot-de-passe-gratuit/).
+
 Besoin d'un mot de passe solide tout de suite ? Notre [générateur de mot de passe gratuit](/outils/generateur-mot-de-passe/) en crée un en un clic, directement dans votre navigateur.
 
 ## Les prix de NordPass en 2027
