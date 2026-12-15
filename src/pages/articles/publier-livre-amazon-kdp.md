@@ -17,7 +17,7 @@ Nous ne parlons pas de KDP en théorie : **nous avons publié nos premiers livre
 
 | Période | Livres en ligne | Redevances | Publicité payée | Résultat net |
 |---|---|---|---|---|
-| Novembre 2026 (1er mois) | de 2 à 6 | 89 € | ≈ 245 € | **≈ −156 €** |
+| Novembre 2026 (1er mois) | de 2 à 6 | 89 € | ≈ 245 € | **≈ −157 €** |
 | 1er au 15 décembre 2026 | 9 | 203 € | bilan en janvier | à venir |
 
 *Redevances relevées dans notre tableau de bord KDP le 15 décembre 2026 (estimations Amazon). Publicité : Amazon Ads et Facebook/Instagram, TVA comprise. Ces résultats sont les nôtres : ils ne sont ni typiques ni garantis.*
@@ -41,7 +41,7 @@ Votre redevance = **taux de redevance × prix hors TVA − coût d'impression**.
 - Le taux est de **60 % si votre prix hors TVA est de 9,99 € ou plus**, et de **50 % en dessous**. Attention, c'est le piège classique : sur Amazon.fr, 9,99 € hors TVA donne **10,54 € TTC** affiché au client.
 - Le coût d'impression dépend du nombre de pages et de l'encre (noir et blanc ou couleur). KDP le calcule pour vous dans l'onglet « Droits et prix ».
 
-Conséquence pratique : un prix d'au moins **10,54 € TTC** est souvent le bon point de départ pour un livre de moins de 150 pages en noir et blanc. Nos livres papier sont affichés entre 9,50 € et 12,50 € TTC.
+Conséquence pratique : un prix d'au moins **10,54 € TTC** est souvent le bon point de départ pour un livre de moins de 150 pages en noir et blanc. Nos livres papier sont affichés entre 9,99 € et 12,99 € TTC (l'un d'eux, à 9,99 € TTC, est resté à 50 % : le piège classique).
 
 ### L'ebook Kindle
 
