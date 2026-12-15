@@ -9,7 +9,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       // Les pages en noindex ne doivent pas figurer dans le sitemap
-      filter: (page) => !page.includes('/mentions-legales') && !page.includes('/404'),
+      filter: (page) => !page.includes('/mentions-legales') && !page.includes('/404') && !page.includes('/formation-kdp'),
     }),
     typographie(),
   ],

@@ -1,0 +1,200 @@
+---
+import Prix from '../components/Prix.astro';
+import Base from '../layouts/Base.astro';
+
+// Page de vente de la formation n° 7 (KDP de zéro). En BROUILLON : noindex, absente du menu et du catalogue
+// jusqu'au bilan de décembre (vente seulement si un mois est net positif). Achat via Gumroad.
+const GUMROAD = 'https://outilpedia.gumroad.com/l/kdp-de-zero';
+const GRATUIT = 'https://outilpedia.gumroad.com/l/erreurs-kdp';
+const PRIX = '97 €';
+
+const chapitres = [
+  ["0", "Notre journal de bord : redevances, pub et net, mois par mois"],
+  ["1", "Comprendre comment Amazon vous paie (broché, ebook, Kindle Unlimited)"],
+  ["2", "Créer son compte proprement : fiscalité, banque, nom de plume"],
+  ["3", "Trouver une niche qui se vend, avec une règle écrite à l'avance"],
+  ["4", "Créer le contenu avec l'IA sans perdre la qualité"],
+  ["5", "L'intérieur du livre : format, marges, polices, prévisualisation"],
+  ["6", "La couverture qui se fait cliquer"],
+  ["7", "La fiche Amazon : titre, description, 7 mots-clés, catégories"],
+  ["8", "Prix, déclaration IA et publication"],
+  ["9", "Faire connaître le livre : A+, avis sans tricher, pub Amazon"],
+  ["10", "Après la publication : diagnostic, séries, saisons"],
+  ["11", "Nos erreurs et le plan des 90 premiers jours"]
+];
+
+const faq = [
+  ["Combien vais-je gagner ?", "Nous ne le savons pas, et personne ne peut vous le promettre. Nos résultats sont dans le guide, mois par mois, publicité comprise : notre premier mois était en perte. La formation vous montre comment publier sans perdre d'argent, pas comment devenir riche."],
+  ["Faut-il savoir écrire ou dessiner ?", "Non. Le chapitre 4 montre comment utiliser l'IA pour le texte et les illustrations, avec nos prompts types, et surtout comment vérifier et relire pour garder une vraie qualité."],
+  ["Est-ce que l'IA est autorisée sur Amazon KDP ?", "Oui, à condition de la déclarer quand elle a produit le texte, les images ou une traduction. Le guide explique la déclaration case par case, ainsi que la limite de 2 nouveaux titres par format et par semaine en vigueur depuis septembre 2026."],
+  ["Faut-il un budget publicitaire ?", "Non. Le chapitre 9 propose un parcours « zéro euro » et un parcours « petit budget ». Si vous faites de la pub, la check-list vous évite les réglages qui nous ont coûté environ 135 € le premier mois."],
+  ["Comment je reçois le guide ?", "Immédiatement après le paiement, par e-mail et sur la page de confirmation : vous téléchargez le PDF de 50 pages, lisible sur ordinateur, tablette et téléphone."],
+  ["Et si le guide ne me convient pas ?", "Vous bénéficiez d'une garantie « satisfait ou remboursé » de 30 jours. Écrivez-nous à contact@outilpedia.com."]
+];
+---
+<Base
+  title="KDP de zéro : publier sur Amazon sans perdre d'argent (Guide 2027)"
+  description="Notre méthode testée pour publier ses premiers livres sur Amazon KDP : niche, IA, intérieur, couverture, fiche, prix, pub. Avec nos vrais chiffres et nos erreurs. Guide PDF de 50 pages."
+  image="/img/formation7/couverture.webp"
+  type="product"
+  noindex
+>
+  <section class="fp-hero">
+    <div class="wrap fp-hero-grid">
+      <div>
+        <span class="fp-badge">Nouveau · Édition 2027</span>
+        <h1>KDP de zéro : <em>notre méthode testée</em></h1>
+        <p class="fp-lead">Publier ses premiers livres sur Amazon et toucher ses premières redevances, <strong>sans perdre d'argent</strong>. Pas de promesse de rente : notre vrai journal de bord, nos chiffres, et les erreurs que nous avons payées pour que vous n'ayez pas à les payer.</p>
+        <ul class="fp-ticks">
+          <li><strong>50 pages</strong>, 12 chapitres, en français</li>
+          <li><strong>Nos vrais chiffres</strong> : redevances, pub et net, mois par mois</li>
+          <li><strong>Check-list, modèle de fiche</strong> et tableau de suivi</li>
+        </ul>
+        <div class="fp-buy">
+          <a class="btn btn-big gumroad-button" href={GUMROAD} data-gumroad-overlay-checkout="true">Obtenir la formation · <Prix p={PRIX} /></a>
+          <span class="fp-small">PDF téléchargeable immédiatement · Satisfait ou remboursé 30 jours</span>
+        </div>
+      </div>
+      <div class="fp-book">
+        <img src="/img/formation7/guide-a4.webp" alt="Couverture du guide « KDP de zéro »" width="600" height="849" />
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap fp-section fp-read">
+    <h2>Pourquoi tant de débutants perdent de l'argent sur KDP</h2>
+    <p>Publier sur Amazon est gratuit. Ce qui coûte, ce sont les mauvais choix : une niche sans acheteurs, une couverture qu'on ne lit pas en miniature, un prix juste sous le seuil des 60 %, et surtout <strong>une publicité mal réglée</strong>. Notre premier mois était en perte, à cause de ces erreurs-là.</p>
+    <p>Cette formation reprend tout notre parcours depuis nos premiers livres, publiés le 1er novembre 2026, avec la méthode que nous appliquons aujourd'hui. Pour découvrir les bases, lisez d'abord notre article <a href="/articles/publier-livre-amazon-kdp/">Publier un livre sur Amazon KDP</a>.</p>
+    <div class="fp-stats">
+      <div><b>9</b>livres publiés en 6 semaines : tous nos chiffres sont dans le guide</div>
+      <div><b>≈ 135 €</b>d'erreurs de pub évitables, détaillées réglage par réglage</div>
+      <div><b>90</b>jours : le plan semaine par semaine pour vos premiers livres</div>
+    </div>
+  </section>
+
+  <section class="fp-band">
+    <div class="wrap fp-section">
+      <h2>Ce que vous allez apprendre</h2>
+      <ol class="fp-chapters">
+        {chapitres.map(([n, t]) => <li><span>{n}</span>{t}</li>)}
+      </ol>
+      <p class="fp-small">Plus 4 bonus : la check-list de publication (environ 60 cases), le modèle de fiche livre, le tableau de suivi des redevances et un mini-lexique.</p>
+    </div>
+  </section>
+
+  <section class="wrap fp-section">
+    <h2>Un aperçu du guide</h2>
+    <div class="fp-pages">
+      <figure><img src="/img/formation7/page-redevance.webp" alt="Page du guide : calcul réel d'une redevance" loading="lazy" width="744" height="1053" /><figcaption>Le calcul réel d'une redevance</figcaption></figure>
+      <figure><img src="/img/formation7/page-pub.webp" alt="Page du guide : les réglages de pub qui nous ont coûté cher" loading="lazy" width="744" height="1053" /><figcaption>Nos erreurs de pub, avec les montants</figcaption></figure>
+      <figure><img src="/img/formation7/page-plan.webp" alt="Page du guide : le plan des 90 premiers jours" loading="lazy" width="744" height="1053" /><figcaption>Le plan des 90 premiers jours</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wrap fp-section fp-read">
+    <h2>Pour qui est ce guide ?</h2>
+    <div class="fp-two">
+      <div class="fp-yes">
+        <h3>✅ Pour vous si…</h3>
+        <ul>
+          <li>vous n'avez jamais publié sur Amazon KDP ;</li>
+          <li>vous voulez utiliser l'IA sans mettre votre compte en danger ;</li>
+          <li>vous voulez un complément de revenu, sans budget de départ ;</li>
+          <li>vous préférez des chiffres réels à des promesses.</li>
+        </ul>
+      </div>
+      <div class="fp-no">
+        <h3>❌ Pas pour vous si…</h3>
+        <ul>
+          <li>vous cherchez une rente rapide ou un revenu garanti ;</li>
+          <li>vous voulez publier des centaines de livres en automatique ;</li>
+          <li>vous vendez déjà des milliers de livres sur KDP.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="fp-offer" id="acheter">
+    <div class="wrap fp-offer-grid">
+      <img src="/img/formation7/couverture.webp" alt="Le guide PDF KDP de zéro" loading="lazy" width="1280" height="720" />
+      <div>
+        <h2>La méthode complète, de la niche au premier avis</h2>
+        <ul class="fp-ticks">
+          <li>Guide PDF de 50 pages, 12 chapitres</li>
+          <li>Nos prompts types et nos réglages de pub</li>
+          <li>Check-list de publication et modèle de fiche</li>
+          <li>Tableau de suivi : redevances, pub, net</li>
+          <li>Plan des 90 premiers jours</li>
+        </ul>
+        <p class="fp-price"><Prix p={PRIX} /> <span>paiement unique</span></p>
+        <a class="btn btn-big gumroad-button" href={GUMROAD} data-gumroad-overlay-checkout="true">Obtenir la formation maintenant</a>
+        <p class="fp-small">Paiement sécurisé par Gumroad (carte ou PayPal) · Téléchargement immédiat · Satisfait ou remboursé 30 jours</p>
+        <p class="fp-small">Pas encore prêt ? <a href={GRATUIT} target="_blank" rel="noopener" style="color:#fdd36b">Recevez gratuitement les 10 erreurs qui empêchent un livre KDP de se vendre →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap fp-section fp-read">
+    <h2>Questions fréquentes</h2>
+    {faq.map(([q, a]) => (
+      <details class="fp-faq"><summary>{q}</summary><p>{a}</p></details>
+    ))}
+    <p class="fp-small">Informations vérifiées en décembre 2026. Nos résultats sont les nôtres : ils ne sont ni typiques ni garantis. Ce guide n'est ni affilié ni approuvé par Amazon. Nous ne sommes ni conseillers fiscaux ni juristes.</p>
+  </section>
+
+  <script src="https://gumroad.com/js/gumroad.js" is:inline defer></script>
+</Base>
+
+<style>
+  .fp-hero { background: radial-gradient(circle at 85% 20%, #ffe0c2 0, transparent 45%), radial-gradient(circle at 5% 90%, #d9f2ec 0, transparent 40%), var(--bg-soft); padding: 56px 0 64px; }
+  .fp-hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
+  .fp-hero-grid > * { min-width: 0; }
+  .fp-badge { display: inline-block; background: var(--sun); color: var(--ink); font-weight: 800; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; }
+  .fp-hero h1 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.08; letter-spacing: -0.035em; font-weight: 800; margin: 16px 0 16px; }
+  .fp-hero h1 em { font-style: normal; color: var(--coral); }
+  .fp-lead { font-size: 19px; color: var(--ink-soft); margin: 0 0 18px; }
+  .fp-ticks { list-style: none; padding: 0; margin: 0 0 24px; }
+  .fp-ticks li { position: relative; padding-left: 30px; margin: 8px 0; font-size: 17px; }
+  .fp-ticks li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 13px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+  .fp-buy { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+  .fp-small { font-size: 14px; color: var(--ink-soft); }
+  .fp-book img { display: block; width: 100%; max-width: 420px; margin: 0 auto; border-radius: 10px; box-shadow: 0 30px 60px rgba(29, 33, 48, .35); transform: rotate(2.5deg); }
+  .fp-section { padding: 56px 20px; }
+  .fp-read { max-width: var(--read); }
+  .fp-section h2 { font-size: clamp(26px, 3.2vw, 34px); line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 18px; }
+  .fp-section p { font-size: 17px; line-height: 1.7; }
+  .fp-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 26px; }
+  .fp-stats div { background: var(--ink); color: #dfe2ec; border-radius: var(--radius); padding: 18px; font-size: 14px; line-height: 1.45; }
+  .fp-stats b { display: block; color: var(--sun); font-size: 30px; line-height: 1.1; margin-bottom: 4px; }
+  .fp-band { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .fp-chapters { list-style: none; padding: 0; margin: 0 0 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 26px; }
+  .fp-chapters li { display: flex; gap: 12px; align-items: baseline; font-weight: 600; font-size: 16px; line-height: 1.4; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .fp-chapters span { flex: 0 0 30px; height: 30px; border-radius: 50%; background: var(--coral); color: #fff; font-weight: 800; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; }
+  .fp-pages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .fp-pages figure { margin: 0; }
+  .fp-pages img { width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: var(--shadow-up); border: 1px solid var(--line); }
+  .fp-pages figcaption { font-size: 14px; color: var(--ink-soft); text-align: center; margin-top: 10px; font-weight: 600; }
+  .fp-two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .fp-yes, .fp-no { background: #fff; border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow); }
+  .fp-yes { border-top: 5px solid var(--accent); } .fp-no { border-top: 5px solid var(--coral); }
+  .fp-two h3 { margin: 0 0 8px; font-size: 18px; }
+  .fp-two ul { margin: 0; padding-left: 18px; } .fp-two li { margin: 6px 0; line-height: 1.5; }
+  .fp-offer { background: var(--ink); color: #fff; padding: 64px 0; }
+  .fp-offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  .fp-offer-grid > * { min-width: 0; }
+  .fp-offer img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 24px 50px rgba(0, 0, 0, .45); }
+  .fp-offer h2 { font-size: 32px; margin: 0 0 14px; }
+  .fp-offer .fp-ticks li { font-size: 16px; }
+  .fp-offer .fp-small { color: #b9bdcc; }
+  .fp-price { font-size: 44px; font-weight: 800; margin: 6px 0 16px; color: var(--sun); }
+  .fp-price span { font-size: 15px; font-weight: 600; color: #b9bdcc; margin-left: 8px; }
+  .fp-faq { background: #fff; border-radius: 14px; box-shadow: var(--shadow); margin: 10px 0; padding: 0 20px; }
+  .fp-faq summary { cursor: pointer; font-weight: 700; padding: 16px 0; font-size: 17px; }
+  .fp-faq p { margin: 0 0 16px; color: var(--ink-soft); font-size: 16px; }
+  @media (max-width: 860px) {
+    .fp-hero-grid, .fp-offer-grid, .fp-two, .fp-chapters { grid-template-columns: 1fr; }
+    .fp-book { order: -1; } .fp-book img { max-width: 260px; }
+    .fp-stats, .fp-pages { grid-template-columns: 1fr; }
+    .fp-pages figure:nth-child(n+2) { display: none; }
+  }
+</style>
