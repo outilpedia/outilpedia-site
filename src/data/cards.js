@@ -35,6 +35,7 @@ export const CARD_LABELS = {
   'systeme-io-tutoriel-debutant': ['Tutoriel', 'Systeme.io débutant'],
   'creer-page-de-capture-gratuitement': ['Guide', 'Page de capture'],
   'vendre-ebook-pdf-en-ligne': ['Comparatif', 'Vendre un ebook'],
+  'publier-livre-amazon-kdp': ['Guide', 'Publier sur Amazon KDP'],
   'avis-vidiq': ['Avis', 'vidIQ'],
   'vidiq-ou-tubebuddy': ['Comparatif', 'vidIQ vs TubeBuddy'],
   'creer-chaine-youtube-faceless-ia': ['Guide', 'Chaîne YouTube sans visage'],

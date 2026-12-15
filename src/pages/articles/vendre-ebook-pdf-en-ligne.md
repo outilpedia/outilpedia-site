@@ -59,7 +59,7 @@ Payhip ressemble à Gumroad, avec une boutique un peu plus personnalisable et de
 
 ## Amazon KDP : pour les ebooks de lecture
 
-Kindle Direct Publishing (KDP) donne accès à l'énorme vitrine d'Amazon. Mais KDP est fait pour les **livres** : romans, essais, livres pratiques au format Kindle. Un guide PDF avec des liens, des check-lists et des modèles s'y vend mal, et Amazon garde au moins 30 % (la redevance de 70 % n'est possible qu'entre 2,99 € et 9,99 €). Surtout, vous n'aurez jamais l'e-mail de vos acheteurs.
+Kindle Direct Publishing (KDP) donne accès à l'énorme vitrine d'Amazon. Mais KDP est fait pour les **livres** : romans, essais, livres pratiques au format Kindle. Un guide PDF avec des liens, des check-lists et des modèles s'y vend mal, et Amazon garde au moins 30 % (la redevance de 70 % n'est possible qu'entre 2,99 $ et 12,99 $ sur Amazon.com, et l'équivalent sur les autres sites). Surtout, vous n'aurez jamais l'e-mail de vos acheteurs.
 
 ## Notre méthode pour vendre ses PDF
 
@@ -74,7 +74,7 @@ Kindle Direct Publishing (KDP) donne accès à l'énorme vitrine d'Amazon. Mais 
 - **Vous voulez construire une activité** (plusieurs produits, une liste e-mail) : **Systeme.io**.
 - **Vous voulez tester une idée ce soir, sans rien configurer** : **Gumroad**, puis passez sur Systeme.io quand ça vend.
 - **Vous vendez déjà beaucoup et voulez une boutique à frais réduits** : **Payhip**.
-- **Vous avez écrit un vrai livre** : **Amazon KDP**.
+- **Vous avez écrit un vrai livre** : **Amazon KDP** (voir notre guide [Publier un livre sur Amazon KDP](/articles/publier-livre-amazon-kdp/), avec nos chiffres).
 
 ## Questions fréquentes
 
