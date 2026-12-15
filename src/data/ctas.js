@@ -18,6 +18,7 @@ export const ARTICLE_TOOL = {
   'tuto-cloudways-installer-wordpress': 'cloudways',
   'avis-cloudways': 'cloudways',
   'cloudways-ou-o2switch': 'cloudways',
+  'cloudways-ou-kinsta': 'cloudways',
   'avis-elevenlabs': 'elevenlabs',
   'avis-invideo-ai': 'pictory',
   'avis-pictory': 'pictory',

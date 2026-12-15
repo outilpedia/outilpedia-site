@@ -5,6 +5,7 @@ export const CARD_LABELS = {
   'alternatives-clickfunnels': ['Alternatives', 'ClickFunnels'],
   'avis-cloudways': ['Avis', 'Cloudways'],
   'tuto-cloudways-installer-wordpress': ['Tutoriel', 'Installer WordPress sur Cloudways'],
+  'cloudways-ou-kinsta': ['Comparatif', 'Cloudways vs Kinsta'],
   'cloudways-ou-o2switch': ['Comparatif', 'Cloudways vs o2switch'],
   'avis-elevenlabs': ['Avis', 'ElevenLabs'],
   'avis-invideo-ai': ['Avis', 'InVideo AI'],

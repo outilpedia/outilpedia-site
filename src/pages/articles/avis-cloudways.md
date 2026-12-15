@@ -82,7 +82,7 @@ Notre comparatif complet : [Hébergement WordPress : mutualisé ou cloud géré,
 
 ## Comment bien démarrer avec Cloudways
 
-Le pas à pas détaillé, étape par étape, est dans notre [tuto Cloudways : installer WordPress](/articles/tuto-cloudways-installer-wordpress/).
+Le pas à pas détaillé, étape par étape, est dans notre [tuto Cloudways : installer WordPress](/articles/tuto-cloudways-installer-wordpress/). Vous hésitez avec un hébergeur plus haut de gamme ? Voir [Cloudways ou Kinsta](/articles/cloudways-ou-kinsta/).
 
 1. **Profitez de l'essai gratuit de 5 jours** pour créer un serveur et installer WordPress, sans carte bancaire.
 2. **Choisissez un serveur proche de vos visiteurs** (Europe pour un public francophone en France, Belgique ou Suisse).
