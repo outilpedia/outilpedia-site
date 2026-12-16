@@ -92,7 +92,7 @@ Notre comparatif détaillé : [Hébergement WordPress : mutualisé ou cloud gér
 - **Un site vitrine pour une petite activité, vite et sans technique :** Wix.
 - **Un blog, un site d'affiliation ou un site qui doit attirer du trafic Google :** WordPress.
 - **Une boutique en ligne qui va grandir :** WordPress avec WooCommerce sur un bon hébergement (ou Shopify, voir [Shopify ou Wix](/articles/shopify-ou-wix-boutique-en-ligne/)).
-- **Vendre des formations ou des produits numériques :** ni l'un ni l'autre n'est idéal ; regardez plutôt [Systeme.io](/articles/avis-systeme-io/), gratuit pour démarrer.
+- **Vendre des formations ou des produits numériques :** ni l'un ni l'autre n'est idéal ; regardez plutôt [Systeme.io](/articles/avis-systeme-io/), gratuit pour démarrer (voir notre comparatif [Systeme.io ou Wix](/articles/systeme-io-ou-wix/)).
 
 ## Notre conseil
 

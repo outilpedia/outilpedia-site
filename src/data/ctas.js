@@ -46,6 +46,7 @@ export const ARTICLE_TOOL = {
   'accelerer-site-wordpress': 'cloudways',
   'theme-wordpress-leger': 'cloudways',
   'trouver-mots-cles-gratuitement': 'vidiq',
+  'systeme-io-ou-wix': 'systeme',
   'avis-systeme-io': 'systeme',
   'systeme-io-tutoriel-debutant': 'systeme',
   'creer-page-de-capture-gratuitement': 'systeme',
