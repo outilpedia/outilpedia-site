@@ -34,6 +34,7 @@ export const CARD_LABELS = {
   'meilleures-extensions-wordpress': ['Top 2027', 'Extensions WordPress'],
   'accelerer-site-wordpress': ['Guide', 'WordPress plus rapide'],
   'theme-wordpress-leger': ['Comparatif', 'Thèmes WordPress légers'],
+  'vendre-en-ligne-guide-complet': ['Guide', 'Vendre en ligne : par où commencer'],
   'systeme-io-ou-wix': ['Comparatif', 'Systeme.io vs Wix'],
   'avis-systeme-io': ['Avis', 'Systeme.io'],
   'systeme-io-tutoriel-debutant': ['Tutoriel', 'Systeme.io débutant'],

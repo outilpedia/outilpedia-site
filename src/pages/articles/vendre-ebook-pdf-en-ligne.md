@@ -11,6 +11,8 @@ methode: teste
 
 Un guide PDF, un ebook, une check-list ou un modèle : c'est le produit numérique le plus simple à créer et à vendre. Pas de stock, pas d'envoi, et une vente peut arriver pendant que vous dormez. Reste à choisir **où le vendre**, car les plateformes ne prennent pas du tout la même part.
 
+*Vous débutez ? Notre guide [Vendre en ligne quand on débute](/articles/vendre-en-ligne-guide-complet/) vous montre le chemin complet, étape par étape.*
+
 Nous vendons nous-mêmes nos guides PDF Outilpedia en ligne depuis décembre 2026. Voici les 4 options sérieuses, avec leurs vrais frais.
 
 ## Le comparatif en bref

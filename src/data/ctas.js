@@ -47,6 +47,7 @@ export const ARTICLE_TOOL = {
   'theme-wordpress-leger': 'cloudways',
   'trouver-mots-cles-gratuitement': 'vidiq',
   'systeme-io-ou-wix': 'systeme',
+  'vendre-en-ligne-guide-complet': 'systeme',
   'avis-systeme-io': 'systeme',
   'systeme-io-tutoriel-debutant': 'systeme',
   'creer-page-de-capture-gratuitement': 'systeme',

@@ -11,6 +11,8 @@ methode: teste
 
 Amazon KDP (Kindle Direct Publishing) permet à n'importe qui de publier un livre et de le vendre sur Amazon, **sans éditeur, sans stock et sans rien payer au départ**. Amazon imprime chaque exemplaire quand un client le commande, l'expédie, et vous verse une redevance.
 
+*Vous débutez ? Notre guide [Vendre en ligne quand on débute](/articles/vendre-en-ligne-guide-complet/) vous montre le chemin complet, étape par étape.*
+
 Nous ne parlons pas de KDP en théorie : **nous avons publié nos premiers livres le 1er novembre 2026**. Voici nos vrais chiffres, puis la méthode, étape par étape, et les règles 2026 qu'il faut connaître avant de commencer.
 
 ## Nos résultats après 6 semaines

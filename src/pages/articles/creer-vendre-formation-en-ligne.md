@@ -11,6 +11,8 @@ draft: false
 
 Vendre une formation en ligne est l'un des moyens les plus accessibles de gagner de l'argent sur internet : vous créez le contenu une fois, et vous pouvez le vendre des centaines de fois. Mais entre le choix du sujet, l'enregistrement, la plateforme et la vente, beaucoup de débutants se perdent. Voici comment **créer une formation en ligne** puis **vendre vos cours en ligne**, étape par étape, avec les outils adaptés à chaque budget (on peut démarrer pour moins de 50 €).
 
+*Vous débutez ? Notre guide [Vendre en ligne quand on débute](/articles/vendre-en-ligne-guide-complet/) vous montre le chemin complet, étape par étape.*
+
 <figure class="video">
 <div class="video-frame" data-yt="ptS0n3-gyUw"><a class="video-play" href="https://www.youtube.com/watch?v=ptS0n3-gyUw" title="Lire la vidéo" aria-label="Lire la vidéo : Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?"><img src="https://i.ytimg.com/vi/ptS0n3-gyUw/hqdefault.jpg" alt="Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
 <figcaption>En vidéo : Vendre sa formation en ligne avec 0 € : Systeme.io ou LearnyBox ?</figcaption>
