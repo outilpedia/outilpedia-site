@@ -53,6 +53,7 @@ export const ARTICLE_TOOL = {
   'creer-page-de-capture-gratuitement': 'systeme',
   'vendre-ebook-pdf-en-ligne': 'systeme',
   'avis-vidiq': 'vidiq',
+  'tutoriel-vidiq': 'vidiq',
   'vidiq-ou-tubebuddy': 'vidiq',
   'creer-chaine-youtube-faceless-ia': 'pictory',
   'creer-vendre-formation-en-ligne': 'systeme',

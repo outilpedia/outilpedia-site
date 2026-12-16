@@ -46,7 +46,7 @@ Ses outils principaux :
 
 ## Notre avis après usage
 
-vidIQ est **vraiment pratique**, mais **il faut un peu de temps pour maîtriser ses outils**. L'interface en propose beaucoup, et on peut vite s'y perdre au début. Notre conseil : commencez par **deux fonctions seulement**, la recherche de mots-clés et les idées de vidéos. Une fois à l'aise, explorez le suivi des concurrents et l'optimisation des titres.
+vidIQ est **vraiment pratique**, mais **il faut un peu de temps pour maîtriser ses outils**. L'interface en propose beaucoup, et on peut vite s'y perdre au début. Notre conseil : commencez par **deux fonctions seulement**, la recherche de mots-clés et les idées de vidéos. Une fois à l'aise, explorez le suivi des concurrents et l'optimisation des titres. Le pas à pas est dans notre [tutoriel vidIQ pour débutant](/articles/tutoriel-vidiq/).
 
 **Notre méthode pour choisir un sujet :**
 
