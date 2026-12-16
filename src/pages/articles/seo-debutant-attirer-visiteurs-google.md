@@ -13,8 +13,8 @@ Vous avez un site, un blog ou une boutique, mais personne ne le trouve sur Googl
 Voici la méthode, expliquée simplement, avec les outils gratuits pour démarrer et l'outil professionnel de référence, Semrush.
 
 <figure class="video">
-<div class="video-frame" data-yt="x8OH7lapoQ8"><a class="video-play" href="https://www.youtube.com/watch?v=x8OH7lapoQ8" title="Lire la vidéo" aria-label="Lire la vidéo : Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ"><img src="https://i.ytimg.com/vi/x8OH7lapoQ8/hqdefault.jpg" alt="Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
-<figcaption>En vidéo : Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ</figcaption>
+<div class="video-frame" data-yt="Gq32TZ2Eacs"><a class="video-play" href="https://www.youtube.com/watch?v=Gq32TZ2Eacs" title="Lire la vidéo" aria-label="Lire la vidéo : Être trouvé sur Google : la méthode gratuite pour un petit site (Search Console)"><img src="https://i.ytimg.com/vi/Gq32TZ2Eacs/hqdefault.jpg" alt="Être trouvé sur Google : la méthode gratuite pour un petit site (Search Console)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Être trouvé sur Google : la méthode gratuite pour un petit site (Search Console)</figcaption>
 </figure>
 
 ## Comment Google choisit les résultats

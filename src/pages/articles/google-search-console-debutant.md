@@ -12,6 +12,11 @@ methode: teste
 
 **Google Search Console** est un outil **gratuit** de Google qui montre comment votre site apparaît dans les résultats de recherche : sur quelles recherches il s'affiche, à quelle position, combien de personnes cliquent, et quelles pages posent problème. Si vous avez un site, c'est le premier outil à installer. Voici comment le mettre en place et, surtout, **comment s'en servir pour gagner des visiteurs**.
 
+<figure class="video">
+<div class="video-frame" data-yt="Gq32TZ2Eacs"><a class="video-play" href="https://www.youtube.com/watch?v=Gq32TZ2Eacs" title="Lire la vidéo" aria-label="Lire la vidéo : Être trouvé sur Google : la méthode gratuite pour un petit site (Search Console)"><img src="https://i.ytimg.com/vi/Gq32TZ2Eacs/hqdefault.jpg" alt="Être trouvé sur Google : la méthode gratuite pour un petit site (Search Console)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Être trouvé sur Google : la méthode gratuite pour un petit site (Search Console)</figcaption>
+</figure>
+
 ## En bref
 
 | Question | Réponse courte |
