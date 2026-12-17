@@ -56,6 +56,7 @@ export const CARD_LABELS = {
   'meilleure-voix-off-ia': ['Top 2026', 'Voix off IA'],
   'meilleurs-outils-ia-video': ['Top 2026', 'Outils IA vidéo'],
   'monetisation-youtube-2027': ['Guide', 'Monétisation YouTube 2027'],
+  'chiffres-cles-chaines-youtube-sans-visage': ['Chiffres', 'Chaînes sans visage'],
   'nordvpn-ou-nordpass': ['Comparatif', 'NordVPN vs NordPass'],
   'seo-debutant-attirer-visiteurs-google': ['Guide', 'SEO débutant'],
   'google-search-console-debutant': ['Guide', 'Search Console'],

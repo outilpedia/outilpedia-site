@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Avis InVideo AI : créer une vidéo complète avec une seule consigne, ça vaut le coup ?"
-seoTitle: "Avis InVideo AI 2027 : ça vaut le coup ? Notre test"
+seoTitle: "Avis InVideo AI 2027 : prix, limites, ça vaut le coup ?"
 description: "Notre avis sur InVideo AI : fonctionnement, points forts, limites, prix réels et pour qui c'est fait, notamment les chaînes sans visage."
 category: video-et-ia
 date: 2026-11-23
-updated: 2026-12-13
+updated: 2026-12-17
 draft: false
 methode: documente
 ---
@@ -58,7 +58,7 @@ C'est la grande différence avec un outil comme Pictory, où vous partez de votr
 | **Plus** | 24 $/mois en annuel (288 $/an), 60 $ au mois | Un créateur qui publie régulièrement (2 000 crédits/mois) |
 | **Max** | 60 $/mois en annuel (720 $/an), 150 $ au mois | Production intensive (5 000 crédits/mois) |
 
-*Prix relevés le 13 décembre 2026 sur le site officiel. Le paiement au mois coûte deux fois plus cher que l'annuel. InVideo modifie souvent ses offres et ses crédits : vérifiez sur son site avant de vous abonner. Le paiement annuel revient moins cher.*
+*Prix relevés le 13 décembre 2026 sur le site officiel, par utilisateur. Au mois, Starter coûte 2 fois plus cher qu'en annuel, Plus et Max 2,5 fois plus cher. Les crédits non utilisés ne sont pas reportés au mois suivant. InVideo modifie souvent ses offres : vérifiez sur son site avant de vous abonner.*
 
 ## InVideo AI ou Pictory ?
 

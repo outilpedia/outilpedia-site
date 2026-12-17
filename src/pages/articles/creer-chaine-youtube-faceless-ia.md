@@ -144,6 +144,8 @@ Une chaîne faceless peut aussi servir à vendre vos propres produits (formation
 <p><a class="btn" href="/formation-chaine-youtube-sans-visage/">Découvrir le guide (49 €) →</a></p>
 </div>
 
+Vous vous demandez si ce format marche vraiment ? Nous avons vérifié [les chiffres clés des chaînes sans visage](/articles/chiffres-cles-chaines-youtube-sans-visage/), source par source.
+
 ## Notre verdict
 
 Oui, on peut créer une chaîne YouTube de qualité **sans jamais apparaître à l'écran**, pour moins de 40 $ par mois. Mais ces outils ne remplacent pas votre regard : choisir les bons sujets, donner votre avis et vérifier vos informations restent indispensables. Utilisez l'IA comme un assistant, pas comme une usine à vidéos.
