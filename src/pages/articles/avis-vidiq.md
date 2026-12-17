@@ -8,12 +8,14 @@ rating: 8
 ratingItem: "vidIQ"
 ratingCategory: BusinessApplication
 date: 2026-11-21
-updated: 2026-12-13
+updated: 2026-12-17
 draft: false
 methode: teste
 ---
 
-**vidIQ** est l'un des outils les plus utilisés par les YouTubeurs pour trouver des idées de vidéos, choisir leurs mots-clés et optimiser leurs titres. On l'utilise pour choisir les sujets de notre chaîne. Voici notre avis.
+**vidIQ est un outil pour YouTube qui vous aide à trouver des sujets de vidéos que les gens cherchent, puis à choisir le bon titre.** Il s'utilise sur son site et avec une extension de navigateur qui ajoute des statistiques sur YouTube. On s'en sert pour choisir les sujets de notre chaîne.
+
+**Notre avis en une phrase :** la version gratuite vaut la peine d'être installée dès le premier jour ; l'abonnement, seulement quand vous publiez chaque semaine.
 
 <figure class="video">
 <div class="video-frame" data-yt="x8OH7lapoQ8"><a class="video-play" href="https://www.youtube.com/watch?v=x8OH7lapoQ8" title="Lire la vidéo" aria-label="Lire la vidéo : Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ"><img src="https://i.ytimg.com/vi/x8OH7lapoQ8/hqdefault.jpg" alt="Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -27,7 +29,7 @@ methode: teste
 | **Pour qui** | Toute chaîne YouTube qui veut des vues, en particulier les débutants et les chaînes sans visage |
 | **Le gros plus** | Savoir quels sujets les gens cherchent vraiment, avant de produire |
 | **Le principal défaut** | Il faut un peu de temps pour maîtriser tous ses outils |
-| **Prix** | Gratuit, puis Boost à 19 $/mois |
+| **Prix** | Gratuit, puis Boost à 19 $/mois (16,58 $/mois payé à l'année) |
 | **Notre note** | 8/10 |
 
 <p><a class="btn" href="/go/vidiq/avis-vidiq-texte" rel="sponsored nofollow" target="_blank">Essayer vidIQ gratuitement →</a></p>
@@ -57,15 +59,19 @@ vidIQ est **vraiment pratique**, mais **il faut un peu de temps pour maîtriser 
 
 ## Les prix de vidIQ
 
-| Offre | Prix | Pour qui |
-|---|---|---|
-| **Gratuit** | 0 $ | Démarrer, recherche de mots-clés de base |
-| **Boost** | 19 $/mois | Idées quotidiennes, optimisation avancée, plus de recherches |
-| **Max** | 49 $/mois | Chaînes qui publient beaucoup, fonctions complètes |
+| Offre | Au mois | À l'année | Crédits IA par mois | Pour qui |
+|---|---|---|---|---|
+| **Gratuit** | 0 $ | 0 $ | 150 | Démarrer, choisir ses premiers sujets |
+| **Boost** | 19 $ | 199 $ (16,58 $/mois) | 2 000 | Publier chaque semaine |
+| **Max** | 49 $ | 468 $ (39 $/mois) | 6 000 | Publier beaucoup, découper des Shorts |
 
 **La version gratuite suffit pour démarrer.** Passez à Boost quand vous publiez régulièrement et voulez plus d'idées et d'analyses. Le détail offre par offre : [vidIQ gratuit ou payant ?](/articles/vidiq-gratuit-ou-payant/)
 
-*Prix vérifiés le 21 novembre 2026.*
+*Prix publics en dollars, vérifiés le 17 décembre 2026 pour une chaîne. Le montant peut varier selon le pays. Le renouvellement est automatique et l'abonnement s'annule à tout moment.*
+
+### Que fait-on avec 150 crédits gratuits ?
+
+Les crédits servent aux outils d'IA (coach, miniatures, scripts). Au dernier relevé, un message au coach coûte 10 crédits et une miniature 22. Avec 150 crédits, vous avez donc **15 messages ou 6 miniatures par mois** : assez pour tester, pas pour travailler tous les jours. La recherche de sujets, elle, reste utilisable en gratuit, et c'est le plus important au début.
 
 ## Les points forts
 
@@ -79,6 +85,16 @@ vidIQ est **vraiment pratique**, mais **il faut un peu de temps pour maîtriser 
 - **Une prise en main un peu longue** au vu du nombre d'outils.
 - **Les scores restent des estimations** : ils aident à décider, ils ne garantissent pas des vues.
 - **Les meilleures fonctions sont payantes** (idées quotidiennes illimitées, analyses avancées).
+
+## Qui peut s'en passer ?
+
+- **Vous publiez une vidéo de temps en temps, pour le plaisir :** la barre de recherche de YouTube et notre [générateur de mots-clés gratuit](/outils/generateur-mots-cles/) suffisent.
+- **Vous avez déjà des centaines de vidéos à mettre à jour :** TubeBuddy est mieux équipé pour les modifications en masse.
+- **Vous cherchez un outil qui fait monter les vues tout seul :** il n'existe pas. vidIQ aide à choisir le sujet et le titre, le reste dépend de la vidéo.
+
+## Ce qu'en disent les autres utilisateurs
+
+Notre expérience ne vaut que pour une petite chaîne francophone. Pour comparer : sur [Capterra](https://www.capterra.fr/software/182133/vidiq), vidIQ obtient **4,3/5 sur 61 avis** (relevé le 17 décembre 2026). Les fonctionnalités y sont mieux notées (4,2) que le rapport qualité-prix et le support client (3,9 chacun). Cela rejoint notre conseil : profitez d'abord de la version gratuite, et ne payez que si vous vous en servez chaque semaine.
 
 ## Notre verdict
 
@@ -94,6 +110,12 @@ Un outil (site, application et extension de navigateur) qui vous aide à **chois
 ### vidIQ est-il sûr pour ma chaîne ?
 Oui. vidIQ fait partie des services **certifiés par YouTube** : il passe par la connexion officielle de Google et n'automatise rien d'interdit (pas de fausses vues ni de faux abonnés). Votre chaîne ne risque rien à l'utiliser.
 
+### Comment installer vidIQ ?
+Créez un compte gratuit avec votre compte Google, reliez votre chaîne, puis ajoutez l'extension à votre navigateur. Les statistiques apparaissent ensuite à côté des vidéos sur YouTube. Toutes les étapes sont dans notre [tutoriel vidIQ](/articles/tutoriel-vidiq/).
+
+### vidIQ marche-t-il en français ?
+Oui, la recherche de mots-clés accepte le français. Les volumes sont plus faibles qu'en anglais : comparez vos sujets entre eux plutôt que de regarder les chiffres seuls.
+
 ### vidIQ est-il gratuit ?
 Il existe une **version gratuite sans limite de durée**, suffisante pour la recherche de mots-clés de base. Les idées quotidiennes illimitées et les analyses avancées demandent l'offre Boost. Comparatif complet : [vidIQ gratuit ou payant](/articles/vidiq-gratuit-ou-payant/).
 
@@ -108,7 +130,11 @@ Oui : la recherche de sujets et le suivi des concurrents fonctionnent aussi pour
 ## Pour aller plus loin
 
 - [vidIQ gratuit ou payant : faut-il passer à Boost ou à Max ?](/articles/vidiq-gratuit-ou-payant/)
+- [Comment utiliser vidIQ : le tutoriel pour débutant](/articles/tutoriel-vidiq/)
+- [vidIQ ou TubeBuddy : lequel choisir ?](/articles/vidiq-ou-tubebuddy/)
 - [Trouver des mots-clés gratuitement : les outils et la méthode](/articles/trouver-mots-cles-gratuitement/)
 - [Monétisation YouTube en 2027 : ce qui change](/articles/monetisation-youtube-2027/)
 - [Créer une chaîne YouTube sans montrer son visage : les 4 outils IA qu'on utilise](/articles/creer-chaine-youtube-faceless-ia/)
 - [Avis ElevenLabs : la meilleure voix off IA en français ?](/articles/avis-elevenlabs/)
+
+*Transparence : nous sommes affiliés à vidIQ (commission si vous passez à une offre payante via nos liens, sans surcoût pour vous).*

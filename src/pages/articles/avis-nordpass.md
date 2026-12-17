@@ -5,6 +5,7 @@ seoTitle: "Avis NordPass 2027 : prix, offre gratuite et limites"
 description: "NordPass : ce que fait l'offre gratuite, les prix réels de Premium et Famille, la sécurité, les défauts à connaître et pour qui c'est le bon choix."
 category: securite-et-outils-pratiques
 date: 2026-12-06
+updated: 2026-12-17
 draft: false
 methode: documente
 ---
@@ -43,7 +44,7 @@ L'offre gratuite de NordPass est **sans limite de durée** et sans carte bancair
 
 - un nombre **illimité** de mots de passe et de notes ;
 - l'enregistrement et le remplissage automatiques ;
-- la synchronisation entre vos appareils ;
+- l'accès depuis vos différents appareils, mais un seul connecté à la fois ;
 - le générateur de mots de passe.
 
 **Sa vraie limite :** une seule session active à la fois. Si vous êtes connecté sur votre ordinateur et que vous ouvrez NordPass sur votre téléphone, la session de l'ordinateur se ferme. Pour une personne qui jongle sans arrêt entre plusieurs appareils, ça devient vite pénible. C'est la principale raison de passer à Premium.
