@@ -5,11 +5,16 @@ seoTitle: "VPN pour travailler en ligne : utile ou pas ? (2027)"
 description: "Wi-Fi public, comptes clients, paiements : à quoi sert vraiment un VPN quand on travaille en ligne, ses limites, et notre choix."
 category: securite-et-outils-pratiques
 date: 2026-11-22
-updated: 2026-12-11
+updated: 2026-12-18
 draft: false
 ---
 
 Vous gérez une chaîne YouTube, une boutique, des formations ou des clients depuis votre ordinateur ? Vos comptes en ligne sont votre outil de travail. Un **VPN** fait partie des protections simples qui évitent les mauvaises surprises. Il ne fait pas tout, et on vous dit aussi ce qu'il ne fait pas.
+
+<figure class="video">
+<div class="video-frame" data-yt="p3dqBEg-Ypg"><a class="video-play" href="https://www.youtube.com/watch?v=p3dqBEg-Ypg" title="Lire la vidéo" aria-label="Lire la vidéo : NordVPN ou NordPass : lequel prendre en premier ? (protéger ses comptes)"><img src="https://i.ytimg.com/vi/p3dqBEg-Ypg/hqdefault.jpg" alt="NordVPN ou NordPass : lequel prendre en premier ? (protéger ses comptes)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : NordVPN ou NordPass : lequel prendre en premier ? (protéger ses comptes)</figcaption>
+</figure>
 
 ## Un VPN, c'est quoi, en une phrase ?
 

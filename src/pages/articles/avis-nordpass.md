@@ -5,12 +5,17 @@ seoTitle: "Avis NordPass 2027 : prix, offre gratuite et limites"
 description: "NordPass : ce que fait l'offre gratuite, les prix réels de Premium et Famille, la sécurité, les défauts à connaître et pour qui c'est le bon choix."
 category: securite-et-outils-pratiques
 date: 2026-12-06
-updated: 2026-12-17
+updated: 2026-12-18
 draft: false
 methode: documente
 ---
 
 Un mot de passe différent et solide pour chaque site, sans avoir à les retenir : c'est la promesse d'un gestionnaire de mots de passe. **NordPass**, créé par l'équipe de NordVPN, est l'un des plus simples à prendre en main et l'un des moins chers. Voici ce que permet son offre gratuite, ce que coûte vraiment l'offre Premium, et les limites à connaître avant de vous abonner.
+
+<figure class="video">
+<div class="video-frame" data-yt="p3dqBEg-Ypg"><a class="video-play" href="https://www.youtube.com/watch?v=p3dqBEg-Ypg" title="Lire la vidéo" aria-label="Lire la vidéo : NordVPN ou NordPass : lequel prendre en premier ? (protéger ses comptes)"><img src="https://i.ytimg.com/vi/p3dqBEg-Ypg/hqdefault.jpg" alt="NordVPN ou NordPass : lequel prendre en premier ? (protéger ses comptes)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : NordVPN ou NordPass : lequel prendre en premier ? (protéger ses comptes)</figcaption>
+</figure>
 
 ## Notre avis en bref
 
