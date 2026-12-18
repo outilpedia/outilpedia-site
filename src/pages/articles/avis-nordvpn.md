@@ -132,6 +132,7 @@ Les réductions s'appliquent directement sur la page de commande, sans code à s
 
 ## À lire aussi
 
+- [Meilleur gestionnaire de mots de passe gratuit : lequel choisir, et comment quitter Chrome](/articles/meilleur-gestionnaire-mot-de-passe-gratuit/)
 - [Code promo NordVPN : comment payer le moins cher](/articles/code-promo-nordvpn/)
 - [NordVPN ou NordPass : lequel prendre en premier ?](/articles/nordvpn-ou-nordpass/)
 - [Norton VPN ou NordVPN : lequel choisir ?](/articles/norton-vpn-ou-nordvpn/)

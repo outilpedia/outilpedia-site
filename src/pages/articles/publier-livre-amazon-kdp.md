@@ -2,9 +2,10 @@
 layout: ../../layouts/Article.astro
 title: "Publier un livre sur Amazon KDP : le guide débutant, avec nos vrais chiffres"
 seoTitle: "Publier un livre sur Amazon KDP : guide + nos chiffres"
-description: "Comment publier un livre sur Amazon KDP en 2027 : les étapes, les redevances, les nouvelles règles sur l'IA et nos vrais résultats après 6 semaines, pub et erreurs comprises."
+description: "Publier un livre sur Amazon KDP en 2027 : les 7 étapes, ce que vous gagnez par exemplaire selon le prix, et nos vrais chiffres, pertes de pub comprises."
 category: vendre-en-ligne
 date: 2026-12-15
+updated: 2026-12-18
 draft: false
 methode: teste
 ---
@@ -43,7 +44,32 @@ Votre redevance = **taux de redevance × prix hors TVA − coût d'impression**.
 - Le taux est de **60 % si votre prix hors TVA est de 9,99 € ou plus**, et de **50 % en dessous**. Attention, c'est le piège classique : sur Amazon.fr, 9,99 € hors TVA donne **10,54 € TTC** affiché au client.
 - Le coût d'impression dépend du nombre de pages et de l'encre (noir et blanc ou couleur). KDP le calcule pour vous dans l'onglet « Droits et prix ».
 
-Conséquence pratique : un prix d'au moins **10,54 € TTC** est souvent le bon point de départ pour un livre de moins de 150 pages en noir et blanc. Nos livres papier sont affichés entre 9,99 € et 12,99 € TTC (l'un d'eux, à 9,99 € TTC, est resté à 50 % : le piège classique).
+**Ce que vous gagnez par exemplaire**, calculé avec le barème d'Amazon pour un livre broché en noir et blanc, format 6 × 9 pouces, vendu sur Amazon.fr (TVA à 5,5 %) :
+
+| Prix affiché (TTC) | Taux | Livre de 100 pages | Livre de 200 pages |
+|---|---|---|---|
+| 7,99 € | 50 % | 1,74 € | 0,64 € |
+| 9,99 € | 50 % | 2,68 € | 1,58 € |
+| **10,54 €** | **60 %** | **3,94 €** | **2,84 €** |
+| 11,99 € | 60 % | 4,77 € | 3,67 € |
+| 12,99 € | 60 % | 5,34 € | 4,24 € |
+| 14,99 € | 60 % | 6,48 € | 5,38 € |
+
+*Impression : 2,05 € de 24 à 110 pages, puis 0,75 € + 0,012 € par page. Montants arrondis, avant impôts. Vérifiez toujours avec le calculateur de KDP.*
+
+Regardez les lignes 2 et 3 : **55 centimes de plus sur le prix rapportent 1,26 € de plus par livre**, soit près de moitié en plus. Passer de 9,99 € à 10,54 € se fait en une minute, et l'écart reste faible pour l'acheteur. Nos livres papier sont affichés entre 9,99 € et 12,99 € TTC, et l'un d'eux, à 9,99 €, est resté à 50 % : nous sommes tombés dans le piège.
+
+### Combien de clics de pub pouvez-vous payer ?
+
+Divisez votre gain par exemplaire par le prix d'un clic. Pour un livre de 100 pages à 10,54 € (3,94 € de gain) :
+
+| Prix d'un clic | Clics payés avant de perdre de l'argent |
+|---|---|
+| 0,20 € | 19 |
+| 0,30 € | 13 |
+| 0,50 € | 7 |
+
+Si vous payez 0,30 € le clic, il faut donc **au moins une vente tous les 13 clics** pour ne rien perdre. C'est exigeant pour un livre sans avis, et c'est exactement ce qui nous a coûté cher en novembre.
 
 ### L'ebook Kindle
 
@@ -124,6 +150,10 @@ Pour un débutant, ce n'est pas un frein : **mieux vaut un bon livre par semaine
 ### Est-ce gratuit de publier sur Amazon KDP ?
 
 Oui. La création du compte et la publication sont gratuites. Amazon se paie en prenant sa part sur chaque vente, et retient le coût d'impression pour le papier. Seuls les exemplaires d'auteur que vous commandez sont payants.
+
+### Combien gagne-t-on par livre vendu sur Amazon KDP ?
+
+Pour un livre broché de 100 pages en noir et blanc : 2,68 € à 9,99 € TTC, 3,94 € à 10,54 € et 5,34 € à 12,99 €. Plus le livre est épais, plus l'impression réduit ce gain.
 
 ### Faut-il un numéro ISBN ?
 

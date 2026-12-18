@@ -143,6 +143,7 @@ Oui, avec toutes les plateformes. Wix propose même un assistant pour relier le 
 
 ## À lire aussi
 
+- [Accélérer un site WordPress : nos mesures et les 10 actions](/articles/accelerer-site-wordpress/)
 - [Trouver des mots-clés gratuitement : 7 outils et la méthode](/articles/trouver-mots-cles-gratuitement/)
 - [SEO pour débutants : attirer des visiteurs depuis Google](/articles/seo-debutant-attirer-visiteurs-google/)
 - [Les meilleures extensions WordPress en 2027](/articles/meilleures-extensions-wordpress/)

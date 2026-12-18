@@ -143,6 +143,7 @@ Le SEO n'a rien de magique : c'est **choisir les bons sujets, écrire le meilleu
 
 ## À lire aussi
 
+- [Accélérer un site WordPress : nos mesures et les 10 actions](/articles/accelerer-site-wordpress/)
 - [Générateur de mots-clés gratuit (sans inscription)](/outils/generateur-mots-cles/)
 - [Trouver des mots-clés gratuitement : 7 outils et la méthode](/articles/trouver-mots-cles-gratuitement/)
 - [Google Search Console pour débutants : le guide pas à pas](/articles/google-search-console-debutant/)

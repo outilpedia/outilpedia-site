@@ -2,14 +2,16 @@
 layout: ../../layouts/Article.astro
 title: "Comment accélérer un site WordPress en 2027 : 10 actions simples, sans coder"
 seoTitle: "Accélérer un site WordPress : 10 actions sans coder (2027)"
-description: "Site WordPress lent ? Les 10 actions qui le rendent vraiment plus rapide, par ordre d’efficacité : cache, images, PHP, thème, extensions, hébergement."
+description: "Site WordPress lent ? 10 actions classées par effet, avec nos mesures : 2 200 Ko réduits à 77 Ko par image, et un affichage passé de 6 à 1,6 seconde."
 category: creer-son-site
 date: 2026-12-05
-updated: 2026-12-14
+updated: 2026-12-18
 draft: false
 ---
 
 Un site lent perd des visiteurs avant même qu'ils aient lu une ligne, et Google le sait : la vitesse fait partie des signaux qu'il observe. La bonne nouvelle, c'est qu'un site WordPress se rend rapide **sans écrire une ligne de code**. Voici les 10 actions qui comptent vraiment, **classées par ordre d'efficacité** : commencez par le haut de la liste.
+
+**Si vous ne faites que deux choses aujourd'hui : activez un cache et réduisez vos images.** Sur notre propre site, adapter la taille de nos images a fait passer l'affichage de la page d'accueil de **6 secondes à 1,6 seconde**. Nos mesures sont à l'étape 3.
 
 ## Le résumé : par où commencer
 
@@ -68,11 +70,34 @@ Sur la plupart des sites lents, ce sont les images qui pèsent le plus lourd. Tr
 2. **Convertir au format WebP**, bien plus léger que le JPEG, à qualité égale. L'extension gratuite **Converter for Media** le fait automatiquement pour toutes vos images.
 3. **Compresser** : Imagify ou ShortPixel réduisent encore le poids (avec un quota gratuit chaque mois).
 
-Sur un blog rempli de photos, cette seule étape peut diviser le poids des pages par deux ou plus.
+### Nos mesures : ce que l'on gagne vraiment
+
+Nous avons pris 3 de nos propres images (deux miniatures et un fond de vidéo, de 1 672 à 1 920 pixels de large) et mesuré leur poids moyen à chaque étape :
+
+| Version de l'image | Poids moyen | Par rapport à l'original |
+|---|---|---|
+| PNG d'origine | 2 200 Ko | — |
+| Convertie en JPEG, même taille | 236 Ko | 9 fois plus légère |
+| Convertie en WebP, même taille | 120 Ko | 18 fois plus légère |
+| WebP, réduite à 1 200 pixels | 77 Ko | 29 fois plus légère |
+| WebP, réduite à 800 pixels (téléphone) | 47 Ko | 47 fois plus légère |
+
+*Mesure faite le 18 décembre 2026, qualité 85 pour le JPEG et 80 pour le WebP. Vos résultats dépendront de vos images : une photo déjà en JPEG gagnera moins qu'un PNG.*
+
+**Le coupable le plus fréquent est donc le PNG.** Gardez ce format pour les logos et les captures d'écran avec du texte, jamais pour une photo.
+
+**Le résultat sur un vrai site :** l'image d'accueil d'Outilpedia pesait 140 Ko en 1 200 pixels, même sur téléphone. Nous avons ajouté une version de 800 pixels à 60 Ko. Dans notre navigateur, le contenu principal s'affichait en 6 secondes avant, et en 1,6 seconde après. Outilpedia n'est pas sous WordPress, mais la règle est la même : **c'est la grande image du haut de page qu'il faut traiter en premier**. WordPress crée déjà plusieurs tailles de chaque image : vérifiez que votre thème utilise la bonne.
 
 ## 4. Passer à une version récente de PHP
 
-PHP est le langage qui fait tourner WordPress sur le serveur. Les versions récentes sont nettement plus rapides et reçoivent encore des correctifs de sécurité. WordPress recommande aujourd'hui **PHP 8.3 ou plus récent**.
+PHP est le langage qui fait tourner WordPress sur le serveur. Les versions récentes sont nettement plus rapides et reçoivent encore des correctifs de sécurité. WordPress recommande aujourd'hui **PHP 8.3 ou plus récent**. Si votre hébergeur le propose, prenez directement **PHP 8.4**, la version que l'équipe Hébergement de WordPress conseille pour les sites en ligne.
+
+| Votre version | Que faire |
+|---|---|
+| 7.4 à 8.1 | Plus aucun correctif de sécurité : changez dès que possible |
+| 8.2 | Correctifs de sécurité jusqu'au **31 décembre 2026** : changez maintenant |
+| 8.3 | Correctifs de sécurité jusqu'à fin 2027 : correct |
+| 8.4 ou 8.5 | À jour : 8.4 est le choix le plus sûr pour vos extensions |
 
 Où le changer : dans le panneau de votre hébergeur (cPanel, hPanel, ou les réglages du serveur chez Cloudways). Dans WordPress, **Outils › Santé du site** vous indique la version utilisée et vous alerte si elle est trop ancienne.
 
@@ -133,16 +158,20 @@ La solution est de passer à un **hébergement cloud géré**, comme **Cloudways
 
 ## Questions fréquentes
 
-**Combien de temps doit mettre un site à charger ?**
+### Combien de temps doit mettre un site à charger ?
+
 Visez un contenu principal affiché en moins de **2,5 secondes** sur mobile (le seuil « bon » du LCP selon Google). En dessous de 2 secondes, la plupart des visiteurs ne remarquent plus la lenteur.
 
-**Un site lent est-il pénalisé par Google ?**
+### Un site lent est-il pénalisé par Google ?
+
 La vitesse fait partie des signaux de l'expérience de page que Google prend en compte, mais la qualité du contenu reste le critère principal. Un site rapide n'arrive pas premier grâce à sa vitesse seule, mais un site très lent perd des visiteurs, et donc des ventes.
 
-**Faut-il payer WP Rocket ?**
+### Faut-il payer WP Rocket ?
+
 Pas si votre hébergeur fournit déjà une bonne extension de cache (Breeze chez Cloudways, LiteSpeed Cache sur les serveurs LiteSpeed). WP Rocket est surtout utile quand l'hébergeur ne propose rien, ou si vous voulez tout régler en quelques cases.
 
-**Mon site est rapide sur ordinateur mais lent sur téléphone : pourquoi ?**
+### Mon site est rapide sur ordinateur mais lent sur téléphone : pourquoi ?
+
 Les téléphones ont des processeurs moins puissants et des connexions plus variables. PageSpeed Insights simule même un téléphone moyen sur une connexion lente. Les images trop lourdes et les scripts (vidéos intégrées, publicités, outils de chat) sont presque toujours en cause.
 
 ## Notre recommandation

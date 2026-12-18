@@ -107,6 +107,7 @@ Si vous hésitez encore, posez-vous une seule question : **voulez-vous louer ou 
 
 ## À lire aussi
 
+- [Accélérer un site WordPress : nos mesures et les 10 actions](/articles/accelerer-site-wordpress/)
 - [Serveur cloud WordPress : dédié, mutualisé ou géré ?](/articles/serveur-cloud-wordpress/)
 - [Thème WordPress léger : lequel choisir en 2027 ?](/articles/theme-wordpress-leger/)
 - [Les meilleures extensions WordPress en 2027 : les 9 indispensables](/articles/meilleures-extensions-wordpress/)

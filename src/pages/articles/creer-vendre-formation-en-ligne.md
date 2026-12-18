@@ -145,6 +145,7 @@ Oui : enregistrement d'écran, diapositives commentées et voix off suffisent. S
 
 ## Pour aller plus loin
 
+- [Publier un livre sur Amazon KDP : ce que vous gagnez par exemplaire](/articles/publier-livre-amazon-kdp/)
 - [Avis Systeme.io](/articles/avis-systeme-io/)
 - [Systeme.io ou LearnyBox : lequel choisir ?](/articles/systeme-io-ou-learnybox/)
 - [Avis ElevenLabs : la voix off IA](/articles/avis-elevenlabs/)
