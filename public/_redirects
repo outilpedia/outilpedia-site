@@ -12,6 +12,7 @@
 /nordpass  https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927&aff_sub=outilpedia  302
 /opusclip  https://opus.pro/?via=francis&utm_source=outilpedia  302
 /submagic  https://submagic.co/?via=outilpedia&utm_source=outilpedia  302
+/fliki  https://fliki.ai/?via=outilpedia&utm_source=outilpedia  302
 /guide-youtube  https://outilpedia.gumroad.com/l/guide-gratuit-youtube-2027  302
 /checklist-formation  https://outilpedia.gumroad.com/l/check-list-formation-en-ligne  302
 /checklist-wordpress  https://outilpedia.gumroad.com/l/check-list-securite-wordpress  302
@@ -30,5 +31,6 @@
 /go/nordpass/:src  https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927&aff_sub=:src  302
 /go/opusclip/:src  https://opus.pro/?via=francis&utm_source=:src  302
 /go/submagic/:src  https://submagic.co/?via=outilpedia&fp_sid=:src&utm_source=:src  302
+/go/fliki/:src  https://fliki.ai/?via=outilpedia&utm_source=:src  302
 /pack  https://affiliation-fw.systeme.io/pack-demarrage?utm_source=outilpedia  302
 /formation-gratuite  https://affiliation-fw.systeme.io/formation-gratuite-youtube?utm_source=outilpedia  302
