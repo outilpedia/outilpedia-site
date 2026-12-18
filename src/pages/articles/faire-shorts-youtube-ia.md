@@ -67,7 +67,7 @@ Ces outils sont pratiques pour un plan d'illustration ou un Short ponctuel. Pour
 ## Les erreurs qui tuent un Short
 
 - **Une introduction lente.** Pas de « Bonjour à tous » : la promesse doit arriver dans la première seconde.
-- **Pas de sous-titres.** Une grande partie des Shorts est regardée sans le son.
+- **Pas de sous-titres.** Une grande partie des Shorts est regardée sans le son. Si votre clip est déjà monté, <a href="/go/submagic/faire-shorts-youtube-ia" rel="sponsored nofollow" target="_blank">Submagic</a> ajoute des sous-titres animés en français (essai gratuit sans carte bancaire).
 - **Des Shorts sans lien avec la chaîne.** Un Short viral sur un autre sujet attire des abonnés qui ne regarderont jamais vos vidéos longues.
 - **Tout automatiser sans relire.** C'est le meilleur moyen de tomber dans le « contenu répétitif » que YouTube ne monétise pas.
 - **Publier puis disparaître.** Le rythme compte plus que la perfection : mieux vaut un Short correct par jour que dix Shorts parfaits un seul mois.
