@@ -135,7 +135,7 @@ Vous pouvez ensuite relier votre propre nom de domaine pour un rendu plus profes
 
 ## Les 5 blocages que nous avons rencontrés
 
-Voici, sans les cacher, les petits problèmes tombés sur nous en montant nos tunnels. Vérifiez-les avant de partager votre lien.
+Voici les petits problèmes rencontrés en montant nos tunnels. Vérifiez-les avant de partager votre lien.
 
 | Ce qui s'est passé | La solution |
 |---|---|
@@ -145,7 +145,7 @@ Voici, sans les cacher, les petits problèmes tombés sur nous en montant nos tu
 | La page de remerciement s'appelait « Opt-in thank you page » dans l'onglet du navigateur | Changer le titre SEO de chaque page |
 | La page de remerciement pouvait être trouvée sur Google, donc le cadeau sans inscription | La masquer aux moteurs de recherche dans ses réglages |
 
-**L'astuce pour tester :** avec Gmail, ajoutez « +test » à votre adresse (prenom+test@gmail.com). Systeme.io y voit un nouveau contact, et vous recevez tout dans votre boîte habituelle. Lors de notre test, l'e-mail de bienvenue est arrivé dans la boîte principale, pas dans l'onglet Promotions. Supprimez ensuite ces contacts de test.
+**L'astuce pour tester :** avec Gmail, ajoutez « +test » à votre adresse (`prenom+test@gmail.com`). Systeme.io y voit un nouveau contact, et vous recevez tout dans votre boîte habituelle. Lors de notre test, l'e-mail de bienvenue est arrivé dans la boîte principale, pas dans l'onglet Promotions. Supprimez ensuite ces contacts de test.
 
 ## Les 5 erreurs à éviter
 
