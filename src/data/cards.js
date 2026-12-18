@@ -54,7 +54,7 @@ export const CARD_LABELS = {
   'meilleur-createur-site-internet': ['Comparatif', 'Wix vs Hostinger vs Systeme.io'],
   'meilleure-plateforme-vendre-formation-en-ligne': ['Top 2026', 'Plateformes de formation'],
   'meilleure-voix-off-ia': ['Top 2026', 'Voix off IA'],
-  'meilleurs-outils-ia-video': ['Top 2026', 'Outils IA vidéo'],
+  'meilleurs-outils-ia-video': ['Top 2027', 'Outils IA vidéo'],
   'monetisation-youtube-2027': ['Guide', 'Monétisation YouTube 2027'],
   'chiffres-cles-chaines-youtube-sans-visage': ['Chiffres', 'Chaînes sans visage'],
   'nordvpn-ou-nordpass': ['Comparatif', 'NordVPN vs NordPass'],

@@ -5,11 +5,18 @@ seoTitle: "Quelle IA pour créer des vidéos et le montage ? (2027)"
 description: "Quelle IA pour créer des vidéos ou faire le montage ? Script, voix off, montage automatique, idées : les meilleurs outils IA, leurs prix réels et notre méthode."
 category: video-et-ia
 date: 2026-11-24
-updated: 2026-12-13
+updated: 2026-12-18
 draft: false
 ---
 
-Créer une vidéo de qualité demandait autrefois une caméra, un micro, des heures de montage et parfois toute une équipe. En 2026, **l'intelligence artificielle** permet de tout faire seul, sans même apparaître à l'écran. Voici les meilleurs outils IA pour chaque étape de la création d'une vidéo, ceux que nous utilisons et ceux que nous recommandons.
+**Quelle IA pour créer des vidéos ?** La réponse dépend de votre point de départ :
+
+- **Vous avez un texte ou un script** : Pictory. Il le découpe en scènes, ajoute les images, la voix et les sous-titres (dès 25 $ par mois en annuel).
+- **Vous n'avez qu'une idée** : InVideo AI. Il écrit le script et monte la vidéo à partir d'une consigne (dès 10 $ par mois en annuel).
+- **Vous avez déjà une vidéo longue** : OpusClip. Il en tire des Shorts verticaux sous-titrés (offre gratuite avec filigrane).
+- **Vous avez un budget de zéro** : CapCut, gratuit, mais le montage se fait à la main.
+
+Aucun de ces outils ne remplace un bon sujet ni un script relu par vous. Voici la méthode complète, étape par étape, avec les prix vérifiés en décembre 2026 et le nombre de minutes que vous obtenez vraiment.
 
 <figure class="video">
 <div class="video-frame" data-yt="ZKp1w-ZDmaY"><a class="video-play" href="https://www.youtube.com/watch?v=ZKp1w-ZDmaY" title="Lire la vidéo" aria-label="Lire la vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise"><img src="https://i.ytimg.com/vi/ZKp1w-ZDmaY/hqdefault.jpg" alt="Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -22,13 +29,13 @@ Une vidéo se fabrique en cinq étapes, et chacune a son outil :
 
 | Étape | Outil recommandé | Prix de départ |
 |---|---|---|
-| 1. Trouver une idée qui marche | **vidIQ** | Gratuit, puis offres payantes |
+| 1. Trouver une idée qui marche | **vidIQ** | Gratuit, puis 19 $/mois |
 | 2. Écrire le script | Un assistant IA (ChatGPT, Claude…) | Gratuit pour démarrer |
 | 3. Créer la voix off | **ElevenLabs** | Gratuit, puis 6 $/mois |
-| 4. Monter la vidéo | **Pictory** ou **InVideo AI** | Essai gratuit, puis environ 10 à 29 $/mois |
+| 4. Monter la vidéo | **Pictory** ou **InVideo AI** | Essai ou offre gratuite, puis 29 $/mois (Pictory) ou 20 $/mois (InVideo AI) |
 | 5. Créer la miniature | Un générateur d'images IA + Canva | Gratuit pour démarrer |
 
-*Prix relevés le 24 novembre 2026.*
+*Prix au mois, en dollars et hors taxes, relevés en décembre 2026. L'abonnement annuel coûte moins cher.*
 
 ## 1. vidIQ : trouver des idées de vidéos qui marchent
 
@@ -44,7 +51,9 @@ Un assistant comme ChatGPT ou Claude aide à structurer un script, trouver une a
 
 ## 3. ElevenLabs : la voix off
 
-Pour une voix off naturelle en français, **ElevenLabs** est la référence. On colle son texte, on choisit une voix, et l'on obtient un fichier audio prêt à monter. L'offre Starter, à 6 $ par mois, inclut la licence commerciale indispensable pour une chaîne monétisée.
+Pour une voix off naturelle en français, **ElevenLabs** est la référence. On colle son texte, on choisit une voix, et l'on obtient un fichier audio prêt à monter. L'offre Starter, à 6 $ par mois (1 $ le premier mois), inclut la licence commerciale indispensable pour une chaîne monétisée.
+
+À savoir avant de payer deux abonnements : Pictory contient déjà des voix ElevenLabs, dans la limite d'un quota. Commencez avec elles, et ne prenez ElevenLabs à part que si vous manquez de minutes ou si vous voulez plus de réglages.
 
 <p><a class="btn" href="/go/elevenlabs/meilleurs-outils-ia-video-texte" rel="sponsored nofollow" target="_blank">Tester ElevenLabs gratuitement →</a></p>
 
@@ -73,9 +82,11 @@ Tout dépend de ce que vous avez au départ :
 - **Vous avez déjà une vidéo longue** et voulez en tirer des Shorts : OpusClip repère les meilleurs passages, recadre en vertical et ajoute les sous-titres ([avis OpusClip](/articles/avis-opusclip/)).
 - **Vous voulez monter vous-même** avec de l'aide : un éditeur classique avec fonctions IA (sous-titres automatiques, suppression des silences) suffit, et beaucoup ont une version gratuite.
 
-## Et les IA qui créent une vidéo à partir d'une phrase (Veo, Kling, Sora) ?
+## Et les IA qui créent une vidéo à partir d'une phrase (Veo, Kling) ?
 
-Ces générateurs créent des plans de quelques secondes à partir d'un texte. Ils sont impressionnants pour une illustration ou une publicité courte, mais ne remplacent pas une chaîne de production : une vidéo YouTube de 8 à 12 minutes demande un script, une voix et un montage cohérents. Ils peuvent compléter Pictory pour quelques plans originaux, pas le remplacer.
+Si vous cherchez **Sora**, l'outil d'OpenAI : il n'est plus disponible. Le site et l'application ont fermé le 26 avril 2026 ([annonce d'OpenAI](https://help.openai.com/en/articles/20001152-sora-discontinuation)). Méfiez-vous des sites qui vendent encore un « accès à Sora ».
+
+Les autres générateurs, comme Veo ou Kling, créent des plans de quelques secondes à partir d'un texte. Ils sont impressionnants pour une illustration ou une publicité courte, mais ne remplacent pas une chaîne de production : une vidéo YouTube de 8 à 12 minutes demande un script, une voix et un montage cohérents. Ils peuvent compléter Pictory pour quelques plans originaux, pas le remplacer.
 
 ## Quelle IA choisir selon votre besoin ?
 
@@ -109,13 +120,17 @@ Oui, pour tester : vidIQ a une offre gratuite, ElevenLabs aussi, InVideo AI prop
 
 ## Combien ça coûte au total ?
 
-| Budget | Outils | Coût mensuel approximatif |
+| Votre rythme | Outils | Coût par mois (en annuel pour Pictory) |
 |---|---|---|
-| **Tester gratuitement** | Offres gratuites de vidIQ, ElevenLabs, InVideo ou essai Pictory | 0 € (vidéos non monétisables avec certaines offres gratuites) |
-| **Démarrer sérieusement** | ElevenLabs Starter + Pictory Starter (annuel) | environ 31 $ |
-| **Produire beaucoup** | ElevenLabs Creator + Pictory Professional (annuel) + vidIQ payant | à partir d'environ 60 à 80 $ |
+| **Tester** | Offres gratuites de vidIQ, ElevenLabs et InVideo AI, ou essai de Pictory | 0 $ (filigrane, pas d'usage commercial avec la voix gratuite) |
+| **Une vidéo de 6 minutes par semaine** | Pictory Starter, avec ses voix incluses | 25 $ |
+| **La même chose, avec une voix à part** | Pictory Starter + ElevenLabs Starter | 31 $ |
+| **Deux vidéos de 8 minutes par semaine** | Pictory Professional + ElevenLabs Creator | 57 $ |
+| **Le même rythme, avec la recherche de sujets** | Les deux précédents + vidIQ Boost au mois | 76 $ |
 
-Pour une chaîne qui publie une à deux vidéos par semaine, **une trentaine de dollars par mois** suffisent. C'est beaucoup moins qu'un monteur ou un comédien voix off.
+**Le piège, ce sont les minutes.** Pictory Starter donne 30 minutes de vidéo par mois. Une vidéo de 6 minutes par semaine en consomme environ 26 : cela passe. Deux vidéos de 8 minutes par semaine en demandent près de 70 : il faut l'offre Professional (90 minutes). Comptez vos minutes avant de choisir, et gardez une marge pour les versions à refaire.
+
+Avec notre code **OUTILPEDIA**, Pictory baisse encore de 20 % : le détail est dans [le calcul du code promo](/articles/code-promo-pictory/).
 
 ## Questions fréquentes
 
@@ -127,6 +142,9 @@ Pictory si vous partez d'un script, OpusClip pour découper une vidéo longue en
 
 ### Peut-on monétiser une vidéo faite avec l'IA ?
 Oui, si elle est originale et apporte une vraie valeur. YouTube refuse de monétiser le contenu répétitif ou produit en masse. Les règles sont détaillées dans [Monétisation YouTube 2027](/articles/monetisation-youtube-2027/).
+
+### Sora est-il encore disponible ?
+Non. OpenAI a fermé le site et l'application le 26 avril 2026. Pour générer de courts plans à partir d'un texte, regardez plutôt Veo ou Kling ; pour une vidéo complète, Pictory ou InVideo AI.
 
 ### Faut-il un avatar IA ?
 Non, une voix off et des images suffisent pour la plupart des chaînes sans visage. Si votre format a besoin d'un présentateur, comparez [HeyGen et Synthesia](/articles/heygen-ou-synthesia/).
