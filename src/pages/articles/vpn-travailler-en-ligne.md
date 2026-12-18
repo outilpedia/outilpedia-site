@@ -90,6 +90,7 @@ Un VPN n'est pas obligatoire pour tout le monde, mais dès que vous travaillez s
 
 - [Avis NordVPN 2027 : ce qu'il faut savoir avant de payer](/articles/avis-nordvpn/)
 - [Norton VPN ou NordVPN : lequel choisir ?](/articles/norton-vpn-ou-nordvpn/)
+- [Code promo NordVPN : nos 5 codes testés](/articles/code-promo-nordvpn/)
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [SEO pour débutant : attirer des visiteurs depuis Google](/articles/seo-debutant-attirer-visiteurs-google/)
 - [NordVPN ou NordPass : lequel choisir ?](/articles/nordvpn-ou-nordpass/)

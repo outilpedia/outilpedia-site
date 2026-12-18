@@ -148,5 +148,6 @@ Systeme.io pour démarrer sans budget, LearnyBox pour une académie de formation
 
 ## À lire aussi
 
+- [Vendre ses cours en ligne : ce qu'il reste après 1, 5 ou 20 ventes, plateforme par plateforme](/articles/meilleure-plateforme-vendre-formation-en-ligne/)
 - [Créer un tunnel de vente gratuit avec Systeme.io : le tutoriel pas à pas](/articles/tutoriel-tunnel-vente-systeme-io/)
 - [Créer et vendre sa première formation en ligne](/articles/creer-vendre-formation-en-ligne/)

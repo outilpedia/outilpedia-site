@@ -2,14 +2,14 @@
 layout: ../../layouts/Article.astro
 title: "Meilleure plateforme pour vendre ses formations en ligne : le comparatif 2027"
 seoTitle: "Site pour vendre ses cours en ligne : 5 plateformes 2027"
-description: "Systeme.io, LearnyBox, Podia, Teachable ou Kajabi ? Prix réels, commissions sur les ventes et pour qui : la bonne plateforme pour vendre vos cours."
+description: "Systeme.io, LearnyBox, Podia, Teachable ou Kajabi ? Ce qu'il vous reste vraiment après 1, 5 ou 20 ventes par mois, calculé pour chaque plateforme."
 category: vendre-en-ligne
 date: 2026-11-26
-updated: 2026-12-13
+updated: 2026-12-18
 draft: false
 ---
 
-Vous avez une compétence à transmettre et vous voulez **vendre vos cours en ligne** ? Il vous faut une plateforme qui héberge vos vidéos, encaisse les paiements et donne accès à vos élèves. Il en existe des dizaines, avec des prix qui vont de 0 à plus de 400 $ par mois. Voici les 5 plus utilisées, comparées sans détour, pour choisir la bonne dès le départ.
+Vous avez une compétence à transmettre et vous voulez **vendre vos cours en ligne** ? Il vous faut une plateforme qui héberge vos vidéos, encaisse les paiements et donne accès à vos élèves. Il en existe des dizaines, avec des prix qui vont de 0 à plus de 400 $ par mois. En voici 5, comparées sur une question simple : **combien vous reste-t-il à la fin du mois ?**
 
 Nous utilisons Systeme.io. Les autres plateformes, nous les avons étudiées à partir de leurs offres et de leur documentation officielles. On vous le précise pour que vous sachiez d'où vient chaque avis.
 
@@ -38,15 +38,37 @@ Avant de regarder les noms, posez-vous 4 questions :
 |---|---|---|---|---|---|
 | **Systeme.io** | Oui, sans limite de durée | 17 €/mois | 0 % | Oui (outil français) | Débutants, petits budgets |
 | **LearnyBox** | Oui, limitée (1 000 € de ventes) | 39 € HT/mois (33 € HT en annuel) | 0 % | Oui (outil français) | Formateurs établis, organismes de formation |
-| **Podia** | Non (essai gratuit) | 49 $/mois (42 $ en annuel) | 5 % sur l'offre d'entrée, 0 % au-dessus | Interface en anglais | Créateurs anglophones, produits variés |
+| **Podia** | Non (essai de 14 jours) | 49 $/mois (42 $ en annuel) | 5 % sur l'offre d'entrée, 0 % au-dessus | Interface en anglais | Créateurs anglophones, produits variés |
 | **Teachable** | Non (essai de 7 jours) | 39 $/mois (29 $ en annuel) | 7,5 % sur l'offre d'entrée, 0 % au-dessus | Interface en anglais | Cours vidéo classiques, marché américain |
-| **Kajabi** | Non (essai gratuit) | 179 $/mois (143 $ en annuel) | 0 % | Interface en anglais | Business déjà rentable, gros volume |
+| **Kajabi** | Non (essai de 14 jours) | 179 $/mois (143 $ en annuel) | 0 %, mais 2 % si vous utilisez un autre système de paiement que le sien | Interface en anglais | Business déjà rentable, gros volume |
 
-*Prix relevés le 26 novembre 2026 sur les sites officiels et les guides tarifaires récents. Les prix en dollars s'entendent hors taxes ; les frais de paiement (Stripe, PayPal) s'ajoutent partout.*
+*Prix vérifiés le 18 décembre 2026 sur les sites officiels. Les prix en dollars s'entendent hors taxes ; les frais de paiement (Stripe, PayPal) s'ajoutent partout.*
+
+## Ce qu'il vous reste vraiment chaque mois
+
+Nous avons fait le calcul pour une formation vendue 97 (euros ou dollars, selon la plateforme), avec la première offre payante au mois, abonnement et commission déduits :
+
+| Plateforme | 1 vente par mois | 5 ventes par mois | 20 ventes par mois |
+|---|---|---|---|
+| **Chiffre d'affaires** | 97 | 485 | 1 940 |
+| **Systeme.io** (gratuit) | **97 €** | **485 €** | **1 940 €** |
+| **LearnyBox Launch** (39 € HT) | 58 € | 446 € | 1 901 € |
+| **Podia Mover** (49 $ + 5 %) | 43 $ | 412 $ | 1 794 $ |
+| **Teachable Starter** (39 $ + 7,5 %) | 51 $ | 410 $ | 1 756 $ |
+| **Kajabi Basic** (179 $) | -82 $ | 306 $ | 1 761 $ |
+
+*Avant frais de paiement, impôts et TVA. Arrondi à l'unité.*
+
+Ce que le tableau montre :
+
+- **À une vente par mois, Kajabi vous fait perdre de l'argent.** L'abonnement pèse plus que la commission tant que vous vendez peu.
+- **La commission finit par coûter plus cher que l'offre du dessus.** Chez Teachable, passez de Starter à Builder (89 $, 0 %) dès environ 670 $ de ventes par mois. Chez Podia, passez de Mover à Shaker (99 $, 0 %) dès environ 1 000 $.
+- **L'offre gratuite de LearnyBox s'arrête à 1 000 € de ventes**, soit 10 formations à 97 €. Au-delà, il faut passer à une offre payante, sinon le compte est suspendu après un préavis de 7 jours.
+- **Systeme.io gratuit a d'autres limites** : une formation, une campagne d'e-mails et une seule règle d'automatisation. Si vous passez à Startup (17 €), il vous reste encore 468 € pour 5 ventes.
 
 ## 1. Systeme.io : la meilleure pour démarrer sans budget
 
-C'est notre premier choix pour un débutant francophone. Systeme.io réunit **pages de vente, emailing, formations, paiements et affiliation** dans un seul outil, avec une offre gratuite qui permet déjà de vendre : 2 000 contacts, 3 tunnels de vente, 1 formation et **0 % de commission** sur vos ventes. Les offres payantes coûtent 17, 47 et 97 € par mois.
+C'est notre premier choix pour un débutant francophone. Systeme.io réunit **pages de vente, emailing, formations, paiements et affiliation** dans un seul outil, avec une offre gratuite qui permet déjà de vendre : 2 000 contacts, 3 tunnels de vente, 1 formation et **0 % de commission** sur vos ventes. Les offres payantes coûtent 17, 47 et 97 € par mois. Avant de choisir, lisez [les vraies limites de l'offre gratuite](/articles/systeme-io-gratuit-limites/).
 
 **Notre avis après usage :** imbattable sur le prix. En revanche, l'outil demande vraiment une prise en main : comptez quelques heures pour comprendre la logique des tunnels et des automatisations.
 
@@ -74,13 +96,13 @@ Podia est appréciée pour sa simplicité : formations, téléchargements, webin
 
 ## 4. Teachable : le classique américain
 
-Teachable est l'une des plus anciennes plateformes de cours en ligne. Ses offres coûtent 39, 89 et 189 $ par mois (29, 69 et 139 $ en annuel). Attention : l'offre Starter prend **7,5 % de chaque vente** et limite le nombre de produits publiés. Il faut passer à l'offre Builder pour supprimer cette commission.
+Teachable est l'une des plus anciennes plateformes de cours en ligne. Ses offres coûtent 39, 89 et 189 $ par mois (29, 69 et 139 $ en annuel). Attention : l'offre Starter prend **7,5 % de chaque vente** et se limite à 5 produits. Il faut passer à l'offre Builder pour supprimer cette commission.
 
 **Pour qui :** des cours vidéo classiques vendus surtout aux États-Unis. Pour un débutant francophone, le rapport qualité-prix est moins bon.
 
 ## 5. Kajabi : la Rolls, avec un prix de Rolls
 
-Kajabi est très complète (site, tunnels, e-mails, communauté, coaching, application mobile en option), sans commission sur les ventes. Mais elle a augmenté ses prix en janvier 2026 : **179 $ par mois** pour l'offre Basic (143 $ en annuel), jusqu'à 499 $ pour l'offre Pro.
+Kajabi est très complète (site, tunnels, e-mails, communauté, coaching, application mobile en option), sans commission sur les ventes si vous gardez son système de paiement. Avec un autre, elle prélève 2 % sur l'offre Basic. Cette offre est aussi limitée à 5 produits et 2 500 contacts. Kajabi a augmenté ses prix en janvier 2026 : **179 $ par mois** pour l'offre Basic (143 $ en annuel), jusqu'à 499 $ pour l'offre Pro.
 
 **Pour qui :** un formateur qui génère déjà plusieurs milliers d'euros par mois et veut tout centraliser. Pour démarrer, c'est beaucoup trop cher.
 
@@ -104,13 +126,21 @@ Kajabi est très complète (site, tunnels, e-mails, communauté, coaching, appli
 
 Vous vendez plutôt un guide PDF ou un ebook qu'un cours vidéo ? Voir notre comparatif [où vendre un ebook ou un PDF en ligne](/articles/vendre-ebook-pdf-en-ligne/).
 
+## Avant de vous engager : pourrez-vous partir ?
+
+Changer de plateforme quand on a déjà des élèves est pénible. Avant de payer, vérifiez trois points pendant l'essai :
+
+1. **Vos contacts s'exportent-ils ?** Cherchez l'export en fichier CSV : c'est votre liste, elle doit vous suivre.
+2. **Gardez-vous vos vidéos originales ?** Conservez toujours les fichiers chez vous, jamais seulement sur la plateforme.
+3. **Votre page de vente est-elle sur votre nom de domaine ?** Si oui, vous pourrez changer d'outil sans changer d'adresse.
+
 ## Questions fréquentes
 
 ### Quel site pour vendre ses cours en ligne gratuitement ?
 Systeme.io : son offre gratuite, sans limite de durée, permet déjà de vendre une formation avec 0 % de commission. LearnyBox a aussi une offre gratuite, mais elle s'arrête à 1 000 € de ventes.
 
 ### Quelle plateforme ne prend aucune commission sur les ventes ?
-Systeme.io, LearnyBox et Kajabi ne prennent pas de commission. Podia et Teachable en prennent une sur leur offre d'entrée. Partout, les frais de Stripe ou PayPal s'ajoutent.
+Systeme.io et LearnyBox ne prennent pas de commission. Kajabi non plus, sauf si vous utilisez un autre système de paiement que le sien (2 % sur l'offre Basic). Podia et Teachable en prennent une sur leur offre d'entrée. Partout, les frais de Stripe ou PayPal s'ajoutent.
 
 ### Faut-il un site internet pour vendre une formation ?
 Non. Systeme.io et LearnyBox fournissent la page de vente, le paiement et l'espace de formation. Vous pouvez relier votre propre nom de domaine plus tard.

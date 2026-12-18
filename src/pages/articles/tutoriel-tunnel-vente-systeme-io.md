@@ -2,15 +2,15 @@
 layout: ../../layouts/Article.astro
 title: "Créer un tunnel de vente gratuit avec Systeme.io : le tutoriel pas à pas"
 seoTitle: "Tunnel de vente gratuit avec Systeme.io : tuto 2027"
-description: "Tuto Systeme.io en français : page de capture, page de vente, paiement et e-mails automatiques. Gratuit et sans coder."
+description: "Tuto Systeme.io gratuit : page de capture, e-mails, vente et paiement, avec nos captures, les 5 blocages rencontrés et la limite d'une seule règle."
 category: vendre-en-ligne
 date: 2026-11-24
-updated: 2026-12-14
+updated: 2026-12-18
 draft: false
 methode: teste
 ---
 
-Un **tunnel de vente**, c'est simplement une suite de pages qui guide un visiteur jusqu'à l'achat. Bonne nouvelle : avec **Systeme.io**, vous pouvez en créer un **gratuitement**, sans coder et sans payer d'autre outil. Dans ce tutoriel, on vous montre comment construire votre premier tunnel, étape par étape.
+Un **tunnel de vente**, c'est simplement une suite de pages qui guide un visiteur jusqu'à l'achat. Bonne nouvelle : avec **Systeme.io**, vous pouvez en créer un **gratuitement**, sans coder et sans payer d'autre outil. Dans ce tutoriel, on vous montre comment construire votre premier tunnel, étape par étape, à partir des deux tunnels que nous avons montés sur l'offre gratuite. Vous y trouverez aussi ce que les autres tutoriels oublient : **les réglages qui nous ont bloqués, et comment tout faire tenir dans une seule règle d'automatisation**.
 
 <p><a class="btn" href="/go/systeme/tutoriel-tunnel-vente-systeme-io-texte" rel="sponsored nofollow" target="_blank">Créer mon compte Systeme.io gratuit →</a></p>
 
@@ -30,7 +30,7 @@ Un tunnel complet se compose généralement de quatre pages :
 
 Ensuite, une **séquence d'e-mails automatiques** fait le lien entre le cadeau gratuit et votre offre payante.
 
-**Ce qu'il vous faut :** un compte Systeme.io gratuit, un cadeau à offrir (même un simple PDF), et un produit à vendre. L'offre gratuite de Systeme.io permet jusqu'à 3 tunnels, 2 000 contacts et une formation : largement de quoi démarrer.
+**Ce qu'il vous faut :** un compte Systeme.io gratuit, un cadeau à offrir (même un simple PDF), et un produit à vendre. L'offre gratuite de Systeme.io permet 3 tunnels (15 étapes au total), 2 000 contacts, une formation, **une campagne d'e-mails et une règle d'automatisation**. C'est assez pour démarrer, à condition d'organiser son tunnel comme ci-dessous.
 
 <div class="note">
 <p>🎁 <strong>Guide gratuit :</strong> la check-list de 30 points pour lancer votre formation en ligne, de l'idée à la première vente, et les 5 erreurs qui font échouer la plupart des formations. PDF envoyé par e-mail.</p>
@@ -47,7 +47,7 @@ Créez votre compte gratuit (aucune carte bancaire demandée), puis remplissez v
 - votre **adresse postale professionnelle** (obligatoire en bas des e-mails marketing) ;
 - vos **mentions légales**, que vous pourrez afficher en bas de vos pages.
 
-Prenez cinq minutes pour ces réglages : ils évitent que vos e-mails arrivent en indésirables.
+Puis faites tout de suite le réglage que l'on découvre d'habitude trop tard : **l'authentification de votre domaine**. Dans Paramètres › Emails, Systeme.io vous donne des enregistrements à copier chez le gestionnaire de votre nom de domaine. Pour le nôtre, il y en avait quatre : trois CNAME et un TXT (DMARC). Sans eux, nous ne pouvions pas lancer notre campagne depuis notre adresse. Si vous utilisez Cloudflare, laissez ces CNAME en « DNS only » (nuage gris). Nous les avons ajoutés la veille au soir, et le domaine était vérifié le lendemain matin.
 
 ## Étape 2 : créer le tunnel
 
@@ -86,20 +86,24 @@ Ajoutez une deuxième étape au tunnel : la **page de remerciement**. Elle doit 
 
 ## Étape 5 : l'e-mail automatique de bienvenue
 
-Allez dans les **règles d'automatisation** (ou dans les réglages de la page de capture) et créez la règle suivante : « quand un visiteur s'inscrit sur cette page, alors lui envoyer cet e-mail ». Cet e-mail livre le cadeau.
+L'offre gratuite ne donne droit qu'à **une seule règle**. N'en gaspillez pas une pour envoyer un simple e-mail. La bonne méthode : créer d'abord une **campagne** dont le premier e-mail part tout de suite et livre le cadeau, puis utiliser votre unique règle pour y abonner chaque inscrit.
+
+**1. Créez la campagne**, avec 3 à 5 e-mails envoyés sur une semaine :
+
+- jour 0 (délai 0) : le cadeau et une présentation de vous ;
+- jour 2 : un conseil utile, lié au cadeau ;
+- jour 4 : une erreur fréquente à éviter, et comment votre offre la résout ;
+- jour 6 : la présentation de votre offre payante, avec le lien vers la page de vente.
+
+**2. Créez la règle** : déclencheur « Inscription sur la page (optin) », action « Abonner à la campagne ». Vous pouvez ajouter un tag dans la même règle.
+
+**3. Choisissez le bon déclencheur.** Dans le choix de l'élément, prenez l'onglet **« Élément de formulaire »**, puis votre formulaire. Avec l'onglet « Champ », notre règle ne se déclenchait pas, sans aucun message d'erreur.
+
+**4. Un deuxième tunnel ? Gardez la même règle** et ajoutez-lui un deuxième déclencheur. C'est ce que nous avons fait pour nos deux pages de capture.
 
 <figure class="shot"><img src="/img/tests/systeme-io-regle-automatisation.webp" alt="Règle d'automatisation Systeme.io déclenchée par l'inscription sur la page" width="1366" height="282" loading="lazy" decoding="async" /><figcaption>Dans l'onglet « Règles d'automatisation » de la page de capture : le déclencheur « Inscription sur la page (optin) » abonne le contact à notre campagne d'e-mails.</figcaption></figure>
 
-Puis créez une **campagne de 3 à 5 e-mails**, envoyés sur une semaine :
-
-1. jour 0 : le cadeau et une présentation de vous ;
-2. jour 2 : un conseil utile, lié au cadeau ;
-3. jour 4 : une erreur fréquente à éviter, et comment votre offre la résout ;
-4. jour 6 : la présentation de votre offre payante, avec le lien vers la page de vente.
-
 <figure class="shot"><img src="/img/tests/systeme-io-campagne-emails.webp" alt="Campagne d'e-mails automatiques dans Systeme.io avec les délais entre chaque e-mail" width="1366" height="551" loading="lazy" decoding="async" /><figcaption>Notre vraie campagne : un e-mail de bienvenue, 5 leçons envoyées à un jour d'intervalle, puis 2 e-mails de présentation. Les chiffres sont ceux de nos tests, la campagne vient d'être lancée.</figcaption></figure>
-
-Ajoutez une règle pour **inscrire automatiquement** chaque nouveau contact à cette campagne.
 
 ## Étape 6 : la page de vente et le paiement
 
@@ -111,7 +115,7 @@ Créez maintenant un **tunnel de vente** (ou ajoutez des étapes au précédent)
 
 Bon à savoir : **Systeme.io ne prend aucune commission sur vos ventes**, même avec l'offre gratuite. Vous ne payez que les frais habituels de Stripe ou PayPal.
 
-Si vous vendez une formation, créez-la dans l'onglet formations, puis ajoutez une règle « quand un client achète cette offre, lui donner accès à la formation ». L'accès est alors automatique.
+Si vous vendez une formation, créez-la dans l'onglet formations, puis reliez-la directement à l'offre de votre page de paiement : l'accès s'ouvre après l'achat, et vous gardez votre unique règle pour la campagne d'e-mails. Faites toujours un achat test avant de vendre. *Nous vendons nos propres guides ailleurs : cette partie vient de la documentation de Systeme.io, pas de notre test.*
 
 ## Étape 7 : publier et tester
 
@@ -129,6 +133,20 @@ Vous pouvez ensuite relier votre propre nom de domaine pour un rendu plus profes
 <p><a class="btn" href="/formation-creer-vendre-formation-en-ligne/">Découvrir le guide (39 €) →</a></p>
 </div>
 
+## Les 5 blocages que nous avons rencontrés
+
+Voici, sans les cacher, les petits problèmes tombés sur nous en montant nos tunnels. Vérifiez-les avant de partager votre lien.
+
+| Ce qui s'est passé | La solution |
+|---|---|
+| La règle ne se déclenchait pas | Choisir « Élément de formulaire », pas « Champ » |
+| Impossible de créer une deuxième règle | Ajouter un deuxième déclencheur à la première |
+| La case de consentement affichait un message d'erreur par défaut, incompréhensible | Le réécrire : « Cochez la case pour recevoir le pack par e-mail » |
+| La page de remerciement s'appelait « Opt-in thank you page » dans l'onglet du navigateur | Changer le titre SEO de chaque page |
+| La page de remerciement pouvait être trouvée sur Google, donc le cadeau sans inscription | La masquer aux moteurs de recherche dans ses réglages |
+
+**L'astuce pour tester :** avec Gmail, ajoutez « +test » à votre adresse (prenom+test@gmail.com). Systeme.io y voit un nouveau contact, et vous recevez tout dans votre boîte habituelle. Lors de notre test, l'e-mail de bienvenue est arrivé dans la boîte principale, pas dans l'onglet Promotions. Supprimez ensuite ces contacts de test.
+
 ## Les 5 erreurs à éviter
 
 1. **Un cadeau trop vague** : « ma newsletter » ne donne envie à personne ; « la checklist en 7 étapes », si.
@@ -142,6 +160,17 @@ Vous pouvez ensuite relier votre propre nom de domaine pour un rendu plus profes
 Avec Systeme.io, un tunnel de vente complet (capture, e-mails automatiques, page de vente et paiement) se monte **gratuitement**, en une après-midi. L'outil demande un peu de prise en main au début, mais une fois votre premier tunnel en place, il travaille pour vous jour et nuit. Commencez par un tunnel de capture simple, puis ajoutez votre offre payante.
 
 <p><a class="btn" href="/go/systeme/tutoriel-tunnel-vente-systeme-io-texte" rel="sponsored nofollow" target="_blank">Créer mon premier tunnel gratuitement →</a></p>
+
+## Questions fréquentes
+
+### Peut-on vraiment créer un tunnel de vente gratuit avec Systeme.io ?
+Oui. Les pages, la campagne d'e-mails et le paiement sont inclus, sans limite de durée, sans carte bancaire et sans commission sur vos ventes. Il reste les frais de Stripe ou PayPal, et votre nom de domaine si vous en voulez un.
+
+### Combien de temps faut-il pour créer son premier tunnel ?
+Comptez une après-midi pour une page de capture, une page de remerciement et une première séquence d'e-mails. Ajoutez jusqu'à une journée d'attente pour la vérification du domaine : commencez donc par là.
+
+### Quand faut-il passer à l'offre payante ?
+Quand une seule règle et une seule campagne ne suffisent plus, par exemple pour séparer les e-mails des prospects de ceux des clients. L'offre Startup coûte 17 € par mois. Le détail est dans [les vraies limites de Systeme.io gratuit](/articles/systeme-io-gratuit-limites/).
 
 ## À lire aussi
 

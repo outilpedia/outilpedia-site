@@ -87,6 +87,7 @@ ClickFunnels reste un outil puissant, mais pour un créateur ou un formateur fra
 
 ## À lire aussi
 
+- [Vendre ses cours en ligne : ce qu'il reste après 1, 5 ou 20 ventes, plateforme par plateforme](/articles/meilleure-plateforme-vendre-formation-en-ligne/)
 - [Avis Brevo : l'emailing gratuit vaut-il le coup ?](/articles/avis-brevo/)
 - [Avis Systeme.io : l'outil tout-en-un gratuit pour vendre en ligne](/articles/avis-systeme-io/)
 - [Créer et vendre sa formation en ligne](/articles/creer-vendre-formation-en-ligne/)
