@@ -5,7 +5,7 @@ seoTitle: "OpusClip ou Submagic : lequel choisir en 2027 ?"
 description: "OpusClip ou Submagic ? L'un découpe vos vidéos longues en Shorts, l'autre soigne les sous-titres. Prix réels, limites et verdict selon votre façon de travailler."
 category: video-et-ia
 date: 2026-12-14
-updated: 2026-12-18
+updated: 2026-12-19
 draft: false
 methode: documente
 ---
@@ -18,7 +18,7 @@ OpusClip et Submagic reviennent dans toutes les listes d'outils pour faire des S
 |---|---|---|
 | Point de départ | Une vidéo longue (podcast, tuto, interview) | Un clip court, ou une vidéo longue à découper |
 | Point fort | Trouver les bons moments et les recadrer en vertical | Sous-titres animés, emojis, zooms, effets |
-| Offre gratuite | Oui : 60 minutes par mois, avec filigrane | Essai gratuit sans carte bancaire |
+| Offre gratuite | Oui : 60 minutes par mois, avec filigrane | 5 vidéos pour tester, avec filigrane |
 | Prix d'entrée | Starter 15 $/mois (150 minutes importées) | Starter 12 $/mois en annuel (15 vidéos sous-titrées) |
 | Offre conseillée | Pro : 29 $/mois, ou 174 $/an (14,50 $/mois) | Pro : 23 $/mois en annuel (40 vidéos, 5 min max) |
 | Pour qui ? | Vous avez des vidéos longues à recycler | Vous voulez des Shorts plus dynamiques |
@@ -39,13 +39,13 @@ En Pro annuel, il revient moins cher par mois que Starter, avec deux fois plus d
 
 ## Submagic : la finition qui retient
 
-Submagic est d'abord un outil de **sous-titres animés** : mots surlignés, emojis automatiques, zooms, transitions, effets sonores. Les sous-titres sont disponibles dans 44 langues, dont le français. Il sait aussi découper une vidéo longue (fonction Magic Clips), mais c'est un complément, pas son cœur.
+Submagic est d'abord un outil de **sous-titres animés** : mots surlignés, emojis automatiques, zooms, transitions, effets sonores. Les sous-titres sont disponibles dans plus de 100 langues, dont le français. Il sait aussi découper une vidéo longue (fonction Magic Clips), mais c'est un complément, pas son cœur.
 
 - **Prix** (en annuel) : Starter 12 $/mois (15 vidéos sous-titrées par mois, 2 minutes maximum chacune, 1080p), Pro 23 $/mois (40 vidéos, 5 minutes, 2K), Business 41 $/mois (100 vidéos, 30 minutes, 4K). Au mois, les prix affichés montent à 19, 39 et 69 $.
 - **Points forts** : des Shorts très dynamiques en quelques clics, B-roll inclus.
-- **Limites** : un nombre de vidéos par mois, et une durée maximale par vidéo qui est courte sur Starter. Le découpage de vidéos longues est limité (5 vidéos par mois en Starter).
+- **Limites** : un nombre de vidéos par mois, et une durée maximale par vidéo qui est courte sur Starter. Tout sort d'une même réserve de crédits : avec Starter, c'est 15 vidéos sous-titrées **ou** 5 vidéos longues découpées, pas les deux.
 
-L'essai gratuit ne demande pas de carte bancaire : testez-le sur un de vos clips avant de payer.
+L'offre gratuite donne 15 crédits, soit 5 vidéos avec filigrane, sans carte bancaire : testez sur vos clips avant de payer. Le calcul des crédits et les conditions de résiliation sont dans notre [avis sur Submagic](/articles/avis-submagic/).
 
 <p><a class="btn" href="/go/submagic/opusclip-ou-submagic" rel="sponsored nofollow" target="_blank">Essayer Submagic gratuitement →</a></p>
 
@@ -62,11 +62,11 @@ Pour la méthode complète, de la vidéo longue au Short publié, voir notre gui
 
 ### OpusClip ou Submagic, lequel est gratuit ?
 
-OpusClip a une vraie offre gratuite (60 minutes par mois), avec filigrane. Submagic propose un essai gratuit sans carte bancaire, puis il faut payer.
+OpusClip a une vraie offre gratuite (60 minutes par mois), avec filigrane. Submagic donne 15 crédits, soit 5 vidéos sous-titrées, avec filigrane aussi. Ses pages officielles se contredisent : tantôt chaque mois, tantôt une seule fois.
 
 ### Submagic sous-titre-t-il bien en français ?
 
-Oui, le français fait partie des 44 langues gérées. Relisez quand même les noms propres et les termes techniques avant de publier.
+Oui, le français est pris en charge, et l'entreprise est française. Relisez quand même les noms propres et les termes techniques avant de publier.
 
 ### Peut-on utiliser OpusClip sur une chaîne sans visage ?
 
@@ -74,4 +74,4 @@ Oui. Il repère les passages forts à partir de la voix et des sous-titres. Le r
 
 ### Quel est le moins cher ?
 
-Sur le papier, Submagic Starter (12 $/mois en annuel). Mais il est limité à 15 vidéos de 2 minutes. Pour découper beaucoup de vidéos longues, OpusClip Pro en annuel (14,50 $/mois) revient moins cher à l'usage.
+Sur le papier, Submagic Starter (12 $/mois en annuel). Mais il est limité à 15 vidéos de 2 minutes. Pour découper des vidéos de 10 à 20 minutes, OpusClip Pro en annuel (14,50 $/mois) revient moins cher à l'usage. Pour des vidéos d'une heure ou plus, c'est l'inverse : Submagic prend un tarif fixe de 8 crédits par vidéo, jusqu'à 3 heures, alors qu'OpusClip compte chaque minute.

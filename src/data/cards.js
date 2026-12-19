@@ -13,6 +13,7 @@ export const CARD_LABELS = {
   'alternatives-pictory': ['Alternatives', 'Pictory'],
   'prix-pictory': ['Prix', 'Pictory 2027'],
   'code-promo-pictory': ['Code promo', 'Pictory -20 %'],
+  'avis-submagic': ['Avis', 'Submagic'],
   'avis-opusclip': ['Avis', 'OpusClip'],
   'opusclip-ou-submagic': ['Comparatif', 'OpusClip vs Submagic'],
   'faire-shorts-youtube-ia': ['Guide', 'Shorts avec l\'IA'],

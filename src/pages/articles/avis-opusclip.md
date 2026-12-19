@@ -100,6 +100,7 @@ OpusClip est **l'un des outils les plus efficaces pour transformer une vidéo lo
 - [OpusClip gratuit : quelles limites ?](/articles/opusclip-gratuit-limites/)
 - [Les meilleures alternatives à OpusClip](/articles/alternatives-opusclip/)
 - [OpusClip ou Submagic : lequel choisir ?](/articles/opusclip-ou-submagic/)
+- [Avis Submagic : prix réels, crédits et limites](/articles/avis-submagic/)
 - [Comment faire des Shorts YouTube avec l'IA, sans montrer son visage](/articles/faire-shorts-youtube-ia/)
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [Quelle IA pour créer des vidéos ? Les meilleurs outils IA](/articles/meilleurs-outils-ia-video/)

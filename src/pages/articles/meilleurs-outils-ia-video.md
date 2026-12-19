@@ -160,3 +160,4 @@ Avec l'IA, une seule personne peut produire des vidéos de qualité professionne
 - [Meilleure voix off IA en français](/articles/meilleure-voix-off-ia/)
 - [Avis Pictory](/articles/avis-pictory/)
 - [Avis OpusClip : transformer une vidéo longue en Shorts](/articles/avis-opusclip/)
+- [Avis Submagic : sous-titres animés, prix réels et limites](/articles/avis-submagic/)

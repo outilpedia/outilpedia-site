@@ -5,7 +5,7 @@ seoTitle: "Alternative à OpusClip : 6 outils gratuits et payants 2027"
 description: "Vizard, Klap, Submagic, Descript, CapCut, Pictory : quelle alternative à OpusClip choisir pour faire des Shorts, selon votre budget et vos vidéos ?"
 category: video-et-ia
 date: 2026-12-06
-updated: 2026-12-18
+updated: 2026-12-19
 draft: false
 ---
 
@@ -18,7 +18,7 @@ draft: false
 | **OpusClip** | Découper automatiquement les meilleurs moments | Oui, 60 crédits/mois, filigrane | 15 $/mois |
 | **Vizard** | Tester l'IA de découpage sans payer | Oui, filigrane | 29 $/mois (moitié prix à l'année) |
 | **Klap** | Payer au nombre de clips plutôt qu'à la minute | Non (une vidéo d'essai) | 29 $/mois (14,50 $ à l'année) |
-| **Submagic** | Des sous-titres animés soignés | Essai gratuit, sans carte | 12 $/mois à l'année |
+| **Submagic** | Des sous-titres animés soignés | 5 vidéos, filigrane | 12 $/mois à l'année |
 | **Descript** | Monter en éditant le texte de la transcription | Oui, 60 min/mois, filigrane | 24 $/mois (16 $ à l'année) |
 | **CapCut** | Monter ses Shorts à la main, gratuitement | Oui | Gratuit (options payantes) |
 | **Pictory** | Créer des vidéos sans visage à partir d'un texte | Essai gratuit | voir [notre avis](/articles/avis-pictory/) |
@@ -41,7 +41,7 @@ Klap se distingue par sa façon de facturer : on raisonne en nombre de clips pro
 
 ## Submagic : pour des sous-titres qui accrochent
 
-Submagic est surtout un outil de **sous-titres animés** et de finition (emojis, zooms, effets). Il est moins fort pour trouver les bons moments dans une vidéo longue, mais excellent pour rendre un clip déjà coupé plus dynamique. L'offre Starter coûte 12 $/mois à l'année, pour 15 vidéos sous-titrées par mois de 2 minutes maximum. L'essai gratuit ne demande pas de carte bancaire.
+Submagic est surtout un outil de **sous-titres animés** et de finition (emojis, zooms, effets). Il est moins fort pour trouver les bons moments dans une vidéo longue, mais excellent pour rendre un clip déjà coupé plus dynamique. L'offre Starter coûte 12 $/mois à l'année, pour 15 vidéos sous-titrées par mois de 2 minutes maximum. L'offre gratuite donne 5 vidéos avec filigrane, sans carte bancaire. Le détail est dans notre [avis sur Submagic](/articles/avis-submagic/).
 
 <p><a class="btn" href="/go/submagic/alternatives-opusclip" rel="sponsored nofollow" target="_blank">Essayer Submagic gratuitement →</a></p>
 

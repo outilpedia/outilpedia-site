@@ -8,6 +8,7 @@ export const TOOLS = {
   pictory: { name: 'Pictory', emoji: '🎬', offer: 'Essai gratuit 14 jours · code OUTILPEDIA : -20 % (le plus avantageux : l’abonnement annuel)', cta: 'Essayer Pictory gratuitement', href: 'https://pictory.ai?fpr=outilpedia' },
   vidiq: { name: 'vidIQ', emoji: '📈', offer: 'Version gratuite disponible', cta: 'Installer vidIQ gratuitement', href: 'https://vidiq.com/outilpedia' },
   opusclip: { name: 'OpusClip', emoji: '✂️', offer: 'Offre gratuite pour tester sur vos vidéos', cta: 'Essayer OpusClip gratuitement', href: '/opusclip' },
+  submagic: { name: 'Submagic', emoji: '💬', offer: '5 vidéos gratuites pour tester, sans carte bancaire', cta: 'Essayer Submagic gratuitement', href: '/submagic' },
   nordpass: { name: 'NordPass', emoji: '🔐', offer: 'Offre gratuite sans limite de durée', cta: 'Essayer NordPass gratuitement', href: 'https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927' },
   nordvpn: { name: 'NordVPN', emoji: '🛡️', offer: 'Le meilleur prix : la formule 2 ans · satisfait ou remboursé 30 jours', cta: 'Voir les offres NordVPN', href: 'https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927' },
 };
@@ -25,6 +26,7 @@ export const ARTICLE_TOOL = {
   'alternatives-pictory': 'pictory',
   'prix-pictory': 'pictory',
   'code-promo-pictory': 'pictory',
+  'avis-submagic': 'submagic',
   'avis-opusclip': 'opusclip',
   'opusclip-ou-submagic': 'opusclip',
   'faire-shorts-youtube-ia': 'opusclip',
