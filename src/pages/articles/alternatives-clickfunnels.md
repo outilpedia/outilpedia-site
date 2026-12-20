@@ -7,6 +7,7 @@ category: vendre-en-ligne
 date: 2026-11-24
 updated: 2026-12-13
 draft: false
+methode: documente
 ---
 
 **ClickFunnels** est l'outil qui a popularisé les tunnels de vente. Mais il a un gros défaut pour qui démarre : son prix. Bonne nouvelle, il existe aujourd'hui des alternatives qui font l'essentiel pour beaucoup moins cher, et même gratuitement. Voici notre sélection.

@@ -7,6 +7,7 @@ category: creer-son-site
 date: 2026-11-24
 updated: 2026-12-11
 draft: false
+methode: documente
 ---
 
 C'est la question que tout le monde se pose avant de créer son site : **Wix ou WordPress** ? Les deux sont excellents, mais ils ne s'adressent pas du tout au même profil. Voici comment choisir, sans jargon.

@@ -6,6 +6,7 @@ description: "Systeme.io ou LearnyBox ? Comparatif des deux outils français pou
 category: vendre-en-ligne
 date: 2026-11-21
 draft: false
+methode: documente
 ---
 
 Vous voulez vendre une formation en ligne et vous hésitez entre les deux grandes plateformes françaises, **Systeme.io** et **LearnyBox** ? Les deux sont tout-en-un : pages de vente, emailing, espace de formation, paiement. Mais elles ne visent pas tout à fait le même public, ni le même budget. Voici comment choisir.

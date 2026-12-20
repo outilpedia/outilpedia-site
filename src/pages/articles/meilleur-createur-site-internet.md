@@ -6,6 +6,7 @@ description: "Comparatif des créateurs de sites pour débutants : Wix, Hostinge
 category: creer-son-site
 date: 2026-11-21
 draft: false
+methode: documente
 ---
 
 Vous voulez créer votre site internet sans savoir coder ? Trois outils reviennent sans cesse : **Wix**, le créateur de sites le plus connu, **Hostinger**, l'hébergeur le moins cher avec son créateur de sites intégré, et **Systeme.io**, l'outil tout-en-un pensé pour vendre. Ils ne répondent pas au même besoin. Voici comment choisir selon votre projet.

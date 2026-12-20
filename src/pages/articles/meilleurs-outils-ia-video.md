@@ -7,6 +7,7 @@ category: video-et-ia
 date: 2026-11-24
 updated: 2026-12-18
 draft: false
+methode: documente
 ---
 
 **Quelle IA pour créer des vidéos ?** La réponse dépend de votre point de départ :

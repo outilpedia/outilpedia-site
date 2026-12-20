@@ -7,6 +7,7 @@ category: video-et-ia
 date: 2026-11-24
 updated: 2026-12-18
 draft: false
+methode: documente
 ---
 
 Une bonne **voix off IA** peut faire toute la différence pour une vidéo YouTube, une formation ou une publicité. Mais en français, toutes les voix ne se valent pas : certaines sonnent encore comme un robot, d'autres trébuchent sur les liaisons et les noms propres. Voici notre comparatif pour choisir la bonne, gratuite ou payante.

@@ -7,6 +7,7 @@ category: video-et-ia
 date: 2026-12-06
 updated: 2026-12-19
 draft: false
+methode: documente
 ---
 
 [OpusClip](/articles/avis-opusclip/) est l'outil le plus connu pour transformer une vidéo longue en Shorts, Reels et TikTok. Mais son système de crédits (une minute de vidéo envoyée = un crédit) ne convient pas à tout le monde, et son offre gratuite est limitée. Voici les alternatives qui valent le coup, classées selon ce que vous cherchez.

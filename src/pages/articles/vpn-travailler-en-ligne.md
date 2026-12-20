@@ -7,6 +7,7 @@ category: securite-et-outils-pratiques
 date: 2026-11-22
 updated: 2026-12-18
 draft: false
+methode: documente
 ---
 
 Vous gérez une chaîne YouTube, une boutique, des formations ou des clients depuis votre ordinateur ? Vos comptes en ligne sont votre outil de travail. Un **VPN** fait partie des protections simples qui évitent les mauvaises surprises. Il ne fait pas tout, et on vous dit aussi ce qu'il ne fait pas.

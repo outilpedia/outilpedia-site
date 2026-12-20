@@ -6,6 +6,7 @@ description: "Ce que permet vraiment l'offre gratuite d'OpusClip : 60 crédits p
 category: video-et-ia
 date: 2026-12-06
 draft: false
+methode: documente
 ---
 
 OpusClip transforme une vidéo longue en clips courts pour YouTube Shorts, TikTok et Instagram Reels. Il existe une offre gratuite, sans carte bancaire, mais elle est volontairement limitée. Voici exactement ce qu'elle permet, les trois limites qui coincent, et à partir de quand l'offre payante devient rentable.

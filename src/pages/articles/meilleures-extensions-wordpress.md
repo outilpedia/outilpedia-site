@@ -7,6 +7,7 @@ category: creer-son-site
 date: 2026-12-04
 updated: 2026-12-14
 draft: false
+methode: documente
 ---
 
 Il existe plus de 60 000 extensions WordPress. La plupart des sites n'en ont besoin que d'**une dizaine**. Chaque extension en trop peut ralentir le site, créer un conflit ou ouvrir une faille de sécurité. Voici notre liste courte : **une extension par besoin**, presque toutes gratuites, et ce qu'il vaut mieux ne pas installer.

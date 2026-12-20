@@ -7,6 +7,7 @@ category: creer-son-site
 date: 2026-12-01
 updated: 2026-12-13
 draft: false
+methode: documente
 ---
 
 **Hostinger ou Wix** : deux noms qui reviennent sans cesse quand on veut créer un site à petit prix. Pourtant, ils ne vendent pas tout à fait la même chose. Wix est avant tout un **créateur de site tout-en-un**. Hostinger est d'abord un **hébergeur**, qui propose aussi son propre créateur de site. Voici comment choisir sans vous tromper.

@@ -7,6 +7,7 @@ category: creer-son-site
 date: 2026-11-22
 updated: 2026-12-14
 draft: false
+methode: documente
 ---
 
 Vous voulez lancer un site **WordPress** (blog, site d'affiliation, boutique WooCommerce) et vous tombez sur deux familles d'hébergement : le **mutualisé**, très bon marché, et le **cloud géré**, plus cher mais plus puissant. Voici comment choisir, sans jargon.

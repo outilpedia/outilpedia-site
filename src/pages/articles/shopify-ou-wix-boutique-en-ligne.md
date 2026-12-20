@@ -6,6 +6,7 @@ description: "Ouvrir sa boutique Wix ou passer par Shopify ? Site e-commerce Wix
 category: creer-son-site
 date: 2026-11-21
 draft: false
+methode: documente
 ---
 
 Vous voulez vendre des produits en ligne et vous hésitez entre **Shopify**, le spécialiste mondial du e-commerce, et **Wix**, le créateur de sites qui propose aussi une boutique ? Les deux permettent de lancer une boutique sans coder. Mais l'un est fait pour **vendre beaucoup**, l'autre pour **avoir un beau site qui vend aussi**. Voici comment choisir.

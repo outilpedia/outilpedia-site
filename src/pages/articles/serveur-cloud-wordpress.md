@@ -7,6 +7,7 @@ category: creer-son-site
 date: 2026-11-26
 updated: 2026-12-14
 draft: false
+methode: documente
 ---
 
 Votre site WordPress devient lent, ou vous voulez partir sur de bonnes bases dès le départ ? On vous conseille un **serveur cloud**. Mais derrière ce mot, il y a trois choses très différentes, avec des prix allant de 6 $ à plus de 35 $ par mois. Voici comment s'y retrouver et choisir le bon, sans être informaticien.

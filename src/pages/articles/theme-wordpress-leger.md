@@ -7,6 +7,7 @@ category: creer-son-site
 date: 2026-12-05
 updated: 2026-12-14
 draft: false
+methode: documente
 ---
 
 Le thème, c'est l'habillage de votre site WordPress : la mise en page, les couleurs, le menu, le pied de page. C'est aussi **l'un des choix qui pèsent le plus sur la vitesse**. Un thème lourd charge des dizaines de fichiers sur chaque page, même ceux dont vous ne vous servez pas. Un thème léger charge le strict nécessaire, et le site part sur de bonnes bases. Voici les 5 thèmes légers que nous conseillons, et comment choisir en 2 minutes.

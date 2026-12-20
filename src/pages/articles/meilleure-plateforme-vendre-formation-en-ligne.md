@@ -7,6 +7,7 @@ category: vendre-en-ligne
 date: 2026-11-26
 updated: 2026-12-18
 draft: false
+methode: documente
 ---
 
 Vous avez une compétence à transmettre et vous voulez **vendre vos cours en ligne** ? Il vous faut une plateforme qui héberge vos vidéos, encaisse les paiements et donne accès à vos élèves. Il en existe des dizaines, avec des prix qui vont de 0 à plus de 400 $ par mois. En voici 5, comparées sur une question simple : **combien vous reste-t-il à la fin du mois ?**
