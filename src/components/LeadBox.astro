@@ -1,0 +1,19 @@
+---
+// Encadré d'inscription à la liste e-mail. type="formation" (chaîne YouTube) ou "pack" (5 PDF).
+const { type = 'pack' } = Astro.props;
+---
+{type === 'formation' ? (
+  <aside class="leadbox">
+    <p class="lb-kicker">🎓 Formation gratuite</p>
+    <p class="lb-title">Lancez votre chaîne YouTube sans visage en 5 jours</p>
+    <p class="lb-text">Une leçon courte par e-mail pendant 5 jours : la niche, le script, la voix off, le montage avec l'IA et la publication. Nos 5 guides PDF sont offerts en bonus. Désinscription en un clic.</p>
+    <a class="btn" href="/formation-gratuite" rel="nofollow">Commencer la formation gratuite →</a>
+  </aside>
+) : (
+  <aside class="leadbox">
+    <p class="lb-kicker">🎁 Gratuit</p>
+    <p class="lb-title">Le pack démarrage Outilpedia : 5 guides et check-lists PDF</p>
+    <p class="lb-text">Chaîne YouTube sans visage, Shorts, formation en ligne, site WordPress et référencement : recevez les 5 PDF par e-mail, puis quelques conseils courts. Désinscription en un clic.</p>
+    <a class="btn" href="/pack" rel="nofollow">Recevoir le pack gratuit →</a>
+  </aside>
+)}

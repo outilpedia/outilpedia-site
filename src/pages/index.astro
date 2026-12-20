@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import LeadBox from '../components/LeadBox.astro';
 import ArticleList from '../components/ArticleList.astro';
 import { SITE, CATEGORIES, getCategory, hasImg, srcsetFor } from '../data/site.js';
 const heroImg = hasImg('/img/hero.webp');
@@ -49,6 +50,8 @@ import { VIDEOS, GOALS, PICKS } from '../data/videos.js';
         })}
       </div>
     </section>
+
+    <LeadBox type="formation" />
 
     <section class="picks-band">
       <h2 class="section-title">⭐ Nos coups de cœur du moment</h2>

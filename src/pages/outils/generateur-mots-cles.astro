@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import LeadBox from '../../components/LeadBox.astro';
 
 const FAQ = [
   ['Ce générateur de mots-clés est-il vraiment gratuit ?', "Oui : pas d'inscription, pas de limite, pas d'e-mail demandé. Tout fonctionne dans votre navigateur, rien n'est envoyé sur nos serveurs."],
@@ -71,6 +72,8 @@ const jsonld = {
       </tbody>
     </table>
     <p>Pour aller plus loin, voici <a href="/articles/trouver-mots-cles-gratuitement/">les outils pour trouver des mots-clés gratuitement</a>, avec leurs limites.</p>
+
+    <LeadBox type="pack" />
 
     <h2>Questions fréquentes</h2>
     {FAQ.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}

@@ -1,6 +1,7 @@
 ---
 // Mise en page des articles écrits en Markdown dans src/pages/articles/.
 // Champs attendus dans l'en-tête : title, description, category (slug), date (AAAA-MM-JJ), updated (facultatif).
+import LeadBox from '../components/LeadBox.astro';
 import Base from './Base.astro';
 import { getCategory, hasImg, srcsetFor } from '../data/site.js';
 import { TOOLS, ARTICLE_TOOL, TOOL_LABEL } from '../data/ctas.js';
@@ -84,21 +85,7 @@ const fmt = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', mon
           <a class="btn" href={go("milieu")} rel="sponsored nofollow" target="_blank">{tool.cta} →</a>
         </aside>
       )}
-      {(frontmatter.category === 'video-et-ia' || ['monetisation-youtube-2027', 'avis-vidiq', 'vidiq-gratuit-ou-payant', 'trouver-mots-cles-gratuitement'].includes(slug)) ? (
-        <aside class="leadbox">
-          <p class="lb-kicker">🎓 Formation gratuite</p>
-          <p class="lb-title">Lancez votre chaîne YouTube sans visage en 5 jours</p>
-          <p class="lb-text">Une leçon courte par e-mail pendant 5 jours : la niche, le script, la voix off, le montage avec l'IA et la publication. La méthode et les outils que nous utilisons pour notre propre chaîne, plus nos 5 guides PDF en bonus. Désinscription en un clic.</p>
-          <a class="btn" href="/formation-gratuite" rel="nofollow">Commencer la formation gratuite →</a>
-        </aside>
-      ) : (
-        <aside class="leadbox">
-          <p class="lb-kicker">🎁 Gratuit</p>
-          <p class="lb-title">Le pack démarrage Outilpedia : 5 guides et check-lists PDF</p>
-          <p class="lb-text">Chaîne YouTube sans visage, Shorts, formation en ligne, site WordPress et référencement : recevez les 5 PDF par e-mail, puis quelques conseils courts. Désinscription en un clic.</p>
-          <a class="btn" href="/pack" rel="nofollow">Recevoir le pack gratuit →</a>
-        </aside>
-      )}
+      <LeadBox type={(frontmatter.category === 'video-et-ia' || ['monetisation-youtube-2027', 'avis-vidiq', 'vidiq-gratuit-ou-payant', 'trouver-mots-cles-gratuitement'].includes(slug)) ? 'formation' : 'pack'} />
       {tool && (
         <aside class="final-cta" id="final-cta">
           <p class="fc-kicker">Prêt à passer à l'action ?</p>
