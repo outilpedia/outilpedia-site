@@ -133,6 +133,13 @@ Sans visage, la miniature mise sur **3 ou 4 mots en très gros** et un fort cont
 - Tirer **des Shorts** de chaque vidéo longue, reliés à elle par la fonction « vidéo associée ». Pour les produire en série, <a href="/go/opusclip/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">OpusClip</a> découpe, recadre et sous-titre automatiquement les meilleurs passages ([notre avis](/articles/avis-opusclip/), et [notre méthode complète pour les Shorts avec l'IA](/articles/faire-shorts-youtube-ia/)).
 - **Protéger la chaîne** : le piratage de comptes YouTube passe presque toujours par un mot de passe volé. Activez la double authentification et utilisez un mot de passe unique, rangé dans un gestionnaire (voir [NordVPN ou NordPass : lequel prendre en premier ?](/articles/nordvpn-ou-nordpass/)).
 
+Avant de lancer votre chaîne, sachez que les conditions pour être payé par YouTube changent le 1er février 2027. Tout est résumé dans cette vidéo, et détaillé dans notre article sur [la monétisation YouTube 2027](/articles/monetisation-youtube-2027/).
+
+<figure class="video">
+<div class="video-frame" data-yt="oRZ7mIX1eJk"><a class="video-play" href="https://www.youtube.com/watch?v=oRZ7mIX1eJk" title="Lire la vidéo" aria-label="Lire la vidéo : Monétisation YouTube 2027 : ce qui change le 1er février (8 000 heures)"><img src="https://i.ytimg.com/vi/oRZ7mIX1eJk/hqdefault.jpg" alt="Monétisation YouTube 2027 : ce qui change le 1er février (8 000 heures)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Monétisation YouTube 2027 : ce qui change le 1er février (8 000 heures)</figcaption>
+</figure>
+
 ## Et pour vendre en ligne ensuite ?
 
 Une chaîne faceless peut aussi servir à vendre vos propres produits (formation, ebook…). Pour ça, on utilise **Systeme.io**, un outil tout-en-un avec une offre gratuite. **Notre avis après usage :** il est puissant, mais demande vraiment une prise en main pour en tirer quelque chose. Prévoyez quelques heures pour l'apprivoiser.

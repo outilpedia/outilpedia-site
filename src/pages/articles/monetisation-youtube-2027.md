@@ -5,12 +5,18 @@ seoTitle: "Monétisation YouTube 2027 : 8 000 h ou 20 M de vues Shorts"
 description: "Dès le 1er février 2027, YouTube double ses seuils de monétisation. Les nouvelles conditions, qui est concerné et comment s'adapter pour rester monétisé."
 category: video-et-ia
 date: 2026-12-04
+updated: 2026-12-21
 draft: false
 ---
 
 C'est le plus gros changement des règles de monétisation YouTube depuis des années. **À partir du 1er février 2027, une nouvelle chaîne devra cumuler deux fois plus de temps de visionnage pour toucher les revenus publicitaires.** Les Shorts changent aussi de règles, et YouTube a précisé en 2026 ce qu'il refuse de payer dans les contenus faits avec l'IA.
 
 Voici ce qui change exactement, qui est concerné, et ce qu'on vous conseille de faire dès maintenant, surtout si vous lancez une chaîne sans visage.
+
+<figure class="video">
+<div class="video-frame" data-yt="oRZ7mIX1eJk"><a class="video-play" href="https://www.youtube.com/watch?v=oRZ7mIX1eJk" title="Lire la vidéo" aria-label="Lire la vidéo : Monétisation YouTube 2027 : ce qui change le 1er février (8 000 heures)"><img src="https://i.ytimg.com/vi/oRZ7mIX1eJk/hqdefault.jpg" alt="Monétisation YouTube 2027 : ce qui change le 1er février (8 000 heures)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Monétisation YouTube 2027 : ce qui change le 1er février (8 000 heures)</figcaption>
+</figure>
 
 ## En bref : ce qui change au 1er février 2027
 
