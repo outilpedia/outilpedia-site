@@ -32,6 +32,8 @@ export const ARTICLE_TOOL = {
   'avis-fliki': 'fliki',
   'avis-learnybox': 'learnybox',
   'prix-systeme-io': 'systeme',
+  'prix-nordvpn': 'nordvpn',
+  'prix-opusclip': 'opusclip',
   'avis-opusclip': 'opusclip',
   'opusclip-ou-submagic': 'opusclip',
   'faire-shorts-youtube-ia': 'opusclip',

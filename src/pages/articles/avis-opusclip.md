@@ -61,6 +61,8 @@ Depuis la version 4.0, sortie début novembre 2026, OpusClip ajoute de vraies fo
 
 *Prix relevés le 5 décembre 2026, en dollars américains. OpusClip affiche parfois des prix plus bas selon les pays : vérifiez le prix exact sur son site.*
 
+Le coût réel par minute de vidéo est calculé dans [OpusClip prix](/articles/prix-opusclip/).
+
 **Notre conseil :** si vous publiez chaque semaine, regardez directement l'offre **Pro en annuel**. Elle revient moins cher par mois que Starter, avec deux fois plus de crédits.
 
 ## OpusClip pour une chaîne YouTube sans visage : ça vaut le coup ?

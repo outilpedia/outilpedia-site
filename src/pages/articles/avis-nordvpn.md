@@ -63,6 +63,8 @@ NordVPN a renommé ses formules plusieurs fois (vous croiserez encore « Plus »
 
 *Prix relevés le 11 décembre 2026 sur la page officielle, affichés en dollars ou en euros selon votre pays (les montants sont les mêmes), hors taxes éventuelles. NordVPN change souvent ses promotions : vérifiez le prix exact au moment de commander.*
 
+Le détail par durée (1 mois, 1 an, 2 ans) et le coût total : [NordVPN prix](/articles/prix-nordvpn/).
+
 Sans engagement, la formule de base coûte environ 15 € par mois : le mensuel ne vaut le coup que pour un besoin ponctuel (un voyage de deux semaines, par exemple).
 
 <p><a class="btn" href="/go/nordvpn/avis-nordvpn-milieu" rel="sponsored nofollow" target="_blank">Comparer les formules NordVPN →</a></p>
