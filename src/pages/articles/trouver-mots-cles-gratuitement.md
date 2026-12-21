@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Trouver des mots-clés gratuitement : 7 outils et la méthode pas à pas (2027)"
-seoTitle: "Outils pour trouver des mots-clés gratuits : le comparatif (2027)"
+seoTitle: "Outils pour trouver des mots-clés gratuits (2027)"
 description: "Les sites gratuits pour trouver des mots-clés sur Google et YouTube, la vraie limite de chaque version gratuite, la méthode pas à pas et un exemple réel."
 category: marketing-et-seo
 date: 2026-12-05
