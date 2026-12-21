@@ -1,18 +1,18 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Trouver des mots-clés gratuitement : 7 outils et la méthode pas à pas (2027)"
-seoTitle: "Outils pour trouver des mots-clés : 7 gratuits (2027)"
-description: "Comment trouver des mots-clés gratuitement pour Google et YouTube : 7 outils sans abonnement, la méthode pas à pas et les mots-clés à viser quand on débute."
+seoTitle: "Outils pour trouver des mots-clés gratuits : 8 sites (2027)"
+description: "Les sites gratuits pour trouver des mots-clés sur Google et YouTube, avec la vraie limite de chaque version gratuite, la méthode pas à pas et un exemple réel."
 category: marketing-et-seo
 date: 2026-12-05
-updated: 2026-12-13
+updated: 2026-12-21
 draft: false
 ---
 
 Avant d'écrire un article ou de tourner une vidéo, une question décide presque tout : **est-ce que quelqu'un cherche ça ?** Un mot-clé, c'est simplement ce que les gens tapent dans Google ou YouTube. Bonne nouvelle : pour un site ou une chaîne qui débute, **pas besoin d'un outil à 100 € par mois** pour les trouver. Voici les 7 outils gratuits que nous utilisons, et la méthode pour choisir les bons.
 
 <div class="note">
-<p>🔎 <strong>Besoin d'idées tout de suite ?</strong> Notre <a href="/outils/generateur-mots-cles/">générateur de mots-clés gratuit</a> vous donne près de 100 idées en français par recherche (questions, intention d'achat, longue traîne), pour Google et YouTube, sans inscription.</p>
+<p>🔎 <strong>Besoin d'idées tout de suite ?</strong> Notre <a href="/outils/generateur-mots-cles/">générateur de mots-clés gratuit</a> récupère les vraies suggestions de Google ou de YouTube sur votre sujet, de A à Z : souvent plus de 100 expressions que les gens tapent réellement. Sans inscription et sans limite par jour.</p>
 </div>
 
 
@@ -75,6 +75,31 @@ Ces outils transforment un mot en dizaines de questions et de variantes, classé
 YouTube est le deuxième moteur de recherche du monde, et ses mots-clés ne sont pas toujours les mêmes que sur Google. L'extension **vidIQ** affiche, directement dans YouTube, le volume de recherche estimé d'un mot-clé, sa concurrence, et des idées de sujets. Sa version gratuite suffit pour démarrer. Nous l'utilisons pour choisir les sujets de notre propre chaîne : voir notre [avis complet sur vidIQ](/articles/avis-vidiq/).
 
 <p><a class="btn" href="/go/vidiq/trouver-mots-cles-gratuitement-texte" rel="sponsored nofollow" target="_blank">Installer vidIQ gratuitement →</a></p>
+
+## Les limites des versions gratuites, outil par outil
+
+Les grands outils SEO ont presque tous une version gratuite. Le piège, c'est la limite : on la découvre souvent au bout de quelques recherches.
+
+| Outil | Ce que la version gratuite permet | Inscription |
+|---|---|---|
+| **Notre générateur** | Les vraies suggestions de Google ou YouTube, sans limite, mais sans volume de recherche | Non |
+| **Google Keyword Planner** | Des fourchettes de volume, sans limite | Compte Google Ads |
+| **Semrush** | 10 recherches par jour, avec 10 résultats chacune | Oui |
+| **Haloscan** (base française) | 50 recherches de mots-clés par mois, 100 résultats au plus par recherche | Oui |
+| **Ubersuggest** | 3 recherches par jour | Oui |
+| **AnswerThePublic** | 3 recherches par jour avec un compte | Oui |
+
+*Limites relevées en décembre 2026 sur les pages officielles et des tests publiés. Elles changent souvent : vérifiez avant de vous inscrire.*
+
+**Notre conseil :** trouvez vos idées avec les outils sans limite (suggestions de Google, notre générateur), puis gardez les recherches gratuites de Semrush ou Haloscan pour vérifier le volume de vos 5 ou 10 meilleures idées.
+
+## Un exemple réel : ce que Search Console nous a appris
+
+Cette page a été écrite pour l'expression « trouver des mots-clés gratuitement ». Quelques semaines plus tard, Google Search Console nous a montré que les gens arrivaient surtout avec d'autres mots : « site pour trouver des mots clés », « recherche de mots clés gratuit », « générateur de mots clés gratuit ».
+
+Le dernier exemple nous a surpris : beaucoup de gens ne cherchent pas une liste d'outils, ils veulent **un outil à utiliser tout de suite**. Nous avons donc créé notre [générateur de mots-clés](/outils/generateur-mots-cles/), puis repris le titre de cette page avec les mots qu'ils tapent vraiment.
+
+C'est toute la méthode : partir d'une idée, publier, puis laisser Search Console vous dire ce que les gens cherchent vraiment.
 
 ## La méthode en 5 étapes
 
