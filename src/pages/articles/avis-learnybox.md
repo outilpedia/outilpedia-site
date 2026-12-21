@@ -11,7 +11,7 @@ methode: documente
 
 LearnyBox est une plateforme **française** pour vendre des formations en ligne : espace de cours, pages de vente, e-mails, webinaires et paiements. Elle vaut le coup si vous voulez **tout en français, avec des webinaires en direct** et un accompagnement à la française. Elle vaut moins le coup si votre budget est serré : pour vendre sans plafond, il faut au moins **39 € HT par mois**.
 
-Nous n'avons pas utilisé LearnyBox pour vendre nos propres formations. Cet avis s'appuie sur sa page de tarifs officielle, relevée le 21 décembre 2026, et sur les avis publics de ses clients.
+Nous n'avons pas utilisé LearnyBox pour vendre nos propres formations. Cet avis s'appuie sur sa page de tarifs officielle, relevée le 21 décembre 2026.
 
 ## Notre avis en bref
 
