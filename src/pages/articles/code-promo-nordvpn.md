@@ -122,6 +122,7 @@ Non. Les réductions ne valent que pour la première période. Le renouvellement
 
 ## À lire aussi
 
+- [NordVPN gratuit : essai de 7 jours ou garantie de 30 jours](/articles/nordvpn-gratuit/)
 - [NordVPN prix : abonnement 1 mois, 1 an ou 2 ans](/articles/prix-nordvpn/)
 - [Avis NordVPN 2027 : ce qu'il faut savoir avant de payer](/articles/avis-nordvpn/)
 - [NordVPN ou NordPass : lequel prendre en premier ?](/articles/nordvpn-ou-nordpass/)

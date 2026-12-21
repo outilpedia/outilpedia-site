@@ -81,7 +81,7 @@ Ce que nous conseillons :
 
 ## Les défauts de NordVPN
 
-- **Pas d'offre gratuite** : seulement la garantie satisfait ou remboursé de 30 jours.
+- **Pas d'offre gratuite** : seulement un essai de 7 jours dans certains pays (dont la France et le Canada), 3 jours sur Android, et la garantie satisfait ou remboursé de 30 jours. Le détail : [NordVPN gratuit](/articles/nordvpn-gratuit/).
 - **Engagement long** pour avoir un bon prix, payé en une fois.
 - **Renouvellement cher** (voir plus haut).
 - **Des formules qui changent souvent de nom**, ce qui rend les comparaisons confuses.
@@ -118,7 +118,7 @@ Prenez la **formule Basique** seulement si vous avez déjà un gestionnaire de m
 Oui, sur le point qui compte le plus pour un VPN : sa politique « aucun journal » a été vérifiée six fois par des cabinets indépendants, la dernière fois par Deloitte fin 2025. L'entreprise, Nord Security, est basée en Lituanie.
 
 ### NordVPN est-il gratuit ?
-Non. Il n'existe pas de version gratuite, mais la **garantie satisfait ou remboursé de 30 jours** permet de l'essayer et de demander un remboursement complet si ça ne vous convient pas.
+Non. Il n'existe pas de version gratuite, mais la **garantie satisfait ou remboursé de 30 jours** permet de l'essayer et de demander un remboursement complet si ça ne vous convient pas. En France et au Canada, notamment, il existe aussi un essai gratuit de 7 jours sur la formule Prime : voir [NordVPN gratuit](/articles/nordvpn-gratuit/).
 
 ### Combien coûte NordVPN par mois ?
 En décembre 2026, environ 2,99 € par mois pour la formule de base et 3,99 € pour la formule Premium, sur un abonnement de 2 ans (+3 mois offerts) payé en une fois. Sans engagement, comptez environ 15 € par mois.
@@ -134,6 +134,7 @@ Les réductions s'appliquent directement sur la page de commande, sans code à s
 
 ## À lire aussi
 
+- [NordVPN gratuit : essai de 7 jours ou garantie de 30 jours](/articles/nordvpn-gratuit/)
 - [Meilleur gestionnaire de mots de passe gratuit : lequel choisir, et comment quitter Chrome](/articles/meilleur-gestionnaire-mot-de-passe-gratuit/)
 - [Code promo NordVPN : comment payer le moins cher](/articles/code-promo-nordvpn/)
 - [NordVPN ou NordPass : lequel prendre en premier ?](/articles/nordvpn-ou-nordpass/)

@@ -23,6 +23,8 @@ const siteLd = path === '/' ? {
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
+    {/* Nos propres visites hors statistiques : ouvrir une fois outilpedia.com/?nostats=1 (annuler : ?nostats=0) */}
+    <script is:inline set:html={`(function(){try{var q=new URLSearchParams(location.search).get('nostats');if(q==='1')localStorage.setItem('op_nostats','1');if(q==='0')localStorage.removeItem('op_nostats');if(localStorage.getItem('op_nostats')!=='1')return;var rum=function(u){return String(u&&u.url||u).indexOf('cdn-cgi/rum')>-1};var sb=navigator.sendBeacon&&navigator.sendBeacon.bind(navigator);if(sb)navigator.sendBeacon=function(u,d){return rum(u)?true:sb(u,d)};var f=window.fetch;if(f)window.fetch=function(u,o){return rum(u)?Promise.resolve(new Response(null,{status:204})):f.apply(this,arguments)};var op=XMLHttpRequest.prototype.open,se=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this._oprum=rum(u);return op.apply(this,arguments)};XMLHttpRequest.prototype.send=function(){if(this._oprum)return;return se.apply(this,arguments)}}catch(e){}})();`} />
     {PROMO.ACTIVE && <script is:inline set:html={`if(Date.now()>Date.parse("${PROMO.END}"))document.documentElement.classList.add("promo-ended")`} />}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="impact-site-verification" value="71727b78-0802-47c3-be88-255fd838c6ba" />

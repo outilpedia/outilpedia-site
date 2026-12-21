@@ -115,5 +115,6 @@ Oui, les offres au mois sont sans engagement d'après la page de prix. Résiliez
 
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [Les meilleures alternatives à Pictory](/articles/alternatives-pictory/)
+- [Avis InVideo AI : gratuit, en français, prix réels](/articles/avis-invideo-ai/)
 - [La meilleure voix off IA](/articles/meilleure-voix-off-ia/)
 - [Les meilleurs outils IA pour créer des vidéos](/articles/meilleurs-outils-ia-video/)

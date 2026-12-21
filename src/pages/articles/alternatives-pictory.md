@@ -29,7 +29,7 @@ En novembre 2026, Pictory a fortement augmenté ses prix : l'offre Starter est p
 
 InVideo AI est le concurrent le plus proche de Pictory, mais il fonctionne à l'envers : **vous décrivez la vidéo en une phrase**, et l'outil écrit le script, choisit les images, ajoute la voix et la musique. Vous corrigez ensuite par des commandes écrites (« remplace la scène 3 »).
 
-- **Prix** : Starter à 10 $/mois en annuel (20 $ au mois, 400 crédits), Plus à 24 $/mois en annuel (60 $ au mois), Max à 60 $/mois en annuel.
+- **Prix** : Starter à 10 $/mois en annuel (20 $ au mois, 400 crédits), Plus à 30 $/mois en annuel (60 $ au mois), Max à 150 $ au mois (prix du 21 décembre 2026).
 - **Points forts** : très rapide, idéal pour produire beaucoup.
 - **Limites** : résultat plus générique si on ne le retravaille pas ; le paiement au mois coûte deux fois plus cher que l'annuel.
 

@@ -72,7 +72,7 @@ Avec la formule Premium, l'écart est le même : **107,73** sur 2 ans, contre 30
 
 Oui, dans un seul cas : un **besoin court**, comme un voyage de deux semaines. À 14,99 le mois, c'est cher sur la durée.
 
-Autre option pour un besoin court : prendre l'offre 2 ans et utiliser la **garantie de 30 jours**. Attention, c'est un remboursement à demander au support, pas un essai gratuit : vous payez d'abord la totalité.
+Autre option pour un besoin court : prendre l'offre 2 ans et utiliser la **garantie de 30 jours**. Attention, c'est un remboursement à demander au support : vous payez d'abord la totalité. Dans certains pays, dont la France et le Canada, il existe aussi un vrai essai gratuit de 7 jours sur la formule Prime : tous les détails dans [NordVPN gratuit](/articles/nordvpn-gratuit/).
 
 ## Faut-il chercher un code promo ?
 
@@ -102,6 +102,7 @@ Oui, toutes les formules ont une garantie satisfait ou remboursé de 30 jours. I
 
 ## À lire aussi
 
+- [NordVPN gratuit : essai de 7 jours ou garantie de 30 jours](/articles/nordvpn-gratuit/)
 - [Avis NordVPN : ce qu'il faut savoir avant de payer](/articles/avis-nordvpn/)
 - [Code promo NordVPN : 5 codes testés](/articles/code-promo-nordvpn/)
 - [NordVPN ou NordPass : lequel prendre en premier ?](/articles/nordvpn-ou-nordpass/)

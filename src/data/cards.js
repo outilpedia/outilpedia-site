@@ -18,6 +18,7 @@ export const CARD_LABELS = {
   'avis-learnybox': ['Avis', 'LearnyBox'],
   'prix-systeme-io': ['Prix', 'Systeme.io 2027'],
   'prix-nordvpn': ['Prix', 'NordVPN 2027'],
+  'nordvpn-gratuit': ['Essai gratuit', 'NordVPN'],
   'prix-opusclip': ['Prix', 'OpusClip 2027'],
   'avis-opusclip': ['Avis', 'OpusClip'],
   'opusclip-ou-submagic': ['Comparatif', 'OpusClip vs Submagic'],

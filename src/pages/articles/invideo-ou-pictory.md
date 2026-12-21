@@ -45,12 +45,12 @@ Autrement dit : Pictory vous laisse le contrôle, InVideo AI vous fait gagner du
 | Offre | Au mois | En annuel | Crédits par mois |
 |---|---|---|---|
 | Starter | 20 $ | 10 $/mois (120 $/an) | 400 |
-| Plus | 60 $ | 24 $/mois (288 $/an) | 2 000 |
-| Max | dès 150 $ | dès 60 $/mois (720 $/an) | 5 000 |
+| Plus | 60 $ | 30 $/mois (360 $/an) | 2 000 |
+| Max | 150 $ | 450 $ la 1re année, puis 1 800 $/an | 5 000 |
 
 Les prix sont par utilisateur. Les tarifs annuels de Plus et Max sont des prix en promotion, qui ont déjà changé plusieurs fois ces derniers mois. Les crédits non utilisés **ne sont pas reportés** au mois suivant.
 
-*Prix vérifiés en décembre 2026, en dollars. Ils changent souvent : vérifiez-les sur le site officiel avant de payer.*
+*Prix vérifiés le 21 décembre 2026, en dollars. Ils changent souvent : vérifiez-les sur le site officiel avant de payer.*
 
 ## Pictory : le contrôle, scène par scène
 

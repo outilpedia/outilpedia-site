@@ -33,6 +33,7 @@ export const ARTICLE_TOOL = {
   'avis-learnybox': 'learnybox',
   'prix-systeme-io': 'systeme',
   'prix-nordvpn': 'nordvpn',
+  'nordvpn-gratuit': 'nordvpn',
   'prix-opusclip': 'opusclip',
   'avis-opusclip': 'opusclip',
   'opusclip-ou-submagic': 'opusclip',
