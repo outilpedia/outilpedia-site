@@ -29,6 +29,8 @@ export const CATEGORIES = [
     img: '/img/cat-video-et-ia.webp',
     name: 'Vidéo et IA',
     short: 'Générateurs de vidéos, voix off IA, outils YouTube',
+    seoTitle: 'Montage vidéo IA : avis et comparatifs des outils (2027)',
+    seoDescription: 'Pictory, InVideo, ElevenLabs, OpusClip, Submagic, vidIQ : nos avis sur les outils IA pour créer vidéos et voix off sans caméra, avec prix et limites.',
     intro:
       "Les outils d'intelligence artificielle qui permettent de produire des vidéos, des voix off et des chaînes YouTube sans être devant la caméra.",
     tools: ['InVideo AI', 'Pictory', 'ElevenLabs', 'vidIQ'],

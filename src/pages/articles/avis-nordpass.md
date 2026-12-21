@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Avis NordPass 2027 : le gestionnaire de mots de passe vaut-il le coup ?"
-seoTitle: "Avis NordPass 2027 : prix, offre gratuite et limites"
-description: "NordPass : ce que fait l'offre gratuite, les prix réels de Premium et Famille, la sécurité, les défauts à connaître et pour qui c'est le bon choix."
+seoTitle: "Avis NordPass 2027 : gratuit ou Premium, que choisir ?"
+description: "NordPass vaut-il le coup ? Ce que permet l'offre gratuite, les prix réels de Premium et Famille, la sécurité et les défauts à connaître avant de payer."
 category: securite-et-outils-pratiques
 date: 2026-12-06
-updated: 2026-12-18
+updated: 2026-12-21
 draft: false
 methode: documente
 ---

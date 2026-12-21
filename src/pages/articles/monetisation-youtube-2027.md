@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Monétisation YouTube 2027 : les nouvelles conditions (8 000 heures, Shorts, IA)"
-seoTitle: "Monétisation YouTube 2027 : les nouvelles conditions"
-description: "Au 1er février 2027, YouTube double les seuils de monétisation : 8 000 heures ou 20 millions de vues de Shorts. Ce qui change et comment s'adapter."
+seoTitle: "Monétisation YouTube 2027 : 8 000 h ou 20 M de vues Shorts"
+description: "Dès le 1er février 2027, YouTube double ses seuils de monétisation. Les nouvelles conditions, qui est concerné et comment s'adapter pour rester monétisé."
 category: video-et-ia
 date: 2026-12-04
 draft: false

@@ -9,7 +9,7 @@ export function getStaticPaths() {
 
 const { cat } = Astro.props;
 ---
-<Base title={`${cat.name} : tests et comparatifs`} description={cat.intro}>
+<Base title={cat.seoTitle ?? `${cat.name} : tests et comparatifs`} description={cat.seoDescription ?? cat.intro}>
   <div class="cat-hero" style={`--c:${cat.color};--t:${cat.tint}`}>
     <div class="wrap cat-hero-grid">
       <div>
