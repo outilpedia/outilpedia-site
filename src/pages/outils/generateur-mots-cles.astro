@@ -3,10 +3,11 @@ import Base from '../../layouts/Base.astro';
 import LeadBox from '../../components/LeadBox.astro';
 
 const FAQ = [
-  ['Ce générateur de mots-clés est-il vraiment gratuit ?', "Oui : pas d'inscription, pas de limite, pas d'e-mail demandé. Tout fonctionne dans votre navigateur, rien n'est envoyé sur nos serveurs."],
+  ['Ce générateur de mots-clés est-il vraiment gratuit ?', "Oui : pas d'inscription, pas de limite par jour, pas d'e-mail demandé."],
+  ['D\'où viennent les suggestions ?', "Votre navigateur interroge directement le service de suggestions de Google (le même que celui qui complète vos recherches), avec votre sujet suivi de chaque lettre de l'alphabet et de mots comme « comment », « avis » ou « ou ». Votre sujet est donc envoyé à Google ; rien n'est envoyé ni enregistré sur nos serveurs. Si Google ne répond pas, l'outil affiche seulement les idées à vérifier."],
   ['Pourquoi n\'affiche-t-il pas le volume de recherche ?', "Les volumes viennent de bases de données payantes. Notre outil vous donne les idées ; pour vérifier qu'une idée est recherchée, cliquez sur « Google » à côté : si Google propose la même expression dans ses suggestions ou si des pages y répondent précisément, la demande existe. Pour YouTube, vidIQ affiche un volume estimé."],
   ['Combien de mots-clés viser par article ?', "Un mot-clé principal par page, plus ses variantes proches (synonymes, questions). Deux pages qui visent le même mot-clé se font concurrence."],
-  ['Ça marche pour YouTube ?', "Oui : choisissez « YouTube » avant de lancer. L'outil ajoute des formulations typiques des recherches vidéo (tuto, explication, avant/après…)."],
+  ['Ça marche pour YouTube ?', "Oui : choisissez « YouTube » avant de lancer. Les suggestions viennent alors de la barre de recherche de YouTube, qui diffère souvent de celle de Google."],
   ['Comment exporter la liste ?', "Avec le bouton « Copier tout » ou « Télécharger (CSV) » : le fichier s'ouvre dans Excel, Google Sheets ou LibreOffice."],
 ];
 const jsonld = {
@@ -17,11 +18,11 @@ const jsonld = {
   ],
 };
 ---
-<Base title="Générateur de mots-clés gratuit (sans inscription)" description="Générateur de mots-clés gratuit en français, sans inscription : tapez un sujet et obtenez près de 100 idées (questions, achat, longue traîne) pour Google et YouTube." jsonld={jsonld}>
+<Base title="Générateur de mots-clés gratuit : vraies suggestions Google" description="Outil gratuit pour trouver des mots-clés, sans inscription ni limite : les vraies suggestions de Google et YouTube sur votre sujet, de A à Z, plus des idées à vérifier." jsonld={jsonld}>
   <div class="wrap read">
     <p class="breadcrumb"><a href="/">Accueil</a> › <a href="/boite-a-outils/">Boîte à outils</a> › Générateur de mots-clés</p>
     <h1>Générateur de mots-clés gratuit</h1>
-    <p class="lead">Tapez un sujet, obtenez près d'une centaine d'idées de mots-clés en français : questions, intentions d'achat, longue traîne. Sans inscription, directement dans votre navigateur.</p>
+    <p class="lead">Tapez un sujet : l'outil récupère <strong>ce que les gens tapent vraiment</strong> dans Google ou YouTube (suggestions de recherche de A à Z, questions, comparatifs), puis ajoute des idées à vérifier. Gratuit, sans inscription et sans limite par jour.</p>
 
     <form class="kwg" id="kwg" onsubmit="return false">
       <label class="kwg-label" for="kwg-seed">Votre sujet (1 à 4 mots)</label>
@@ -53,7 +54,7 @@ const jsonld = {
     <h2>Comment utiliser le générateur en 3 étapes</h2>
     <ol>
       <li><strong>Tapez votre sujet</strong> en 1 à 4 mots, comme le taperait votre lecteur.</li>
-      <li><strong>Parcourez les blocs</strong> : questions (articles de type guide), intention d'achat (avis, prix, alternative : les pages qui rapportent), longue traîne (moins de concurrence).</li>
+      <li><strong>Commencez par les vraies suggestions</strong> : elles viennent de Google ou de YouTube, donc quelqu'un les tape. Les « idées à vérifier », en bas, sont des formules construites à partir de votre sujet : utiles pour l'inspiration, mais pas forcément recherchées.</li>
       <li><strong>Vérifiez les meilleures idées</strong> avec le bouton « Google » : si la recherche affiche des suggestions proches ou des forums, des pages anciennes ou peu précises en première page, c'est une opportunité.</li>
     </ol>
 
@@ -66,7 +67,8 @@ const jsonld = {
       <thead><tr><th></th><th>Notre générateur</th><th>Générateurs des outils SEO (Ahrefs, Semrush…)</th><th>Google Keyword Planner</th></tr></thead>
       <tbody>
         <tr><td>Prix</td><td>Gratuit, sans inscription</td><td>Version gratuite limitée, puis abonnement</td><td>Gratuit avec un compte Google Ads</td></tr>
-        <tr><td>Idées en français</td><td>Oui, conçues pour le français</td><td>Oui</td><td>Oui</td></tr>
+        <tr><td>Source des idées</td><td>Suggestions réelles de Google ou YouTube</td><td>Base de données de l'outil</td><td>Données Google Ads</td></tr>
+        <tr><td>Limite gratuite</td><td>Aucune</td><td>Souvent quelques recherches par jour (10 chez Semrush, 3 chez Ubersuggest)</td><td>Aucune, compte Google Ads requis</td></tr>
         <tr><td>Volume de recherche</td><td>Non (vérification manuelle)</td><td>Oui</td><td>Fourchettes larges sans campagne active</td></tr>
         <tr><td>Mode YouTube</td><td>Oui</td><td>Selon l'outil</td><td>Non</td></tr>
       </tbody>
@@ -95,6 +97,7 @@ const jsonld = {
     .kwg-group ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 24px; }
     .kwg-group li { break-inside: avoid; display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px dashed #eee; font-size: .95rem; }
     .kwg-group li a { font-size: .8rem; color: var(--ink-soft); white-space: nowrap; }
+    .kwg-sub { margin: -4px 0 8px; font-size: .85rem; color: var(--ink-soft); }
     .kwg-note { background: #fff6ee; border-radius: 12px; padding: 10px 14px; }
     @media (max-width: 640px) { .kwg-group ul { columns: 1; } }
   </style>
@@ -125,27 +128,59 @@ const jsonld = {
       out.push(['De A à Z (à compléter dans la recherche Google)',az]);
       return out;
     }
-    var last=[];
-    function render(){
-      var seed=clean($('kwg-seed').value);if(!seed){ $('kwg-seed').focus();return }
-      var mode=$('kwg-mode').value;var groups=build(seed,mode);last=[];
-      var box=$('kwg-groups');box.innerHTML='';var n=0;
-      groups.forEach(function(g){
-        var d=document.createElement('div');d.className='kwg-group';
-        var h=document.createElement('h3');h.textContent=g[0]+' ('+g[1].length+')';d.appendChild(h);
-        var ul=document.createElement('ul');
-        g[1].forEach(function(kw){
-          n++;last.push([g[0],kw]);
-          var li=document.createElement('li');var sp=document.createElement('span');sp.textContent=kw;li.appendChild(sp);
-          var a=document.createElement('a');var q=kw.replace('…','');
-          a.href=(mode==='youtube'?'https://www.youtube.com/results?search_query=':'https://www.google.fr/search?q=')+encodeURIComponent(q);
-          a.target='_blank';a.rel='noopener nofollow';a.textContent=mode==='youtube'?'YouTube ↗':'Google ↗';li.appendChild(a);ul.appendChild(li);
-        });
-        d.appendChild(ul);box.appendChild(d);
+    var last=[];var cbn=0;
+    function suggest(q,mode){
+      return new Promise(function(res){
+        var name='__kwg'+(++cbn);var done=false;var sc=document.createElement('script');
+        function end(v){if(done)return;done=true;try{delete window[name]}catch(e){window[name]=undefined}sc.remove();res(v)}
+        window[name]=function(d){end((d&&d[1]||[]).map(function(x){return clean(Array.isArray(x)?x[0]:x)}))};
+        sc.onerror=function(){end([])};setTimeout(function(){end([])},4500);
+        sc.src='https://suggestqueries.google.com/complete/search?client=youtube&hl=fr&gl=fr'+(mode==='youtube'?'&ds=yt':'')+'&q='+encodeURIComponent(q)+'&callback='+name;
+        document.head.appendChild(sc);
       });
-      $('kwg-count').textContent=n+' idées pour « '+seed+' »';
-      $('kwg-yt').hidden=false;
-      $('kwg-out').hidden=false;
+    }
+    async function realGroups(seed,mode){
+      var jobs=[];
+      jobs.push(['Suggestions directes',seed]);
+      ['comment','pourquoi','quel','quelle','quels','meilleur','meilleure','combien'].forEach(function(p){jobs.push(['Questions et comparatifs',p+' '+seed])});
+      ['ou','vs','avis','prix','gratuit','alternative','pour','sans'].forEach(function(p){jobs.push(['Questions et comparatifs',seed+' '+p])});
+      'abcdefghijklmnopqrstuvwxyz'.split('').forEach(function(l){jobs.push(['De A à Z',seed+' '+l])});
+      var results=new Array(jobs.length);var k=0;var total=jobs.length;
+      async function worker(){while(k<jobs.length){var n=k++;results[n]=await suggest(jobs[n][1],mode);$('kwg-count').textContent='Recherche des suggestions… '+Math.min(k,total)+'/'+total}}
+      await Promise.all([worker(),worker(),worker(),worker()]);
+      var seen={};seen[seed]=1;var by={};var order=['Suggestions directes','Questions et comparatifs','De A à Z'];
+      order.forEach(function(g){by[g]=[]});
+      jobs.forEach(function(j,n){(results[n]||[]).forEach(function(kw){if(kw&&!seen[kw]){seen[kw]=1;by[j[0]].push(kw)}})});
+      return {groups:order.map(function(g){return [g,by[g]]}).filter(function(g){return g[1].length}),seen:seen};
+    }
+    function addGroup(box,title,list,mode,note){
+      var d=document.createElement('div');d.className='kwg-group';
+      var h=document.createElement('h3');h.textContent=title+' ('+list.length+')';d.appendChild(h);
+      if(note){var p=document.createElement('p');p.className='kwg-sub';p.textContent=note;d.appendChild(p)}
+      var ul=document.createElement('ul');
+      list.forEach(function(kw){
+        last.push([title,kw]);
+        var li=document.createElement('li');var sp=document.createElement('span');sp.textContent=kw;li.appendChild(sp);
+        var a=document.createElement('a');var q=kw.replace('…','');
+        a.href=(mode==='youtube'?'https://www.youtube.com/results?search_query=':'https://www.google.fr/search?q=')+encodeURIComponent(q);
+        a.target='_blank';a.rel='noopener nofollow';a.textContent=mode==='youtube'?'YouTube ↗':'Google ↗';li.appendChild(a);ul.appendChild(li);
+      });
+      d.appendChild(ul);box.appendChild(d);
+    }
+    var busy=false;
+    async function render(){
+      var seed=clean($('kwg-seed').value);if(!seed){ $('kwg-seed').focus();return }
+      if(busy)return;busy=true;$('kwg-go').disabled=true;
+      var mode=$('kwg-mode').value;last=[];
+      var box=$('kwg-groups');box.innerHTML='';$('kwg-out').hidden=false;$('kwg-yt').hidden=true;
+      $('kwg-count').textContent='Recherche des suggestions…';
+      var real=await realGroups(seed,mode);var nReal=0;
+      var src=mode==='youtube'?'YouTube':'Google';
+      real.groups.forEach(function(g){nReal+=g[1].length;addGroup(box,g[0]+' — vraies suggestions '+src,g[1],mode,g[0]==='De A à Z'?'Ce que '+src+' propose quand on tape votre sujet suivi d\'une lettre.':'')});
+      var extra=[];build(seed,mode).forEach(function(g){if(/^De A/.test(g[0]))return;g[1].forEach(function(kw){if(!real.seen[kw]){real.seen[kw]=1;extra.push(kw)}})});
+      addGroup(box,'Autres idées à vérifier',extra,mode,'Formules courantes, construites à partir de votre sujet : elles ne sont pas forcément recherchées. Vérifiez-les avec le lien '+src+'.');
+      $('kwg-count').textContent=(nReal?nReal+' vraies suggestions '+src+' + ':'Suggestions '+src+' indisponibles pour le moment : ')+extra.length+' idées à vérifier pour « '+seed+' »';
+      $('kwg-yt').hidden=false;busy=false;$('kwg-go').disabled=false;
     }
     $('kwg').addEventListener('submit',render);
     $('kwg-copy').addEventListener('click',function(){
