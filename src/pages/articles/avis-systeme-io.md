@@ -70,7 +70,7 @@ L'intérêt est simple : au lieu de payer un outil d'emailing, un hébergeur de 
 
 Le point fort : **Systeme.io ne prend aucune commission sur vos ventes**, même avec l'offre gratuite. Vous payez seulement les frais habituels de Stripe ou PayPal. Le paiement annuel permet d'économiser environ deux mois.
 
-*Prix vérifiés le 21 novembre 2026.*
+*Prix vérifiés le 21 novembre 2026. Le détail offre par offre, avec les prix à l'année : [Systeme.io tarif](/articles/prix-systeme-io/).*
 
 ## Les points forts
 

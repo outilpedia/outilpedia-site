@@ -10,6 +10,8 @@ export const TOOLS = {
   opusclip: { name: 'OpusClip', emoji: '✂️', offer: 'Offre gratuite pour tester sur vos vidéos', cta: 'Essayer OpusClip gratuitement', href: '/opusclip' },
   submagic: { name: 'Submagic', emoji: '💬', offer: '5 vidéos gratuites pour tester, sans carte bancaire', cta: 'Essayer Submagic gratuitement', href: '/submagic' },
   nordpass: { name: 'NordPass', emoji: '🔐', offer: 'Offre gratuite sans limite de durée', cta: 'Essayer NordPass gratuitement', href: 'https://go.nordpass.io/aff_c?offer_id=488&aff_id=95927' },
+  fliki: { name: 'Fliki', emoji: '🗣️', offer: 'Offre gratuite pour tester les voix, sans carte bancaire', cta: 'Essayer Fliki gratuitement', href: 'https://fliki.ai/?via=outilpedia' },
+  learnybox: { name: 'LearnyBox', emoji: '🎓', offer: 'Offre gratuite sans limite de durée', cta: 'Essayer LearnyBox gratuitement', href: 'https://learnybox.com/aff/redaction-outilpedia/' },
   nordvpn: { name: 'NordVPN', emoji: '🛡️', offer: 'Le meilleur prix : la formule 2 ans · satisfait ou remboursé 30 jours', cta: 'Voir les offres NordVPN', href: 'https://go.nordvpn.net/aff_c?offer_id=15&aff_id=95927' },
 };
 
@@ -27,6 +29,9 @@ export const ARTICLE_TOOL = {
   'prix-pictory': 'pictory',
   'code-promo-pictory': 'pictory',
   'avis-submagic': 'submagic',
+  'avis-fliki': 'fliki',
+  'avis-learnybox': 'learnybox',
+  'prix-systeme-io': 'systeme',
   'avis-opusclip': 'opusclip',
   'opusclip-ou-submagic': 'opusclip',
   'faire-shorts-youtube-ia': 'opusclip',

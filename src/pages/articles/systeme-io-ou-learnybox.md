@@ -101,6 +101,8 @@ LearnyBox se positionne sur la **formation en ligne haut de gamme** : académie 
 
 ## Pour aller plus loin
 
+- [Avis LearnyBox : tarifs, offre gratuite et limites](/articles/avis-learnybox/)
+- [Systeme.io tarif : le prix de chaque offre](/articles/prix-systeme-io/)
 - [Systeme.io gratuit : les vraies limites, et quand passer au payant](/articles/systeme-io-gratuit-limites/)
 - [Avis Systeme.io : l'outil tout-en-un gratuit vaut-il le coup ?](/articles/avis-systeme-io/)
 - [Créer une chaîne YouTube sans montrer son visage](/articles/creer-chaine-youtube-faceless-ia/) : une bonne façon d'attirer des élèves vers votre formation.

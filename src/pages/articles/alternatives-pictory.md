@@ -23,7 +23,7 @@ En novembre 2026, Pictory a fortement augmenté ses prix : l'offre Starter est p
 | **HeyGen** | Avatar IA qui parle face caméra | Offre gratuite limitée, puis payant | Remplacer le présentateur |
 | *Pictory (référence)* | *Votre script mis en images scène par scène* | *25 $/mois en annuel, -20 % avec notre code* | *Chaînes qui écrivent leurs scripts* |
 
-*Prix publics en dollars. Fliki masque ses prix sur sa page : le montant indiqué vient des relevés publics les plus récents. Vérifiez toujours au moment du paiement.*
+*Prix publics en dollars, relevés sur les pages officielles. Vérifiez toujours au moment du paiement.*
 
 ## 1. InVideo AI : l'alternative la plus directe
 
@@ -37,7 +37,7 @@ Le comparatif détaillé est ici : [InVideo AI ou Pictory](/articles/invideo-ou-
 
 ## 2. Fliki : pour les vidéos portées par la voix
 
-Fliki transforme un texte, une idée ou un article en vidéo, avec un catalogue de plusieurs milliers de voix IA dans plus de 80 langues. Il fonctionne avec des crédits mensuels.
+Fliki transforme un texte, une idée ou un article en vidéo, avec un catalogue de plusieurs milliers de voix IA dans plus de 80 langues. Il fonctionne avec des crédits mensuels. Prix, crédits et voix françaises en détail : [notre avis sur Fliki](/articles/avis-fliki/).
 
 - **Prix** : offre gratuite (3 crédits par mois, 720p, filigrane, vidéos de 5 minutes maximum). Standard autour de 21 $/mois en annuel (180 crédits, 1080p, vidéos jusqu'à 15 minutes, 1 voix clonée). Premium pour les gros volumes.
 - **Points forts** : voix nombreuses, clonage de voix inclus dès Standard.
