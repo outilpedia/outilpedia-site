@@ -6,6 +6,7 @@ description: "Combien coûte vraiment ElevenLabs ? Minutes de voix par offre, ce
 category: video-et-ia
 date: 2026-12-07
 draft: false
+methode: documente
 ---
 
 Vous avez choisi votre voix sur ElevenLabs, il reste à choisir l'offre. Entre Starter, Creator et Pro, l'écart de prix est grand, mais la bonne offre se calcule simplement : **combien de minutes de voix off publiez-vous par mois ?** Voici les vrais prix, ce que chaque offre permet, et notre conseil selon votre rythme.

@@ -6,6 +6,7 @@ description: "La version gratuite d'ElevenLabs autorise-t-elle une chaîne moné
 category: video-et-ia
 date: 2026-12-06
 draft: false
+methode: documente
 ---
 
 Vous avez trouvé une voix française parfaite sur ElevenLabs, la version gratuite vous suffit en nombre de minutes… mais avez-vous le droit de l'utiliser sur votre chaîne YouTube ? La réponse courte est **non, dès que la vidéo rapporte de l'argent**. Voici ce que disent exactement les règles, ce qui compte comme « commercial », et l'offre minimum pour être tranquille.

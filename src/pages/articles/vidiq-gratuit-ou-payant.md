@@ -6,6 +6,7 @@ description: "Ce que fait vraiment vidIQ gratuit, ce que débloquent Boost (19 $
 category: video-et-ia
 date: 2026-12-07
 draft: false
+methode: documente
 ---
 
 Vous avez installé vidIQ, vous voyez des scores partout… et des cadenas sur les fonctions les plus intéressantes. Faut-il payer ? **Pour une chaîne qui démarre, la version gratuite suffit souvent les premières semaines.** Dès que vous publiez chaque semaine, Boost devient rentable. Voici comment trancher, sans payer pour rien.
