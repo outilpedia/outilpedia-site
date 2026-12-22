@@ -1,17 +1,17 @@
 ---
 layout: ../../layouts/Article.astro
-title: "Créer une chaîne YouTube sans montrer son visage : les 4 outils IA qu'on utilise"
+title: "Créer une chaîne YouTube sans montrer son visage : les 4 outils IA pour démarrer"
 seoTitle: "Chaîne YouTube sans montrer son visage : 4 outils IA"
-description: "La méthode complète pour une chaîne YouTube faceless : sujets, voix off IA, montage automatique, miniatures. Outils testés, prix réels et budget."
+description: "La méthode complète pour une chaîne YouTube faceless : sujets, voix off IA, montage automatique, miniatures. Outils, prix réels et budget."
 category: video-et-ia
 date: 2026-11-19
-updated: 2026-12-13
+updated: 2026-12-22
 draft: false
 ---
 
 Vous voulez lancer une chaîne YouTube, mais vous ne voulez pas montrer votre visage, vous n'aimez pas votre voix, et le montage vous fait peur ? Bonne nouvelle : ces trois obstacles se contournent aujourd'hui avec quelques outils d'intelligence artificielle. C'est ce qu'on appelle une **chaîne « faceless »**, une chaîne sans visage.
 
-Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode complète, étape par étape, avec les outils qu'on utilise vraiment, ce qu'ils font bien, ce qui coince, et ce que ça coûte.
+Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode complète, étape par étape : les outils, ce qu'ils font bien, ce qui coince, et ce que ça coûte. Pour la voix off, le montage et la vente, ce sont ceux que nous utilisons nous-mêmes (ElevenLabs, Pictory, Systeme.io) ; pour la recherche de sujets, vidIQ est présenté d'après sa documentation.
 
 <figure class="video">
 <div class="video-frame" data-yt="ZKp1w-ZDmaY"><a class="video-play" href="https://www.youtube.com/watch?v=ZKp1w-ZDmaY" title="Lire la vidéo" aria-label="Lire la vidéo : Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise"><img src="https://i.ytimg.com/vi/ZKp1w-ZDmaY/hqdefault.jpg" alt="Chaîne YouTube SANS montrer son visage : les 4 outils IA qu'on utilise" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -48,9 +48,9 @@ Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode compl
 <figcaption>En vidéo : Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ</figcaption>
 </figure>
 
-La première erreur des chaînes faceless, c'est de faire des vidéos sur des sujets que personne ne cherche. Avant d'écrire une ligne, on vérifie la demande avec **vidIQ**.
+La première erreur des chaînes faceless, c'est de faire des vidéos sur des sujets que personne ne cherche. Avant d'écrire une ligne, vérifiez la demande avec un outil comme **vidIQ**.
 
-Concrètement, on tape une idée (par exemple « faits insolites »), et vidIQ affiche :
+Concrètement, vous tapez une idée (par exemple « faits insolites »), et vidIQ affiche :
 
 - le **volume de recherche** (combien de gens cherchent ce sujet),
 - la **concurrence** (combien de vidéos existent déjà),
@@ -58,7 +58,7 @@ Concrètement, on tape une idée (par exemple « faits insolites »), et vidIQ a
 
 L'outil repère aussi les vidéos qui « explosent » chez vos concurrents, c'est-à-dire celles qui font beaucoup plus de vues que la moyenne de leur chaîne. C'est la meilleure source d'idées qui soit.
 
-**Notre avis après usage :** vidIQ est vraiment pratique, mais il faut un peu de temps pour maîtriser tous ses outils. Commencez par la recherche de mots-clés et les idées de vidéos, le reste viendra ensuite. La **version gratuite suffit pour démarrer** ; l'offre Boost (19 $/mois) ajoute des idées quotidiennes et l'optimisation des titres.
+**Notre avis :** vidIQ est pratique, mais il faut un peu de temps pour maîtriser tous ses outils. Commencez par la recherche de mots-clés et les idées de vidéos, le reste viendra ensuite. La **version gratuite suffit pour démarrer** ; l'offre Boost (19 $/mois) ajoute des idées quotidiennes et l'optimisation des titres.
 
 <p><a class="btn" href="/go/vidiq/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Essayer vidIQ gratuitement →</a></p>
 

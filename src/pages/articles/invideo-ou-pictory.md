@@ -112,7 +112,7 @@ Avec InVideo AI, on écrit par exemple : « Une vidéo de 5 minutes sur les 5 fa
 
 ## Pour aller plus loin
 
-- Notre guide complet : [Créer une chaîne YouTube sans montrer son visage : les 4 outils IA qu'on utilise](/articles/creer-chaine-youtube-faceless-ia/)
+- Notre guide complet : [Créer une chaîne YouTube sans montrer son visage : les 4 outils IA pour démarrer](/articles/creer-chaine-youtube-faceless-ia/)
 - La voix off qui va avec : <a href="/go/elevenlabs/invideo-ou-pictory-texte" rel="sponsored nofollow" target="_blank">ElevenLabs (version gratuite pour tester)</a>
 - Trouver des sujets qui marchent : <a href="/go/vidiq/invideo-ou-pictory-texte" rel="sponsored nofollow" target="_blank">vidIQ (gratuit pour commencer)</a>
 - [Avis InVideo AI : créer une vidéo complète avec une seule consigne](/articles/avis-invideo-ai/)

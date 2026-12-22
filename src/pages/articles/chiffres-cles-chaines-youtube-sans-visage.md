@@ -128,7 +128,7 @@ Ce chiffre vient d'une **simulation** de 10 000 chaînes réalisée par l'édite
 
 ## Vous lancez une chaîne sans visage ?
 
-Ces chiffres montrent deux choses : le format est accepté et monétisable, et la production en série est sanctionnée. La différence se joue sur l'originalité. Notre méthode : [créer une chaîne YouTube sans montrer son visage](/articles/creer-chaine-youtube-faceless-ia/). Pour vérifier qu'un sujet est cherché avant de tourner, nous utilisons <a href="/go/vidiq/chiffres-cles-chaines-youtube-sans-visage-texte" rel="sponsored nofollow" target="_blank">vidIQ, gratuit pour commencer</a>.
+Ces chiffres montrent deux choses : le format est accepté et monétisable, et la production en série est sanctionnée. La différence se joue sur l'originalité. Notre méthode : [créer une chaîne YouTube sans montrer son visage](/articles/creer-chaine-youtube-faceless-ia/). Pour vérifier qu'un sujet est cherché avant de tourner, vous pouvez utiliser <a href="/go/vidiq/chiffres-cles-chaines-youtube-sans-visage-texte" rel="sponsored nofollow" target="_blank">vidIQ, gratuit pour commencer</a>.
 
 ## Citer cette page
 

@@ -187,6 +187,6 @@ Si le temps de réponse du serveur reste élevé après tout ça, inutile de che
 - [Thème WordPress léger : lequel choisir en 2027 ?](/articles/theme-wordpress-leger/)
 - [Les meilleures extensions WordPress en 2027](/articles/meilleures-extensions-wordpress/)
 - [Hébergement WordPress : mutualisé ou cloud, lequel choisir ?](/articles/hebergement-wordpress-mutualise-ou-cloud/)
-- [Avis Cloudways : notre test complet](/articles/avis-cloudways/)
+- [Avis Cloudways : notre avis complet](/articles/avis-cloudways/)
 - [Serveur cloud dédié ou mutualisé pour WordPress](/articles/serveur-cloud-wordpress/)
 - [Google Search Console pour débutants](/articles/google-search-console-debutant/)

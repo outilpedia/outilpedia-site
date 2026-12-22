@@ -6,12 +6,12 @@ description: "Utiliser vidIQ pas à pas : installer l'outil, trouver des sujets 
 category: video-et-ia
 date: 2026-12-16
 draft: false
-methode: teste
+methode: documente
 ---
 
 vidIQ sert à une chose avant tout : **choisir des sujets de vidéos que les gens cherchent vraiment**, puis les présenter avec le bon titre. Mais l'outil propose tellement de fonctions qu'on s'y perd vite au début.
 
-Ce tutoriel suit la méthode que nous utilisons pour la chaîne [@outilpedia](https://www.youtube.com/@outilpedia), dans l'ordre, en commençant par les deux fonctions qui comptent vraiment. Tout ce qui suit fonctionne avec **la version gratuite**.
+Ce tutoriel suit une méthode simple, dans l'ordre, en commençant par les deux fonctions qui comptent vraiment. Il s'appuie sur la documentation officielle de vidIQ et sur sa version gratuite. Tout ce qui suit fonctionne avec **la version gratuite**.
 
 <figure class="video">
 <div class="video-frame" data-yt="x8OH7lapoQ8"><a class="video-play" href="https://www.youtube.com/watch?v=x8OH7lapoQ8" title="Lire la vidéo" aria-label="Lire la vidéo : Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ"><img src="https://i.ytimg.com/vi/x8OH7lapoQ8/hqdefault.jpg" alt="Trouver des idées de vidéos qui font des vues : la méthode gratuite avec vidIQ" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
@@ -40,11 +40,11 @@ C'est la fonction la plus utile. Tapez un sujet, au plus près de ce qu'un spect
 
 Regardez aussi la liste des **mots-clés associés** sous les résultats : c'est souvent là que se cache le sujet vert, plus précis, que personne n'a encore bien traité.
 
-> **Notre règle :** pour une chaîne de moins de 1 000 abonnés, on ne garde que les sujets verts ou orange, et on vérifie qu'au moins une **petite chaîne** a fait de bonnes vues sur ce sujet. C'est la meilleure preuve que YouTube le montre aussi aux petites chaînes.
+> **Notre conseil :** pour une chaîne de moins de 1 000 abonnés, ne gardez que les sujets verts ou orange, et vérifiez qu'au moins une **petite chaîne** a fait de bonnes vues sur ce sujet. C'est la meilleure preuve que YouTube le montre aussi aux petites chaînes.
 
 ## Étape 3 : repérer les vidéos qui surperforment
 
-C'est notre meilleure source d'idées. vidIQ repère les vidéos qui font **beaucoup plus de vues que la moyenne de leur chaîne**. Une vidéo qui fait dix fois la moyenne d'une petite chaîne n'a pas profité de la notoriété de son auteur : c'est **le sujet** qui a plu.
+C'est souvent la meilleure source d'idées. vidIQ repère les vidéos qui font **beaucoup plus de vues que la moyenne de leur chaîne**. Une vidéo qui fait dix fois la moyenne d'une petite chaîne n'a pas profité de la notoriété de son auteur : c'est **le sujet** qui a plu.
 
 1. Ajoutez 5 à 10 chaînes de votre thème dans le **suivi des concurrents**.
 2. Repérez leurs vidéos qui dépassent nettement leur moyenne.
@@ -87,7 +87,7 @@ Oui. La recherche de mots-clés fonctionne en français, et le suivi des concurr
 
 ### vidIQ ou TubeBuddy pour débuter ?
 
-Pour trouver des sujets, nous préférons vidIQ ; TubeBuddy est plus fort pour gérer beaucoup de vidéos d'un coup. Le comparatif complet : [vidIQ ou TubeBuddy](/articles/vidiq-ou-tubebuddy/).
+Pour trouver des sujets, vidIQ est le plus adapté ; TubeBuddy est plus fort pour gérer beaucoup de vidéos d'un coup. Le comparatif complet : [vidIQ ou TubeBuddy](/articles/vidiq-ou-tubebuddy/).
 
 ### Peut-on utiliser vidIQ pour les Shorts ?
 

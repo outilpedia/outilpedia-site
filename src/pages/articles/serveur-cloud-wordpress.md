@@ -63,7 +63,7 @@ Le petit serveur DigitalOcean démarre autour de 11 à 14 $ par mois. Vous payez
 
 <p><a class="btn" href="/go/cloudways/serveur-cloud-wordpress-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement 5 jours →</a></p>
 
-Notre test complet : [Avis Cloudways](/articles/avis-cloudways/).
+Notre avis complet : [Avis Cloudways](/articles/avis-cloudways/).
 
 ## Kinsta : excellent, mais pour un seul site et un gros budget
 
