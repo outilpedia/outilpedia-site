@@ -23,6 +23,8 @@ Vous avez choisi votre voix sur ElevenLabs, il reste à choisir l'offre. Entre S
 
 *Prix hors taxes relevés le 7 décembre 2026 sur elevenlabs.io. Les minutes sont une estimation (environ 1 000 crédits par minute de voix) : elles varient selon le modèle de voix choisi. ElevenLabs propose souvent une réduction sur le premier mois (par exemple 1 $ pour Starter ou 11 $ pour Creator) : vérifiez l'offre du moment sur la page des prix.*
 
+Pas de code promo chez ElevenLabs : les réductions s'appliquent toutes seules. Le détail et le calcul mois ou année : [Code promo ElevenLabs](/articles/code-promo-elevenlabs/).
+
 ## Starter (6 $) : l'offre minimum pour publier
 
 Starter est **l'offre la moins chère qui autorise un usage commercial**. C'est le minimum pour une chaîne monétisée, une vidéo qui contient des liens affiliés ou une formation que vous vendez. Nous l'expliquons en détail dans [ElevenLabs gratuit : peut-on l'utiliser sur une chaîne monétisée ?](/articles/elevenlabs-gratuit-usage-commercial/).
@@ -98,6 +100,7 @@ Pour la plupart des chaînes qui démarrent, **Starter à 6 $ par mois** est la 
 
 ## À lire aussi
 
+- [Code promo ElevenLabs : il n'y en a pas, voici les vraies réductions](/articles/code-promo-elevenlabs/)
 - [Avis ElevenLabs : la voix off IA la plus naturelle en français ?](/articles/avis-elevenlabs/)
 - [ElevenLabs gratuit : peut-on l'utiliser sur une chaîne monétisée ?](/articles/elevenlabs-gratuit-usage-commercial/)
 - [Tutoriel : créer une voix off IA avec ElevenLabs](/articles/tutoriel-voix-off-elevenlabs/)

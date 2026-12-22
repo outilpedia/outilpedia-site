@@ -95,6 +95,7 @@ La version gratuite d'ElevenLabs est parfaite **pour tester les voix et choisir 
 
 ## À lire aussi
 
+- [Code promo ElevenLabs : il n'y en a pas, voici les vraies réductions](/articles/code-promo-elevenlabs/)
 - [Prix ElevenLabs : Starter, Creator ou Pro, quelle offre choisir ?](/articles/prix-elevenlabs-quelle-offre/)
 - [Avis ElevenLabs : la voix off IA la plus naturelle en français ?](/articles/avis-elevenlabs/)
 - [Tutoriel : créer une voix off IA avec ElevenLabs](/articles/tutoriel-voix-off-elevenlabs/)

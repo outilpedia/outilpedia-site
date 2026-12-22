@@ -51,6 +51,7 @@ export const ARTICLE_TOOL = {
   'norton-vpn-ou-nordvpn': 'nordvpn',
   'avis-nordvpn': 'nordvpn',
   'code-promo-nordvpn': 'nordvpn',
+  'code-promo-elevenlabs': 'elevenlabs',
   'pictory-3-agent-video-ia': 'pictory',
   'meilleures-extensions-wordpress': 'cloudways',
   'accelerer-site-wordpress': 'cloudways',

@@ -66,7 +66,7 @@ Rien à redire : **c'est facile à prendre en main**, et les **milliers de voix 
 
 **Attention :** la version gratuite sert uniquement à tester. Pour publier sur une chaîne YouTube monétisée ou vendre une formation, il faut **au minimum l'offre Starter**.
 
-*Prix vérifiés le 21 novembre 2026. Ils changent régulièrement : vérifiez sur le site officiel.*
+*Prix vérifiés le 22 décembre 2026. Ils changent régulièrement : vérifiez sur le site officiel. Il n'y a pas de code promo, mais le premier mois est souvent réduit (1 $ pour Starter, 11 $ pour Creator) : voir [code promo ElevenLabs](/articles/code-promo-elevenlabs/).*
 
 ## Les points forts
 
@@ -95,6 +95,7 @@ Si vous créez des vidéos sans montrer votre visage, ou si vous n'aimez pas vot
 
 - [Prix ElevenLabs : Starter, Creator ou Pro, quelle offre choisir ?](/articles/prix-elevenlabs-quelle-offre/)
 - [ElevenLabs gratuit : peut-on l'utiliser sur une chaîne monétisée ?](/articles/elevenlabs-gratuit-usage-commercial/)
+- [Code promo ElevenLabs : il n'y en a pas, voici les vraies réductions](/articles/code-promo-elevenlabs/)
 - [Créer une chaîne YouTube sans montrer son visage : les 4 outils IA pour démarrer](/articles/creer-chaine-youtube-faceless-ia/)
 - [InVideo AI ou Pictory : lequel choisir ?](/articles/invideo-ou-pictory/)
 - [Créer sa voix off avec ElevenLabs : le tutoriel pas à pas](/articles/tutoriel-voix-off-elevenlabs/)

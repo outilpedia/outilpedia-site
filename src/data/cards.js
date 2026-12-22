@@ -29,6 +29,7 @@ export const CARD_LABELS = {
   'avis-nordvpn': ['Avis', 'NordVPN'],
   'heygen-ou-synthesia': ['Comparatif', 'HeyGen vs Synthesia'],
   'code-promo-nordvpn': ['Code promo', 'NordVPN'],
+  'code-promo-elevenlabs': ['Code promo', 'ElevenLabs'],
   'elevenlabs-gratuit-usage-commercial': ['Question', 'ElevenLabs gratuit'],
   'opusclip-gratuit-limites': ['Question', 'OpusClip gratuit'],
   'pictory-en-francais': ['Question', 'Pictory en français'],
