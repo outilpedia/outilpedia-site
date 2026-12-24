@@ -35,6 +35,7 @@ export const ARTICLE_TOOL = {
   'prix-nordvpn': 'nordvpn',
   'nordvpn-gratuit': 'nordvpn',
   'prix-opusclip': 'opusclip',
+  'opusclip-en-francais': 'opusclip',
   'avis-opusclip': 'opusclip',
   'opusclip-ou-submagic': 'opusclip',
   'faire-shorts-youtube-ia': 'opusclip',

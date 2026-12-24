@@ -104,6 +104,7 @@ OpusClip est **l'un des outils les plus efficaces pour transformer une vidéo lo
 
 ## À lire aussi
 
+- [OpusClip en français : ce qui marche et ce qui coince](/articles/opusclip-en-francais/)
 - [OpusClip gratuit : quelles limites ?](/articles/opusclip-gratuit-limites/)
 - [Les meilleures alternatives à OpusClip](/articles/alternatives-opusclip/)
 - [OpusClip ou Submagic : lequel choisir ?](/articles/opusclip-ou-submagic/)

@@ -20,6 +20,7 @@ export const CARD_LABELS = {
   'prix-nordvpn': ['Prix', 'NordVPN 2027'],
   'nordvpn-gratuit': ['Essai gratuit', 'NordVPN'],
   'prix-opusclip': ['Prix', 'OpusClip 2027'],
+  'opusclip-en-francais': ['En français', 'OpusClip'],
   'avis-opusclip': ['Avis', 'OpusClip'],
   'opusclip-ou-submagic': ['Comparatif', 'OpusClip vs Submagic'],
   'faire-shorts-youtube-ia': ['Guide', 'Shorts avec l\'IA'],

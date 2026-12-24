@@ -74,6 +74,7 @@ Il faut attendre le mois suivant, passer à une offre supérieure, ou acheter de
 
 ## À lire aussi
 
+- [OpusClip en français : ce qui marche et ce qui coince](/articles/opusclip-en-francais/)
 - [Avis OpusClip : transformer une vidéo longue en Shorts](/articles/avis-opusclip/)
 - [OpusClip gratuit : les limites](/articles/opusclip-gratuit-limites/)
 - [Les meilleures alternatives à OpusClip](/articles/alternatives-opusclip/)

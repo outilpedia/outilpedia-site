@@ -96,6 +96,7 @@ L'offre gratuite d'OpusClip est **un bon test**, pas un outil de production : fi
 
 ## À lire aussi
 
+- [OpusClip en français : ce qui marche et ce qui coince](/articles/opusclip-en-francais/)
 - [Avis OpusClip : transformer une vidéo longue en Shorts](/articles/avis-opusclip/)
 - [Les meilleures alternatives à OpusClip](/articles/alternatives-opusclip/)
 - [Faire des Shorts YouTube avec l'IA](/articles/faire-shorts-youtube-ia/)
