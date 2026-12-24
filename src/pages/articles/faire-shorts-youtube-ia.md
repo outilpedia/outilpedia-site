@@ -23,6 +23,11 @@ Les Shorts sont la façon la plus rapide de faire découvrir une chaîne YouTube
 
 ## Méthode 1 : découper vos vidéos longues en Shorts (la plus rentable)
 
+<figure class="video">
+<div class="video-frame" data-yt="qVgH_KW2lKU"><a class="video-play" href="https://www.youtube.com/watch?v=qVgH_KW2lKU" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)"><img src="https://i.ytimg.com/vi/qVgH_KW2lKU/hqdefault.jpg" alt="Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)</figcaption>
+</figure>
+
 Si vous publiez déjà des vidéos longues, c'est la méthode à privilégier. Un Short tiré d'une vidéo longue peut renvoyer le spectateur vers elle, et c'est la vidéo longue qui rapporte.
 
 **L'outil : OpusClip.** Vous lui donnez le lien de votre vidéo YouTube ; son IA repère les meilleurs passages, les recadre au format vertical, ajoute des sous-titres animés en français et donne à chaque clip un score de potentiel. Il y a une offre gratuite (avec filigrane) pour tester, puis des formules à partir de 15 $ par mois. Notre [avis complet sur OpusClip](/articles/avis-opusclip/) détaille les prix et les limites.

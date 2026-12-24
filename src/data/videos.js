@@ -1,6 +1,7 @@
 // Vidéos de la chaîne YouTube Outilpedia, de la plus récente à la plus ancienne.
 // Pour en ajouter une : copier une ligne, mettre l'identifiant YouTube, le titre et l'article associé.
 export const VIDEOS = [
+  { id: 'qVgH_KW2lKU', title: "Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)", article: '/articles/avis-opusclip/' },
   { id: 'oRZ7mIX1eJk', title: "Monétisation YouTube 2027 : ce qui change le 1er février (8 000 heures)", article: '/articles/monetisation-youtube-2027/' },
   { id: 'p3dqBEg-Ypg', title: 'NordVPN ou NordPass : lequel prendre en premier ?', article: '/articles/nordvpn-ou-nordpass/' },
   { id: 'Gq32TZ2Eacs', title: 'Être trouvé sur Google : la méthode gratuite pour un petit site', article: '/articles/google-search-console-debutant/' },

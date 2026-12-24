@@ -11,6 +11,11 @@ methode: documente
 
 OpusClip transforme une vidéo longue en clips courts pour YouTube Shorts, TikTok et Instagram Reels. Il existe une offre gratuite, sans carte bancaire, mais elle est volontairement limitée. Voici exactement ce qu'elle permet, les trois limites qui coincent, et à partir de quand l'offre payante devient rentable.
 
+<figure class="video">
+<div class="video-frame" data-yt="qVgH_KW2lKU"><a class="video-play" href="https://www.youtube.com/watch?v=qVgH_KW2lKU" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)"><img src="https://i.ytimg.com/vi/qVgH_KW2lKU/hqdefault.jpg" alt="Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)</figcaption>
+</figure>
+
 ## L'offre gratuite en un coup d'œil
 
 | | Offre gratuite | Starter | Pro |

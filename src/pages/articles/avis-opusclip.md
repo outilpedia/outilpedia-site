@@ -12,6 +12,11 @@ methode: documente
 
 Vous publiez des vidéos longues sur YouTube et vous savez qu'il faudrait aussi des **Shorts, des Reels et des TikTok**… mais découper, recadrer et sous-titrer chaque extrait prend des heures. **OpusClip** promet de le faire à votre place : vous lui donnez une vidéo longue, il en tire plusieurs clips courts, prêts à publier. Voici ce qu'il fait vraiment, ce qu'il coûte et ses limites, pour décider s'il mérite une place dans votre boîte à outils.
 
+<figure class="video">
+<div class="video-frame" data-yt="qVgH_KW2lKU"><a class="video-play" href="https://www.youtube.com/watch?v=qVgH_KW2lKU" title="Lire la vidéo" aria-label="Lire la vidéo : Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)"><img src="https://i.ytimg.com/vi/qVgH_KW2lKU/hqdefault.jpg" alt="Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Transformer une vidéo longue en Shorts avec l'IA (tuto OpusClip)</figcaption>
+</figure>
+
 ## Notre avis en bref
 
 | | |
