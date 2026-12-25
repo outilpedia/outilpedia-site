@@ -35,6 +35,11 @@ Avant de passer des semaines à créer, vérifiez la demande :
 
 ## Étape 3 : choisir son outil
 
+<figure class="video">
+<div class="video-frame" data-yt="uMlQJ4RY5Ss"><a class="video-play" href="https://www.youtube.com/watch?v=uMlQJ4RY5Ss" title="Lire la vidéo" aria-label="Lire la vidéo : Vendre un PDF ou un ebook en ligne : Systeme.io, Gumroad ou Payhip ?"><img src="https://i.ytimg.com/vi/uMlQJ4RY5Ss/hqdefault.jpg" alt="Vendre un PDF ou un ebook en ligne : Systeme.io, Gumroad ou Payhip ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Vendre un PDF ou un ebook en ligne : Systeme.io, Gumroad ou Payhip ?</figcaption>
+</figure>
+
 Pour vendre un produit numérique, il vous faut au minimum une page de vente, un moyen de paiement et un moyen de livrer le produit. Les outils tout-en-un font les trois.
 
 - **Le plus simple et gratuit pour démarrer : Systeme.io.** Pages, paiement, e-mails et formations dans un seul outil, avec une offre gratuite sans limite de durée et 0 % de commission. Voir [Systeme.io gratuit : les vraies limites](/articles/systeme-io-gratuit-limites/).

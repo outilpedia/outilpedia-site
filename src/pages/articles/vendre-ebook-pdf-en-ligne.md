@@ -15,6 +15,11 @@ Un guide PDF, un ebook, une check-list ou un modèle : c'est le produit numériq
 
 Nous vendons nous-mêmes nos guides PDF Outilpedia en ligne depuis décembre 2026. Voici les 4 options sérieuses, avec leurs vrais frais.
 
+<figure class="video">
+<div class="video-frame" data-yt="uMlQJ4RY5Ss"><a class="video-play" href="https://www.youtube.com/watch?v=uMlQJ4RY5Ss" title="Lire la vidéo" aria-label="Lire la vidéo : Vendre un PDF ou un ebook en ligne : Systeme.io, Gumroad ou Payhip ?"><img src="https://i.ytimg.com/vi/uMlQJ4RY5Ss/hqdefault.jpg" alt="Vendre un PDF ou un ebook en ligne : Systeme.io, Gumroad ou Payhip ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Vendre un PDF ou un ebook en ligne : Systeme.io, Gumroad ou Payhip ?</figcaption>
+</figure>
+
 ## Le comparatif en bref
 
 | Plateforme | Abonnement | Ce qu'elle prend par vente | TVA européenne | Idéal pour |
