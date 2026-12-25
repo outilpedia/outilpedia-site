@@ -105,4 +105,5 @@ Pour un petit blog qui sert à attirer des inscrits, oui. Pour un site éditoria
 - [Avis Systeme.io : l'outil tout-en-un gratuit vaut-il le coup ?](/articles/avis-systeme-io/)
 - [Créer un tunnel de vente gratuit avec Systeme.io](/articles/tutoriel-tunnel-vente-systeme-io/)
 - [Systeme.io ou LearnyBox : lequel choisir ?](/articles/systeme-io-ou-learnybox/)
+- [Gumroad ou Systeme.io : où vendre son PDF ?](/articles/gumroad-ou-systeme-io/)
 - [Créer et vendre sa formation en ligne](/articles/creer-vendre-formation-en-ligne/)

@@ -43,7 +43,7 @@ Avant de passer des semaines à créer, vérifiez la demande :
 Pour vendre un produit numérique, il vous faut au minimum une page de vente, un moyen de paiement et un moyen de livrer le produit. Les outils tout-en-un font les trois.
 
 - **Le plus simple et gratuit pour démarrer : Systeme.io.** Pages, paiement, e-mails et formations dans un seul outil, avec une offre gratuite sans limite de durée et 0 % de commission. Voir [Systeme.io gratuit : les vraies limites](/articles/systeme-io-gratuit-limites/).
-- **Pour comparer les plateformes de formation :** [Meilleure plateforme pour vendre ses formations](/articles/meilleure-plateforme-vendre-formation-en-ligne/), [Systeme.io ou LearnyBox](/articles/systeme-io-ou-learnybox/), [Alternatives à ClickFunnels](/articles/alternatives-clickfunnels/).
+- **Pour comparer les plateformes de formation :** [Meilleure plateforme pour vendre ses formations](/articles/meilleure-plateforme-vendre-formation-en-ligne/), [Systeme.io ou LearnyBox](/articles/systeme-io-ou-learnybox/), [Alternatives à ClickFunnels](/articles/alternatives-clickfunnels/), [Gumroad ou Systeme.io](/articles/gumroad-ou-systeme-io/).
 - **Si vous voulez aussi un beau site vitrine :** [Systeme.io ou Wix](/articles/systeme-io-ou-wix/).
 - **Pour un livre :** Amazon KDP fait tout (impression, livraison, paiement). Commencez par le bon format : [KDP : broché ou ebook ?](/articles/kdp-broche-ou-ebook/).
 

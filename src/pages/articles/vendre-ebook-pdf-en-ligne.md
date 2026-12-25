@@ -60,6 +60,8 @@ Vous créez un produit, vous déposez le PDF, vous fixez un prix : c'est en lign
 - **Points forts** : mise en ligne en 10 minutes, TVA gérée, prix libre possible (« payez ce que vous voulez »), système d'affiliation intégré.
 - **Limites** : la commission la plus élevée des solutions de vente directe ; 30 % quand l'acheteur vient de la vitrine Discover ; seuil de versement relevé à 100 $ en 2026 ; et vos clients restent chez Gumroad plutôt que dans votre propre liste.
 
+Vous hésitez seulement entre ces deux-là ? Voir notre face-à-face [Gumroad ou Systeme.io](/articles/gumroad-ou-systeme-io/).
+
 ## Payhip : l'entre-deux
 
 Payhip ressemble à Gumroad, avec une boutique un peu plus personnalisable et des frais plus bas : 5 % en offre gratuite, 2 % à 29 $ par mois, 0 % à 99 $ par mois. La TVA européenne est gérée pour vous. C'est une bonne option si vous vendez déjà régulièrement et que les 10 % de Gumroad commencent à peser.
