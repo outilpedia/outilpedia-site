@@ -5,6 +5,7 @@ seoTitle: "Code promo ElevenLabs : les vraies réductions (2027)"
 description: "ElevenLabs n'a pas de code promo public. Les vraies réductions : 1 $ le premier mois de Starter, 11 $ pour Creator, 2 mois offerts à l'année."
 category: video-et-ia
 date: 2026-12-22
+updated: 2026-12-26
 draft: false
 methode: documente
 ---
@@ -19,11 +20,11 @@ Nous utilisons ElevenLabs pour les voix off de nos vidéos. Les offres ci-dessou
 
 | Réduction | Ce que vous payez | Condition |
 |---|---|---|
-| **Premier mois de Starter** | **1 $** au lieu de 6 $, puis 6 $/mois | Nouveaux abonnés, paiement au mois. Offre affichée jusqu'au 29 décembre 2026 |
-| **Premier mois de Creator** | **11 $** au lieu de 22 $, puis 22 $/mois | Nouveaux abonnés, paiement au mois |
+| **Premier mois de Starter** | **1 $** au lieu de 6 $, puis 6 $/mois | Nouveaux abonnés, paiement au mois. Offre affichée jusqu'au 12 janvier 2027 (prolongée : elle était annoncée jusqu'au 29 décembre) |
+| **Premier mois de Creator** | **11 $** au lieu de 22 $, puis 22 $/mois | Nouveaux abonnés, paiement au mois. Relevée le 22 décembre : vérifiez qu'elle est toujours affichée |
 | **Paiement à l'année** | **2 mois offerts** : Starter 60 $/an, Creator 220 $/an | Toutes les offres payantes |
 
-*Prix hors taxes, en dollars, relevés le 22 décembre 2026 sur elevenlabs.io. ElevenLabs change souvent ses offres de premier mois : vérifiez la page des prix avant de payer.*
+*Prix hors taxes, en dollars, relevés le 22 décembre 2026 sur elevenlabs.io, offre Starter revérifiée le 26 décembre. ElevenLabs change souvent ses offres de premier mois : vérifiez la page des prix avant de payer.*
 
 ## Premier mois à 1 $ ou paiement à l'année : lequel est le moins cher ?
 
