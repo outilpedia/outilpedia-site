@@ -102,6 +102,11 @@ Le comparatif complet : [InVideo AI ou Pictory : lequel choisir ?](/articles/inv
 4. Régler les sous-titres aux couleurs de la chaîne, baisser la musique sous la voix.
 5. Exporter en 16:9, puis recadrer les meilleurs passages en 9:16 pour les Shorts.
 
+
+<figure class="capture"><img src="/img/captures/pictory/02-mes-projets.webp" alt="Nos projets dans Pictory : les vidéos de la chaîne Outilpedia" loading="lazy" decoding="async" width="1366" height="543" style="width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb"><figcaption>Nos projets Pictory : ce sont les vraies vidéos de la chaîne Outilpedia (captures de décembre 2026).</figcaption></figure>
+
+<figure class="capture"><img src="/img/captures/pictory/03-editeur-scenes.webp" alt="Éditeur de Pictory avec une scène par phrase" loading="lazy" decoding="async" width="1366" height="543" style="width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb"><figcaption>L'éditeur : le script à gauche, une scène par phrase, l'aperçu et la frise en bas.</figcaption></figure>
+
 ## Conclusion
 
 Pictory reste **l'un des meilleurs outils pour transformer un texte en vidéo**, surtout pour une chaîne YouTube sans visage. Sa banque d'images, ses effets simples et la synchronisation de la voix font gagner des heures chaque semaine. Sa hausse de prix récente le rend moins accessible : profitez de l'essai gratuit de 14 jours pour vérifier qu'il colle à votre façon de travailler, et prenez l'abonnement annuel si vous l'adoptez.

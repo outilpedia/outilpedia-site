@@ -41,12 +41,18 @@ La qualité de la vidéo dépend surtout du script. Quelques règles simples :
 3. Choisissez le **format** : 16:9 pour YouTube, ou 9:16 pour les Shorts.
 4. Lancez la génération. En quelques instants, Pictory découpe le texte en scènes et propose des visuels.
 
+
+<figure class="capture"><img src="/img/captures/pictory/01-accueil.webp" alt="Accueil de Pictory 3.0 : créer une vidéo à partir d'une idée ou d'un script" loading="lazy" decoding="async" width="1366" height="543" style="width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb"><figcaption>L'accueil de Pictory sur notre compte (décembre 2026, Pictory 3.0) : on part d'une idée, d'un script ou d'un outil.</figcaption></figure>
+
 ## Étape 3 : ajouter la voix off
 
 Deux solutions :
 
 - **Utiliser une voix intégrée de Pictory** : rapide, et plusieurs voix ElevenLabs sont accessibles avec un volume de minutes inclus.
 - **Importer votre propre voix off** : Pictory la synchronise automatiquement avec les scènes. C'est ce que nous faisons, car cela permet de choisir exactement la voix de la chaîne.
+
+
+<figure class="capture"><img src="/img/captures/pictory/05-voix.webp" alt="Pictory : choix de la voix off en français" loading="lazy" decoding="async" width="1366" height="543" style="width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb"><figcaption>Le panneau Audio : voix intégrées en français, ou import de votre propre voix off (c'est notre choix).</figcaption></figure>
 
 ## Étape 4 : ajuster les scènes une par une
 
@@ -56,6 +62,11 @@ C'est l'étape qui fait la différence entre une vidéo moyenne et une bonne vid
 2. **Cherchez dans la banque d'images et de vidéos** avec un mot-clé plus précis. Les visuels viennent de grandes banques libres de droits, comme Storyblocks et Getty.
 3. **Générez une image par IA** si vous ne trouvez rien d'adapté, en gardant en tête que les crédits d'images IA partent vite.
 4. **Ajoutez de petits effets** (mouvements, transitions, mise en valeur de mots) pour rendre la vidéo dynamique.
+
+
+<figure class="capture"><img src="/img/captures/pictory/03-editeur-scenes.webp" alt="Éditeur Pictory : une scène par phrase du script" loading="lazy" decoding="async" width="1366" height="543" style="width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb"><figcaption>Notre projet de la vidéo 15 dans l'éditeur : une scène par phrase, la frise des scènes en bas.</figcaption></figure>
+
+<figure class="capture"><img src="/img/captures/pictory/04-visuels.webp" alt="Pictory : remplacer le visuel d'une scène" loading="lazy" decoding="async" width="1366" height="543" style="width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb"><figcaption>Pour remplacer un plan hors sujet : onglet Visuels, recherche par mot-clé dans la bibliothèque.</figcaption></figure>
 
 ## Étape 5 : sous-titres et musique
 
