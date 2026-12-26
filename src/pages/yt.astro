@@ -1,0 +1,38 @@
+---
+// Page « liens des vidéos » : une seule adresse à retenir pour les spectateurs YouTube (outilpedia.com/yt),
+// car les liens des descriptions ne sont pas cliquables tant que la chaîne n'a pas les fonctionnalités avancées.
+// Elle reprend automatiquement la liste VIDEOS (src/data/videos.js). Les boutons passent par /go/<outil>/yt-<article>.
+import Base from '../layouts/Base.astro';
+import { VIDEOS } from '../data/videos.js';
+import { TOOLS, ARTICLE_TOOL } from '../data/ctas.js';
+
+const items = VIDEOS.map((v) => {
+  const slug = v.article.split('/').filter(Boolean).pop();
+  const key = ARTICLE_TOOL[slug];
+  return { ...v, slug, key, tool: key ? TOOLS[key] : null };
+});
+---
+<Base title="Les liens de nos vidéos YouTube" description="Tous les liens et les articles cités dans les vidéos de la chaîne YouTube Outilpedia, au même endroit." noindex>
+  <div class="wrap read">
+    <p class="breadcrumb"><a href="/">Accueil</a> › Liens des vidéos</p>
+    <article class="prose">
+      <h1>Les liens de nos vidéos YouTube</h1>
+      <p class="lead">Vous venez d'une vidéo de la chaîne <a href="https://www.youtube.com/@outilpedia">@outilpedia</a> ? Retrouvez ici l'outil et l'article de chaque vidéo, de la plus récente à la plus ancienne.</p>
+      <p class="disclosure">Certains liens sont affiliés : si vous vous abonnez en passant par eux, nous touchons une commission, sans surcoût pour vous. <a href="/mention-affiliation/">Comment nous travaillons</a>.</p>
+      <p>🎓 Vous débutez ? La <a href="/formation-gratuite">formation gratuite en 5 leçons par e-mail</a> pour lancer une chaîne YouTube sans montrer son visage.</p>
+
+      {items.map((v) => (
+        <section class="yt-item">
+          <h2>{v.title}</h2>
+          <figure class="video">
+            <div class="video-frame" data-yt={v.id}><a class="video-play" href={`https://www.youtube.com/watch?v=${v.id}`} title="Lire la vidéo" aria-label={`Lire la vidéo : ${v.title}`}><img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt={v.title} loading="lazy" decoding="async" width="480" height="360" /><span class="video-btn" aria-hidden="true"></span></a></div>
+          </figure>
+          <p>
+            {v.tool && <><a class="btn" href={`/go/${v.key}/yt-${v.slug}`} rel="sponsored nofollow" target="_blank">{v.tool.emoji} {v.tool.cta} →</a><br /><small>✔ {v.tool.offer}</small><br /></>}
+            📖 <a href={v.article}>Lire l'article complet</a>
+          </p>
+        </section>
+      ))}
+    </article>
+  </div>
+</Base>
