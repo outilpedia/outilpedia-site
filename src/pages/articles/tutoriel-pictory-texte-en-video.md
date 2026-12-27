@@ -21,7 +21,7 @@ Vous avez un texte, un article ou un script, et vous voulez en faire une vidéo 
 ## Ce qu'il vous faut avant de commencer
 
 - **Un script**, ou un article déjà écrit.
-- **Un compte Pictory** : l'essai gratuit de 14 jours suffit pour suivre ce tutoriel.
+- **Un compte Pictory** : l'essai gratuit de 14 jours suffit pour suivre ce tutoriel. Il donne 300 crédits IA (jusqu'à 10 minutes de vidéo au total) et 3 projets à partir d'un script ou d'une URL, de 5 minutes maximum chacun.
 - **Une voix off**, facultative : Pictory propose des voix intégrées, mais vous pouvez aussi importer un fichier audio, par exemple créé avec [ElevenLabs](/articles/tutoriel-voix-off-elevenlabs/).
 
 ## Étape 1 : écrire un script fait pour Pictory
@@ -48,7 +48,7 @@ La qualité de la vidéo dépend surtout du script. Quelques règles simples :
 
 Deux solutions :
 
-- **Utiliser une voix intégrée de Pictory** : rapide, et plusieurs voix ElevenLabs sont accessibles avec un volume de minutes inclus. C'est ce que nous faisons : nos vidéos utilisent les voix ElevenLabs Premium de Pictory.
+- **Utiliser une voix intégrée de Pictory** : rapide, et plusieurs voix ElevenLabs sont accessibles. Les voix premium puisent, comme les autres fonctions IA, dans les crédits de votre offre. C'est ce que nous faisons : nos vidéos utilisent les voix ElevenLabs Premium de Pictory.
 - **Importer votre propre voix off** : Pictory la synchronise automatiquement avec les scènes. Pratique si vous avez déjà votre voix, enregistrée ou créée ailleurs.
 
 
@@ -75,7 +75,7 @@ C'est l'étape qui fait la différence entre une vidéo moyenne et une bonne vid
 
 ## Étape 6 : exporter et publier
 
-1. **Exportez en 1080p.**
+1. **Exportez en 1080p** (offres payantes ; l'essai gratuit exporte en 720p avec le logo Pictory).
 2. Importez la vidéo sur YouTube, avec un titre accrocheur et une miniature lisible.
 3. **Recadrez les meilleurs passages en format vertical** (9:16) pour en faire des Shorts, des TikTok ou des Reels : Pictory sait recadrer une même vidéo.
 
@@ -91,7 +91,7 @@ C'est l'étape qui fait la différence entre une vidéo moyenne et une bonne vid
 Pictory propose un **essai gratuit de 14 jours**, puis l'offre Starter à 29 $ par mois (25 $ par mois en abonnement annuel). Les prix ont augmenté en novembre 2026, et des promotions reviennent régulièrement : vérifiez le tarif exact sur le site. Notre analyse complète est dans l'[avis Pictory](/articles/avis-pictory/).
 
 <div class="note promo">
-<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur votre abonnement Pictory (mensuel ou annuel), <strong>dès le premier paiement</strong> et à chaque renouvellement, sans date limite. Passez par notre lien, puis saisissez le code au moment du paiement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
+<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur les abonnements Starter, Professional et Teams (mensuels ou annuels), <strong>dès le premier paiement</strong> et à chaque renouvellement. Non cumulable avec une autre promotion : le prix final affiché au paiement fait foi. Passez par notre lien, puis saisissez le code au moment du paiement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
 </div>
 
 <p><a class="btn" href="/go/pictory/tutoriel-pictory-texte-en-video-texte" rel="sponsored nofollow" target="_blank">Tester Pictory pendant 14 jours →</a></p>

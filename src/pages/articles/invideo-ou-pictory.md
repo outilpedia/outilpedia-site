@@ -21,7 +21,7 @@ On utilise Pictory au quotidien pour nos vidéos. InVideo AI, on l'a étudié en
 
 ## La différence en une phrase
 
-- **Pictory part de VOTRE texte** : vous écrivez le script, l'outil le met en images, scène par scène.
+- **Pictory part d'un script** : en général le vôtre (son agent IA peut aussi en écrire un), que l'outil met en images, scène par scène.
 - **InVideo AI part d'une simple consigne** : vous décrivez la vidéo voulue, l'outil écrit le script, choisit les images, ajoute la voix et monte le tout.
 
 Autrement dit : Pictory vous laisse le contrôle, InVideo AI vous fait gagner du temps.

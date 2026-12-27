@@ -24,7 +24,7 @@ Pictory affiche ses prix en dollars, ce qui ne facilite pas les comptes quand on
 *Prix publics relevés le 13 décembre 2026 sur pictory.ai, convertis au taux de la Banque de France du début décembre 2026 (1 € ≈ 1,08 $). Le montant exact en euros dépend du taux du jour et de votre banque. Selon votre pays, une TVA peut s'ajouter au moment du paiement.*
 
 <div class="note promo">
-<p>🎁 <strong>Code promo Pictory : OUTILPEDIA</strong> · <strong>-20 %</strong> sur toutes les offres payantes, mensuelles ou annuelles, dès le premier paiement et à chaque renouvellement. <a href="/articles/code-promo-pictory/">Tous les détails du code</a>.</p>
+<p>🎁 <strong>Code promo Pictory : OUTILPEDIA</strong> · <strong>-20 %</strong> sur les abonnements Starter, Professional et Teams, mensuels ou annuels, dès le premier paiement et à chaque renouvellement. Non cumulable avec une autre promotion : le prix final affiché au paiement fait foi. <a href="/articles/code-promo-pictory/">Tous les détails du code</a>.</p>
 <p><a class="btn" href="/go/pictory/prix-pictory" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
 </div>
 
@@ -32,19 +32,19 @@ Pictory affiche ses prix en dollars, ce qui ne facilite pas les comptes quand on
 
 ### Essai gratuit (14 jours)
 
-Il sert à tester : 3 vidéos de 5 minutes maximum, export en 720p avec le filigrane Pictory. Assez pour voir si l'outil vous convient, pas pour publier.
+Il sert à tester : 300 crédits IA (jusqu'à 10 minutes de vidéo au total), 3 projets à partir d'un script ou d'une URL de 5 minutes maximum chacun, export en 720p avec le logo Pictory. Assez pour voir si l'outil vous convient, pas pour publier.
 
 ### Starter : pour démarrer une chaîne
 
-- 30 minutes de vidéo par mois (360 minutes par an en annuel, créditées dès le paiement).
+- 2 000 crédits IA par mois, ou 24 000 d'un coup en annuel : jusqu'à 30 minutes de vidéo par mois (360 par an).
 - Export en 1080p, sans filigrane.
 - Avatars de la bibliothèque (pas d'avatar personnalisé), 1 kit de marque, 1 utilisateur.
 
-C'est l'offre qu'il faut pour une à deux vidéos longues par semaine.
+Elle suffit en général pour une à deux vidéos longues par semaine, selon leur durée et l'usage des fonctions IA.
 
 ### Professional : pour publier beaucoup
 
-- 90 minutes de vidéo par mois (1 080 par an en annuel).
+- 6 000 crédits IA par mois, ou 72 000 d'un coup en annuel : jusqu'à 90 minutes de vidéo par mois (1 080 par an).
 - **Clonage de voix** et voix standard illimitées, avatars clonés et 2 avatars personnalisés.
 - 5 kits de marque, plus de musiques, résumés automatiques, 29 langues.
 
@@ -52,7 +52,7 @@ Elle devient intéressante si vous publiez presque tous les jours ou si vous gé
 
 ### Teams : pour une équipe
 
-À partir de 3 utilisateurs, avec 300 minutes par mois, du travail à plusieurs sur les mêmes projets et un support prioritaire. Pour une agence ou une petite équipe de montage.
+À partir de 3 utilisateurs, avec 18 000 crédits IA par mois (216 000 en annuel, jusqu'à 300 minutes par mois), du travail à plusieurs sur les mêmes projets et un support prioritaire. Pour une agence ou une petite équipe de montage.
 
 ## Au mois ou à l'année ?
 
@@ -71,7 +71,7 @@ Si le budget reste trop serré, nous avons comparé [5 alternatives à Pictory](
 
 ## Notre avis sur le rapport qualité-prix
 
-Pour une chaîne YouTube sans visage, Starter en annuel suffit dans la grande majorité des cas. Pictory part de votre script et le met en images scène par scène : c'est ce qui permet de garder la main sur ce que dit la vidéo, là où les outils qui écrivent tout à votre place donnent des vidéos qui se ressemblent. Notre [avis complet sur Pictory](/articles/avis-pictory/) et notre [tutoriel pas à pas](/articles/tutoriel-pictory-texte-en-video/) montrent ce qu'on en tire.
+Pour une chaîne YouTube sans visage, Starter en annuel suffit dans la grande majorité des cas. Pictory met en images un script (le vôtre, ou celui que son agent IA peut écrire pour vous) scène par scène : c'est ce qui permet de garder la main sur ce que dit la vidéo, là où les outils qui écrivent tout à votre place donnent des vidéos qui se ressemblent. Notre [avis complet sur Pictory](/articles/avis-pictory/) et notre [tutoriel pas à pas](/articles/tutoriel-pictory-texte-en-video/) montrent ce qu'on en tire.
 
 <p><a class="btn" href="/go/pictory/prix-pictory-fin" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement →</a></p>
 
@@ -89,10 +89,12 @@ Il existe un essai gratuit de 14 jours, sans engagement, mais avec filigrane et 
 
 Pictory facture en dollars. Votre banque convertit au moment du paiement, avec parfois des frais de change : vérifiez ceux de votre carte.
 
+*Comment marchent les crédits : depuis fin 2026, Pictory utilise un solde de crédits IA partagé. La génération des vidéos, les révisions par l'IA, les voix premium et les images générées puisent toutes dans le même solde. Les minutes indiquées sont des maximums (« jusqu'à »), pas une garantie.*
+
 ### Quelle offre Pictory choisir pour YouTube ?
 
-Starter en annuel pour une ou deux vidéos par semaine. Professional si vous publiez presque tous les jours ou si vous voulez cloner votre voix directement dans Pictory.
+Starter en annuel pour une ou deux vidéos par semaine, si vous utilisez peu les images générées par l'IA. Professional si vous publiez presque tous les jours ou si vous voulez cloner votre voix directement dans Pictory.
 
 ### Le code OUTILPEDIA marche-t-il sur l'abonnement annuel ?
 
-Oui. Il donne -20 % sur toutes les offres payantes, mensuelles ou annuelles, dès le premier paiement et à chaque renouvellement.
+Oui. Il donne -20 % sur les abonnements Starter, Professional et Teams, mensuels ou annuels, dès le premier paiement et à chaque renouvellement. Il ne se cumule pas avec une autre promotion.

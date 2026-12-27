@@ -22,7 +22,7 @@ Vous cherchez un code promo Pictory qui marche vraiment ? Nous avons demandé à
 | **Code** | OUTILPEDIA |
 | **Réduction** | -20 % |
 | **S'applique à** | Le premier paiement et chaque renouvellement (mensuel ou annuel) |
-| **Offres concernées** | Toutes les offres payantes |
+| **Offres concernées** | Starter, Professional et Teams (mensuel ou annuel), non cumulable avec une autre promotion |
 | **Date limite** | Aucune |
 | **Pour qui** | Les lecteurs d'Outilpedia (code exclusif) |
 
@@ -79,7 +79,7 @@ Oui. Pictory nous l'a confirmé : -20 % sur le premier abonnement, mensuel ou an
 Non. Pictory l'a créé sans date limite.
 
 ### Fonctionne-t-il sur toutes les offres ?
-Oui, sur les abonnements mensuels et annuels des offres payantes.
+Il fonctionne sur les abonnements Starter, Professional et Teams, mensuels ou annuels, renouvellements compris. Il ne se cumule pas avec une autre promotion : le prix final affiché au paiement fait foi.
 
 ### Faut-il passer par votre lien pour utiliser le code ?
 Oui, c'est ce que nous vous demandons : passez par notre lien, puis saisissez le code. Cela ne vous coûte rien de plus, et c'est ce qui nous permet de continuer à tester les outils pour vous.
