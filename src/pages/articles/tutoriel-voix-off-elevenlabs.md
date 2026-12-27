@@ -10,7 +10,7 @@ draft: false
 methode: teste
 ---
 
-Vous voulez une **voix off naturelle** pour vos vidéos, sans enregistrer votre propre voix ? **ElevenLabs** est l'outil que nous utilisons pour nos vidéos. Dans ce tutoriel, on vous montre comment créer votre première voix off de A à Z, et surtout comment éviter le rendu « robot ».
+Vous voulez une **voix off naturelle** pour vos vidéos, sans enregistrer votre propre voix ? **ElevenLabs** fait les voix de nos vidéos (nous utilisons ses voix à travers Pictory, qui les intègre). Dans ce tutoriel, on vous montre comment créer votre première voix off de A à Z, et surtout comment éviter le rendu « robot ».
 
 <p><a class="btn" href="/go/elevenlabs/tutoriel-voix-off-elevenlabs-texte" rel="sponsored nofollow" target="_blank">Créer un compte ElevenLabs gratuit →</a></p>
 

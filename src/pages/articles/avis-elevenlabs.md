@@ -13,7 +13,7 @@ draft: false
 methode: teste
 ---
 
-**ElevenLabs** est devenu la référence de la voix de synthèse. YouTubeurs sans visage, créateurs de formations, podcasteurs : beaucoup l'utilisent pour obtenir une voix off naturelle sans jamais enregistrer leur propre voix. On l'utilise pour nos vidéos. Voici notre avis.
+**ElevenLabs** est devenu la référence de la voix de synthèse. YouTubeurs sans visage, créateurs de formations, podcasteurs : beaucoup l'utilisent pour obtenir une voix off naturelle sans jamais enregistrer leur propre voix. Ses voix font nos vidéos : nous les utilisons à travers Pictory, qui intègre les voix ElevenLabs. Voici notre avis.
 
 <figure class="video">
 <div class="video-frame" data-yt="iT6TH-J9NBE"><a class="video-play" href="https://www.youtube.com/watch?v=iT6TH-J9NBE" title="Lire la vidéo" aria-label="Lire la vidéo : Créer une voix off IA indétectable en français tuto ElevenLabs"><img src="https://i.ytimg.com/vi/iT6TH-J9NBE/hqdefault.jpg" alt="Créer une voix off IA indétectable en français tuto ElevenLabs" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>

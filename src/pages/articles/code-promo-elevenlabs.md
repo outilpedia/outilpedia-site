@@ -12,7 +12,7 @@ methode: documente
 
 **Il n'existe pas de code promo ElevenLabs qui marche.** La page de paiement n'a même pas de case pour en saisir un. Les codes affichés sur les sites de bons plans ne servent donc à rien. Les vraies réductions existent pourtant, et elles s'appliquent **toutes seules**, sans code.
 
-Nous utilisons ElevenLabs pour les voix off de nos vidéos. Les offres ci-dessous ont été relevées sur la page des prix officielle le 22 décembre 2026.
+Les voix off de nos vidéos sont des voix ElevenLabs, que nous utilisons à travers Pictory (ses voix Premium sont fournies par ElevenLabs). Les offres ci-dessous ont été relevées sur la page des prix officielle le 22 décembre 2026.
 
 <p><a class="btn" href="/go/elevenlabs/code-promo-elevenlabs-haut" rel="sponsored nofollow" target="_blank">Voir les offres ElevenLabs du moment →</a></p>
 

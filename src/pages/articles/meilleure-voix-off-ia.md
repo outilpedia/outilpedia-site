@@ -30,7 +30,7 @@ Une bonne **voix off IA** peut faire toute la différence pour une vidéo YouTub
 
 ## 1. ElevenLabs : la meilleure voix off IA en français
 
-**ElevenLabs** est aujourd'hui la référence, et c'est l'outil que nous utilisons pour nos vidéos. Ses voix françaises sont les plus naturelles que nous ayons entendues : intonations, respirations, liaisons, le rendu trompe très souvent l'oreille.
+**ElevenLabs** est aujourd'hui la référence, et ce sont ses voix que nous utilisons pour nos vidéos, à travers les voix Premium intégrées à Pictory. Ses voix françaises sont les plus naturelles que nous ayons entendues : intonations, respirations, liaisons, le rendu trompe très souvent l'oreille.
 
 **Ses points forts :**
 

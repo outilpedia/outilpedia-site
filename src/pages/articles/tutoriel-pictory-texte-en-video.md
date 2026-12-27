@@ -48,11 +48,11 @@ La qualité de la vidéo dépend surtout du script. Quelques règles simples :
 
 Deux solutions :
 
-- **Utiliser une voix intégrée de Pictory** : rapide, et plusieurs voix ElevenLabs sont accessibles avec un volume de minutes inclus.
-- **Importer votre propre voix off** : Pictory la synchronise automatiquement avec les scènes. C'est ce que nous faisons, car cela permet de choisir exactement la voix de la chaîne.
+- **Utiliser une voix intégrée de Pictory** : rapide, et plusieurs voix ElevenLabs sont accessibles avec un volume de minutes inclus. C'est ce que nous faisons : nos vidéos utilisent les voix ElevenLabs Premium de Pictory.
+- **Importer votre propre voix off** : Pictory la synchronise automatiquement avec les scènes. Pratique si vous avez déjà votre voix, enregistrée ou créée ailleurs.
 
 
-<figure class="capture"><img src="/img/captures/pictory/05-voix.webp" alt="Pictory : choix de la voix off en français" loading="lazy" decoding="async" width="1366" height="543" style="width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb"><figcaption>Le panneau Audio : voix intégrées en français, ou import de votre propre voix off (c'est notre choix).</figcaption></figure>
+<figure class="capture"><img src="/img/captures/pictory/05-voix.webp" alt="Pictory : choix de la voix off en français" loading="lazy" decoding="async" width="1366" height="543" style="width:100%;height:auto;border-radius:12px;border:1px solid #e5e7eb"><figcaption>Le panneau Audio : les voix intégrées en français (les voix Premium sont des voix ElevenLabs, celles que nous utilisons), ou l'import de votre propre voix off.</figcaption></figure>
 
 ## Étape 4 : ajuster les scènes une par une
 
