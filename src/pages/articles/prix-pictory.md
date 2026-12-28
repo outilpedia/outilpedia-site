@@ -38,7 +38,7 @@ Pictory affiche ses prix en dollars, ce qui ne facilite pas les comptes quand on
 
 ### Essai gratuit (14 jours)
 
-Il sert à tester : 300 crédits IA (jusqu'à 10 minutes de vidéo au total), 3 projets à partir d'un script ou d'une URL de 5 minutes maximum chacun, export en 720p avec le logo Pictory. Assez pour voir si l'outil vous convient, pas pour publier.
+Il sert à tester : 300 crédits IA (jusqu'à 10 minutes de vidéo au total), 3 projets à partir d'un script ou d'une URL de 5 minutes maximum chacun, export en 720p avec le logo Pictory. De quoi voir si l'outil vous convient. Pour exporter en 1080p et sans logo, il faut une offre payante.
 
 ### Starter : pour démarrer une chaîne
 
@@ -46,7 +46,7 @@ Il sert à tester : 300 crédits IA (jusqu'à 10 minutes de vidéo au total), 3 
 - Export en 1080p, sans filigrane.
 - Avatars de la bibliothèque (pas d'avatar personnalisé), 1 kit de marque, 1 utilisateur.
 
-Elle suffit en général pour une à deux vidéos longues par semaine, selon leur durée et l'usage des fonctions IA.
+**Exemple avec des vidéos de 5 minutes** : 2 000 crédits pour 30 minutes au maximum, cela fait environ 67 crédits par minute, donc environ 335 crédits par vidéo, soit **6 vidéos par mois au maximum**. Si vous ajoutez 10 images générées à 12 crédits l'une (tarif du modèle Nano Banana), chaque vidéo passe à environ 455 crédits, et vous en faites plutôt 4. Les voix premium et les révisions par l'IA réduisent aussi ce nombre.
 
 ### Professional : pour publier beaucoup
 
@@ -54,7 +54,9 @@ Elle suffit en général pour une à deux vidéos longues par semaine, selon leu
 - **Clonage de voix** et voix standard illimitées, avatars clonés et 2 avatars personnalisés.
 - 5 kits de marque, plus de musiques, résumés automatiques, 29 langues.
 
-Elle devient intéressante si vous publiez presque tous les jours ou si vous gérez plusieurs chaînes.
+**Même exemple, avec des vidéos de 5 minutes** : jusqu'à 18 par mois, ou environ 13 avec 10 images générées dans chacune. Elle devient intéressante quand les crédits de Starter ne couvrent plus vos vidéos, ou si vous voulez cloner votre voix.
+
+*Ces exemples sont nos calculs, faits à partir des maximums affichés par Pictory et de son [guide des crédits IA](https://kb.pictory.ai/en/articles/12382079-understanding-ai-credits), consultés le 28 décembre 2026. Votre consommation réelle dépend de la durée de vos vidéos et des fonctions IA utilisées.*
 
 ### Teams : pour une équipe
 
@@ -118,7 +120,7 @@ Pictory facture en dollars. Votre banque convertit au moment du paiement, avec p
 
 ### Quelle offre Pictory choisir pour YouTube ?
 
-Starter en annuel pour une ou deux vidéos par semaine, si vous utilisez peu les images générées par l'IA. Professional si vous publiez presque tous les jours ou si vous voulez cloner votre voix directement dans Pictory.
+Cela dépend de la durée de vos vidéos et des fonctions IA que vous utilisez. Pour des vidéos de 5 minutes, Starter en permet 6 par mois au maximum, et Professional 18 ; les images générées, les voix premium et les révisions par l'IA font baisser ces chiffres. Professional permet aussi de cloner votre voix directement dans Pictory.
 
 ### Le code OUTILPEDIA marche-t-il sur l'abonnement annuel ?
 

@@ -98,7 +98,7 @@ Pictory propose un **essai gratuit de 14 jours**, puis l'offre Starter à 29 $ p
 
 ## Conclusion
 
-Avec un bon script, une voix off soignée et dix minutes d'ajustements, Pictory permet de produire une vidéo propre sans aucune compétence en montage. C'est notre outil pour alimenter une chaîne sans visage. Si vous hésitez avec un outil qui écrit lui-même le script, lisez [InVideo AI ou Pictory : lequel choisir ?](/articles/invideo-ou-pictory/).
+Avec un bon script, une voix off soignée et dix minutes d'ajustements, Pictory permet de produire une vidéo propre sans aucune compétence en montage. C'est notre outil pour alimenter une chaîne sans visage. Vous partez sans script ? L'agent IA de Pictory peut aussi en écrire un. Et pour comparer avec un autre outil, lisez [InVideo AI ou Pictory : lequel choisir ?](/articles/invideo-ou-pictory/).
 
 ## À lire aussi
 
