@@ -5,7 +5,7 @@ seoTitle: "Avis InVideo AI 2027 : gratuit, en français, prix réels"
 description: "InVideo AI est-il gratuit, marche-t-il en français, que coûtent ses offres ? Notre avis : fonctionnement, limites, prix réels et pour quelles chaînes."
 category: video-et-ia
 date: 2026-11-23
-updated: 2026-12-21
+updated: 2026-12-28
 draft: false
 methode: documente
 ---
@@ -13,6 +13,11 @@ methode: documente
 **InVideo AI** promet quelque chose de bluffant : vous écrivez ce que vous voulez en une phrase, et l'outil vous livre une vidéo complète, avec script, images, voix off, musique et sous-titres. Pour une chaîne YouTube sans visage, c'est tentant. Mais est-ce vraiment exploitable ? Voici notre avis.
 
 Précision sur notre méthode : chez Outilpedia, nous montons nos vidéos avec Pictory. InVideo AI, nous l'avons étudié en détail à partir de ses offres, de sa documentation officielle et de ses fonctions ; un test complet en production arrivera sur le site. On vous le dit pour que vous sachiez d'où vient chaque avis.
+
+<figure class="video">
+<div class="video-frame" data-yt="YGxd7D594qg"><a class="video-play" href="https://www.youtube.com/watch?v=YGxd7D594qg" title="Lire la vidéo" aria-label="Lire la vidéo : InVideo AI ou Pictory : quelle IA pour créer vos vidéos en 2027 ?"><img src="https://i.ytimg.com/vi/YGxd7D594qg/hqdefault.jpg" alt="InVideo AI ou Pictory : quelle IA pour créer vos vidéos en 2027 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : InVideo AI ou Pictory : quelle IA pour créer vos vidéos en 2027 ?</figcaption>
+</figure>
 
 ## Notre avis en bref
 
