@@ -106,7 +106,7 @@ Un montage qui prenait une journée peut se faire en une heure environ. Pour un 
 
 **Notre avis après usage :** Pictory, c'est vraiment bien. La banque d'images est très fournie, et on peut ajouter des petits effets visuels pour dynamiser la vidéo. L'outil propose aussi des **voix ElevenLabs intégrées** et des **images générées par IA**, mais à crédit : pratique pour dépanner, mais si vous publiez régulièrement, un abonnement ElevenLabs séparé revient plus simple.
 
-Pictory propose un **essai gratuit** ; l'offre Starter démarre autour de **25 $/mois en paiement annuel** (29 $ au mois). Avec notre code **OUTILPEDIA**, vous économisez 20 % dès le premier paiement ([comment l'utiliser](/articles/code-promo-pictory/), et [notre avis complet sur Pictory](/articles/avis-pictory/)).
+Pictory propose un **essai gratuit** ; l'offre Starter démarre autour de **25 $/mois en paiement annuel** (29 $ au mois). Avec notre code **OUTILPEDIA**, vous économisez 20 % dès le premier paiement ([comment l'utiliser](/articles/prix-pictory/#code-promo-pictory), et [notre avis complet sur Pictory](/articles/avis-pictory/)).
 
 <p><a class="btn" href="/go/pictory/creer-chaine-youtube-faceless-ia-texte" rel="sponsored nofollow" target="_blank">Tester Pictory gratuitement →</a></p>
 

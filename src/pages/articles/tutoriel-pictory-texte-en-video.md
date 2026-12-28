@@ -91,7 +91,7 @@ C'est l'étape qui fait la différence entre une vidéo moyenne et une bonne vid
 Pictory propose un **essai gratuit de 14 jours**, puis l'offre Starter à 29 $ par mois (25 $ par mois en abonnement annuel). Les prix ont augmenté en novembre 2026, et des promotions reviennent régulièrement : vérifiez le tarif exact sur le site. Notre analyse complète est dans l'[avis Pictory](/articles/avis-pictory/).
 
 <div class="note promo">
-<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur les abonnements Starter, Professional et Teams (mensuels ou annuels), <strong>dès le premier paiement</strong> et à chaque renouvellement. Non cumulable avec une autre promotion : le prix final affiché au paiement fait foi. Passez par notre lien, puis saisissez le code au moment du paiement. <a href="/articles/code-promo-pictory/">Comment utiliser le code</a></p>
+<p>🎁 <strong>Code promo exclusif Outilpedia : OUTILPEDIA</strong> · <strong>-20 %</strong> sur les abonnements Starter, Professional et Teams (mensuels ou annuels), <strong>dès le premier paiement</strong> et à chaque renouvellement. Non cumulable avec une autre promotion : le prix final affiché au paiement fait foi. Passez par notre lien, puis saisissez le code au moment du paiement. <a href="/articles/prix-pictory/#code-promo-pictory">Comment utiliser le code</a></p>
 </div>
 
 <p><a class="btn" href="/go/pictory/tutoriel-pictory-texte-en-video-texte" rel="sponsored nofollow" target="_blank">Tester Pictory pendant 14 jours →</a></p>
@@ -102,7 +102,6 @@ Avec un bon script, une voix off soignée et dix minutes d'ajustements, Pictory 
 
 ## À lire aussi
 
-- [Pictory en français : est-ce que ça marche vraiment ?](/articles/pictory-en-francais/)
 - [Avis Pictory : notre test après des dizaines de vidéos](/articles/avis-pictory/)
 - [Créer une chaîne YouTube sans montrer son visage avec l'IA](/articles/creer-chaine-youtube-faceless-ia/)
 - [Créer sa voix off avec ElevenLabs : le tutoriel pas à pas](/articles/tutoriel-voix-off-elevenlabs/)

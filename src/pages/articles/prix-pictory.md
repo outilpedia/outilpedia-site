@@ -1,10 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
-title: "Prix de Pictory en 2027 : combien ça coûte vraiment, en euros"
-seoTitle: "Prix Pictory 2027 : combien ça coûte en euros ?"
+title: "Prix de Pictory en 2027 : le vrai coût en euros, et le code promo -20 %"
+seoTitle: "Prix Pictory 2027 en euros et code promo -20 %"
 description: "Combien coûte Pictory ? Starter, Professional et Teams : prix au mois et à l'année, convertis en euros, ce que chaque offre contient, et comment payer 20 % moins cher."
 category: video-et-ia
 date: 2026-12-15
+updated: 2026-12-28
 draft: false
 methode: teste
 ---
@@ -24,7 +25,7 @@ Pictory affiche ses prix en dollars, ce qui ne facilite pas les comptes quand on
 *Prix publics relevés le 13 décembre 2026 sur pictory.ai, convertis au taux de la Banque de France du début décembre 2026 (1 € ≈ 1,08 $). Le montant exact en euros dépend du taux du jour et de votre banque. Selon votre pays, une TVA peut s'ajouter au moment du paiement.*
 
 <div class="note promo">
-<p>🎁 <strong>Code promo Pictory : OUTILPEDIA</strong> · <strong>-20 %</strong> sur les abonnements Starter, Professional et Teams, mensuels ou annuels, dès le premier paiement et à chaque renouvellement. Non cumulable avec une autre promotion : le prix final affiché au paiement fait foi. <a href="/articles/code-promo-pictory/">Tous les détails du code</a>.</p>
+<p>🎁 <strong>Code promo Pictory : OUTILPEDIA</strong> · <strong>-20 %</strong> sur les abonnements Starter, Professional et Teams, mensuels ou annuels, dès le premier paiement et à chaque renouvellement. Non cumulable avec une autre promotion : le prix final affiché au paiement fait foi. <a href="#code-promo-pictory">Tous les détails du code</a>.</p>
 <p><a class="btn" href="/go/pictory/prix-pictory" rel="sponsored nofollow" target="_blank">Essayer Pictory gratuitement (14 jours) →</a></p>
 </div>
 
@@ -62,6 +63,25 @@ Elle devient intéressante si vous publiez presque tous les jours ou si vous gé
 - **Professional** : 54,50 € par mois en mensuel, contre environ 32 € en annuel. L'annuel coûte presque **40 % de moins**.
 
 Commencez par l'essai gratuit de 14 jours, puis passez à l'annuel une fois convaincu. Attention : Pictory ne rembourse pas les abonnements payés, et résilier supprime vos projets. Téléchargez vos vidéos avant d'arrêter.
+
+## Code promo Pictory
+
+Le code **OUTILPEDIA** a été créé par Pictory pour les lecteurs d'Outilpedia. Il donne **-20 %** au premier paiement et à chaque renouvellement, sans date limite.
+
+| Offre | Prix normal | Avec OUTILPEDIA | Économie sur un an |
+|---|---|---|---|
+| Starter, au mois | 29 $ / mois | 23,20 $ / mois | 69,60 $ |
+| Starter, à l'année | 300 $ / an | 240 $ / an | 60 $ |
+| Professional, au mois | 59 $ / mois | 47,20 $ / mois | 141,60 $ |
+| Professional, à l'année | 420 $ / an | 336 $ / an | 84 $ |
+
+Pour l'utiliser :
+
+1. **Créez votre compte** depuis [notre lien Pictory](/go/pictory/prix-pictory-code) et profitez des 14 jours d'essai.
+2. **Testez l'outil** sur une vraie vidéo.
+3. **Choisissez votre offre**, puis saisissez **OUTILPEDIA** dans le champ du code promo au moment du paiement.
+
+Pictory lance aussi des promotions dans l'année, comme les -50 % du Black Friday 2026. Le code ne se cumule pas avec elles : gardez la réduction la plus forte. Si le code n'est pas reconnu, écrivez au support de Pictory en le précisant.
 
 ## Pictory a-t-il augmenté ses prix ?
 

@@ -76,7 +76,7 @@ Notre comparatif : [HeyGen ou Synthesia](/articles/heygen-ou-synthesia/).
 Avant de changer d'outil, regardez le vrai coût. Avec l'abonnement **annuel** et notre code exclusif **OUTILPEDIA** (-20 % à chaque paiement, sans date limite), Pictory Starter revient à environ **20 $ par mois**, soit à peu près son ancien prix.
 
 <div class="note">
-<p>🎁 <strong>Code promo Pictory : OUTILPEDIA</strong> · -20 % dès le premier paiement et à chaque renouvellement. Le détail est dans notre page <a href="/articles/code-promo-pictory/">code promo Pictory</a>.</p>
+<p>🎁 <strong>Code promo Pictory : OUTILPEDIA</strong> · -20 % dès le premier paiement et à chaque renouvellement. Le détail est dans notre page <a href="/articles/prix-pictory/#code-promo-pictory">code promo Pictory</a>.</p>
 </div>
 
 Pictory reste notre outil de tous les jours pour une raison simple : **il part de votre script**. Vous gardez la main sur ce que dit la vidéo, et c'est ce qui fait la différence entre une chaîne sans visage qui ressemble à toutes les autres et une chaîne qui retient son public. Notre [avis complet sur Pictory](/articles/avis-pictory/) explique ce que nous en tirons.
@@ -110,7 +110,7 @@ En annuel, oui : 10 $/mois pour Starter contre 25 $ pour Pictory. Mais Starter e
 
 ### Existe-t-il une alternative à Pictory en français ?
 
-Tous les outils de cette liste acceptent le français pour le texte et les voix. Pictory aussi : voir [Pictory en français](/articles/pictory-en-francais/).
+Tous les outils de cette liste acceptent le français pour le texte et les voix. Pictory aussi : voir [Pictory en français](/articles/avis-pictory/#pictory-en-français).
 
 ### Quel outil choisir pour une chaîne YouTube sans visage ?
 

@@ -127,4 +127,4 @@ Non. Les réductions ne valent que pour la première période. Le renouvellement
 - [Avis NordVPN 2027 : ce qu'il faut savoir avant de payer](/articles/avis-nordvpn/)
 - [NordVPN ou NordPass : lequel prendre en premier ?](/articles/nordvpn-ou-nordpass/)
 - [Norton VPN ou NordVPN : lequel choisir ?](/articles/norton-vpn-ou-nordvpn/)
-- [Code promo Pictory : -20 % avec OUTILPEDIA](/articles/code-promo-pictory/)
+- [Code promo Pictory : -20 % avec OUTILPEDIA](/articles/prix-pictory/#code-promo-pictory)

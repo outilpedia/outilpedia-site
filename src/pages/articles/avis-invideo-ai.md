@@ -85,7 +85,7 @@ Si la voix ne vous convient pas, vous pouvez la remplacer par une voix [ElevenLa
 ## InVideo AI ou Pictory ?
 
 - **Prenez InVideo AI** si vous voulez aller vite, sans écrire votre script ni monter vous-même.
-- **Prenez Pictory** si vous écrivez vos propres textes et voulez garder le contrôle de chaque scène. C'est notre choix chez Outilpedia ([notre avis sur Pictory](/articles/avis-pictory/) ; code [OUTILPEDIA](/articles/code-promo-pictory/) : -20 % sur l'abonnement).
+- **Prenez Pictory** si vous écrivez vos propres textes et voulez garder le contrôle de chaque scène. C'est notre choix chez Outilpedia ([notre avis sur Pictory](/articles/avis-pictory/) ; code [OUTILPEDIA](/articles/prix-pictory/#code-promo-pictory) : -20 % sur l'abonnement).
 
 Le comparatif complet : [InVideo AI ou Pictory : lequel choisir ?](/articles/invideo-ou-pictory/)
 

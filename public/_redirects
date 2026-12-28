@@ -49,3 +49,10 @@
 /go/fliki/:src  https://fliki.ai/?via=outilpedia&utm_source=:src  302
 /pack  https://affiliation-fw.systeme.io/pack-demarrage?utm_source=outilpedia  302
 /formation-gratuite  https://affiliation-fw.systeme.io/formation-gratuite-youtube?utm_source=outilpedia  302
+# Pages Pictory regroupées le 28/12/2026.
+/articles/code-promo-pictory/  /articles/prix-pictory/  301
+/articles/code-promo-pictory  /articles/prix-pictory/  301
+/articles/pictory-en-francais/  /articles/avis-pictory/  301
+/articles/pictory-en-francais  /articles/avis-pictory/  301
+/articles/pictory-3-agent-video-ia/  /articles/avis-pictory/  301
+/articles/pictory-3-agent-video-ia  /articles/avis-pictory/  301

@@ -69,7 +69,7 @@ Deux approches :
 
 <p><a class="btn" href="/go/pictory/meilleurs-outils-ia-video-texte" rel="sponsored nofollow" target="_blank">Essayer Pictory →</a></p>
 
-Nos avis : [Avis Pictory](/articles/avis-pictory/) (et notre [code promo Pictory](/articles/code-promo-pictory/) : -20 %), [Avis InVideo AI](/articles/avis-invideo-ai/) et le duel [InVideo AI ou Pictory](/articles/invideo-ou-pictory/). Vous cherchez autre chose ? Voir nos [5 alternatives à Pictory](/articles/alternatives-pictory/).
+Nos avis : [Avis Pictory](/articles/avis-pictory/) (et notre [code promo Pictory](/articles/prix-pictory/#code-promo-pictory) : -20 %), [Avis InVideo AI](/articles/avis-invideo-ai/) et le duel [InVideo AI ou Pictory](/articles/invideo-ou-pictory/). Vous cherchez autre chose ? Voir nos [5 alternatives à Pictory](/articles/alternatives-pictory/).
 
 ## 5. La miniature
 
@@ -131,7 +131,7 @@ Oui, pour tester : vidIQ a une offre gratuite, ElevenLabs aussi, InVideo AI prop
 
 **Le piège, ce sont les minutes.** Pictory Starter donne 30 minutes de vidéo par mois. Une vidéo de 6 minutes par semaine en consomme environ 26 : cela passe. Deux vidéos de 8 minutes par semaine en demandent près de 70 : il faut l'offre Professional (90 minutes). Comptez vos minutes avant de choisir, et gardez une marge pour les versions à refaire.
 
-Avec notre code **OUTILPEDIA**, Pictory baisse encore de 20 % : le détail est dans [le calcul du code promo](/articles/code-promo-pictory/).
+Avec notre code **OUTILPEDIA**, Pictory baisse encore de 20 % : le détail est dans [le calcul du code promo](/articles/prix-pictory/#code-promo-pictory).
 
 ## Questions fréquentes
 
