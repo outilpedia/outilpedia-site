@@ -1,10 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "Systeme.io tarif 2027 : combien ça coûte vraiment, offre par offre"
-seoTitle: "Systeme.io tarif 2027 : prix des 4 offres, lequel choisir"
+seoTitle: "Systeme.io tarif 2027 : prix et limites du gratuit"
 description: "Les tarifs de Systeme.io en 2027 : gratuit, Startup 17 €, Webinaire 47 €, Illimité 97 €. Ce que contient chaque offre, le prix à l'année et laquelle choisir."
 category: vendre-en-ligne
 date: 2026-12-21
+updated: 2026-12-28
 draft: false
 methode: teste
 ---
@@ -50,17 +51,21 @@ Les fonctions sont presque les mêmes partout. Ce sont **les quantités** qui au
 
 Un détail à savoir : la page officielle affiche à la fois « nombre d'élèves illimité » pour tous les plans et **500 élèves** pour l'offre gratuite dans son tableau. Si vous comptez dépasser 500 élèves, prévoyez l'offre Startup.
 
-## L'offre gratuite : jusqu'où peut-on aller ?
+## Systeme.io gratuit : les vraies limites
 
-Plus loin qu'ailleurs. Sans carte bancaire et sans limite de durée, vous avez 2 000 contacts, 3 tunnels, une formation et des e-mails illimités. C'est suffisant pour **lancer un premier produit et faire vos premières ventes** sans rien payer, et sans commission.
+L'offre gratuite n'a pas de limite de durée et ne demande pas de carte bancaire. Elle suffit pour **lancer un premier produit et faire vos premières ventes**, sans commission. Nous l'utilisons nous-mêmes, et voici ce qui bloque en premier :
 
-Ce qui coince en premier, d'après notre usage :
+1. **Une seule règle d'automatisation.** C'est la vraie limite. Avec une seule règle (« inscrit à la page de capture, donc envoi du cadeau »), impossible d'enchaîner inscription, achat et arrêt des relances. Astuce testée sur notre compte : une règle peut avoir **plusieurs déclencheurs**, ce qui permet de brancher plusieurs pages de capture sur la même séquence.
+2. **Une seule campagne d'e-mails.** Bienvenue, leçons et présentation de l'offre doivent tenir dans la même séquence. Notre [tutoriel pour débutants](/articles/systeme-io-tutoriel-debutant/) montre comment nous avons contourné ces deux limites.
+3. **Trois tunnels.** Un cadeau gratuit, un produit, une offre spéciale, et c'est plein.
+4. **Une seule formation**, donc pas de deuxième cours ni de bonus séparé.
+5. **2 000 contacts.** Au-delà, il faut une offre payante pour en ajouter. Vos contacts, tunnels et formations sont conservés quand vous changez d'offre.
 
-- **une seule campagne e-mail** : vous ne pouvez avoir qu'une séquence automatique ;
-- **une seule règle d'automatisation** : par exemple « inscrit à la page de capture → envoi du cadeau » ;
-- **3 tunnels** : par exemple un pour votre cadeau gratuit, un pour votre produit et un pour une offre spéciale, et c'est plein.
+### Quand passer à Startup ?
 
-Nous détaillons tout dans [Systeme.io gratuit : les vraies limites](/articles/systeme-io-gratuit-limites/).
+Notre règle : **restez en gratuit tant que vous n'avez pas fait votre première vente**. Passez ensuite à Startup quand vous voulez séparer les e-mails des prospects et des clients, lancer un deuxième produit, ou quand vous approchez des 2 000 contacts. À 17 € par mois, une seule vente à 20 € couvre l'abonnement, hors frais de paiement.
+
+Systeme.io **demande une vraie prise en main**. Comptez quelques heures pour comprendre les tunnels, les tags et les automatisations, et faites-le en version gratuite, avant de payer.
 
 <p><a class="btn" href="/go/systeme/prix-systeme-io-milieu" rel="sponsored nofollow" target="_blank">Commencer avec l'offre gratuite →</a></p>
 
@@ -90,6 +95,14 @@ Oui. L'offre gratuite n'a pas de limite de durée et ne demande pas de carte ban
 
 Non, sur aucune offre. Vous payez seulement les frais de votre moyen de paiement (Stripe ou PayPal).
 
+### Peut-on utiliser son propre nom de domaine en gratuit ?
+
+Oui, un domaine personnalisé est inclus dans l'offre gratuite.
+
+### L'offre gratuite suffit-elle pour un blog ?
+
+Pour un petit blog qui sert à attirer des inscrits, oui. Pour un site avec beaucoup d'articles, WordPress reste plus complet.
+
 ### Peut-on changer d'offre en cours de route ?
 
 Oui, vous pouvez passer à l'offre supérieure quand vous atteignez une limite. Commencer gratuitement ne vous engage à rien.
@@ -101,6 +114,5 @@ La page française affiche les prix en euros : 17, 47 et 97 €. La page anglais
 ## À lire aussi
 
 - [Notre avis sur Systeme.io après usage](/articles/avis-systeme-io/)
-- [Systeme.io gratuit : les vraies limites](/articles/systeme-io-gratuit-limites/)
 - [Systeme.io ou LearnyBox : lequel choisir ?](/articles/systeme-io-ou-learnybox/)
 - [Tutoriel Systeme.io pour débutant](/articles/systeme-io-tutoriel-debutant/)

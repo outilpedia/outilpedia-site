@@ -5,7 +5,7 @@ seoTitle: "Avis OpusClip 2027 : vidéo longue en Shorts, prix et limites"
 description: "OpusClip découpe vos vidéos longues en Shorts, Reels et TikTok avec sous-titres et score de viralité. Fonctions, prix réels, limites et pour qui."
 category: video-et-ia
 date: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-28
 draft: false
 methode: documente
 ---
@@ -55,6 +55,21 @@ Depuis la version 4.0, sortie début novembre 2026, OpusClip ajoute de vraies fo
 - **L'offre gratuite sert surtout à tester** : filigrane sur les clips, pas de score de viralité ni d'édition, et des clips qu'on ne peut plus exporter au bout de 3 jours.
 - **Pensé d'abord pour les vidéos où l'on parle** (podcasts, interviews, tutoriels face caméra). Sur une chaîne sans visage avec voix off, il marche aussi, mais le recadrage automatique apporte moins.
 
+## OpusClip en français
+
+**Oui, OpusClip fonctionne avec des vidéos en français.** D'après son centre d'aide et ses pages officielles, lus en décembre 2026 :
+
+| Fonction | En français ? | À savoir |
+|---|---|---|
+| **Vidéo d'origine et découpage** | Oui | L'IA s'appuie sur ce qui est dit : il faut une voix claire |
+| **Sous-titres animés** | Oui | Texte, minutage et style modifiables avec une offre payante |
+| **Traduction des sous-titres** | Oui, vers d'autres langues | Pour une voix en anglais, il faut un outil comme [ElevenLabs](/articles/avis-elevenlabs/) |
+| **Langues de droite à gauche** | Non | L'arabe, par exemple, n'est pas pris en charge pour les sous-titres |
+
+Avant de publier un clip, relisez surtout **les noms propres et les marques**, **les chiffres** et **les apostrophes** en fin de ligne. Les meilleurs résultats viennent d'une seule voix claire, avec peu de musique et des phrases qui se comprennent sans contexte.
+
+Le site d'OpusClip a des pages en français. Nous n'avons pas pu vérifier si l'interface de l'outil est entièrement traduite.
+
 ## Les prix d'OpusClip
 
 | Offre | Prix au mois | Crédits (minutes de vidéo importée) | Pour qui |
@@ -66,7 +81,7 @@ Depuis la version 4.0, sortie début novembre 2026, OpusClip ajoute de vraies fo
 
 *Prix relevés le 5 décembre 2026, en dollars américains. OpusClip affiche parfois des prix plus bas selon les pays : vérifiez le prix exact sur son site.*
 
-Le coût réel par minute de vidéo est calculé dans [OpusClip prix](/articles/prix-opusclip/).
+Le coût réel par minute et les limites de l'offre gratuite sont détaillés dans [OpusClip prix](/articles/prix-opusclip/).
 
 **Notre conseil :** si vous publiez chaque semaine, regardez directement l'offre **Pro en annuel**. Elle revient moins cher par mois que Starter, avec deux fois plus de crédits.
 
@@ -82,7 +97,7 @@ OpusClip devient intéressant quand :
 
 Rappel utile : sur YouTube, les liens dans la description d'un Short ne sont pas cliquables. Reliez chaque Short à votre vidéo longue avec la fonction « vidéo associée » : c'est elle qui renvoie les spectateurs vers votre contenu complet.
 
-## Notre méthode avec OpusClip
+## La méthode que nous conseillons avec OpusClip
 
 1. Publier d'abord la **vidéo longue** sur YouTube.
 2. Coller son lien dans OpusClip et lancer l'analyse en français.
@@ -104,8 +119,6 @@ OpusClip est **l'un des outils les plus efficaces pour transformer une vidéo lo
 
 ## À lire aussi
 
-- [OpusClip en français : ce qui marche et ce qui coince](/articles/opusclip-en-francais/)
-- [OpusClip gratuit : quelles limites ?](/articles/opusclip-gratuit-limites/)
 - [Les meilleures alternatives à OpusClip](/articles/alternatives-opusclip/)
 - [OpusClip ou Submagic : lequel choisir ?](/articles/opusclip-ou-submagic/)
 - [Avis Submagic : prix réels, crédits et limites](/articles/avis-submagic/)

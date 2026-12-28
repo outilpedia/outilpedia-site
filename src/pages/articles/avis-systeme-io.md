@@ -126,11 +126,11 @@ Pour la prise en main pas à pas, avec nos captures, voir notre [tutoriel System
 
 Systeme.io est **le meilleur point de départ pour vendre un produit numérique en ligne** quand on a peu de budget. L'offre gratuite est généreuse, l'absence de commission sur les ventes est un vrai avantage, et tout est relié dans un seul outil en français. Son seul vrai défaut est la courbe d'apprentissage : acceptez de passer quelques heures à le comprendre, et il vous fera gagner beaucoup de temps et d'argent ensuite.
 
-Vous voulez savoir jusqu'où va l'offre gratuite ? Lisez [Systeme.io gratuit : les vraies limites](/articles/systeme-io-gratuit-limites/). Vous hésitez avec une autre plateforme française ? Lisez notre comparatif [Systeme.io ou LearnyBox](/articles/systeme-io-ou-learnybox/). Et si vous cherchez seulement un outil d'emailing, voyez notre [avis sur Brevo](/articles/avis-brevo/).
+Vous voulez savoir jusqu'où va l'offre gratuite ? Lisez [Systeme.io gratuit : les vraies limites](/articles/prix-systeme-io/#systemeio-gratuit--les-vraies-limites). Vous hésitez avec une autre plateforme française ? Lisez notre comparatif [Systeme.io ou LearnyBox](/articles/systeme-io-ou-learnybox/). Et si vous cherchez seulement un outil d'emailing, voyez notre [avis sur Brevo](/articles/avis-brevo/).
 ## Questions fréquentes
 
 ### Systeme.io est-il vraiment gratuit ?
-Oui. L'offre gratuite n'a **pas de limite de durée** et ne demande pas de carte bancaire : 2 000 contacts, 3 tunnels et 1 formation. Ses vraies limites sont détaillées dans [Systeme.io gratuit : les vraies limites](/articles/systeme-io-gratuit-limites/).
+Oui. L'offre gratuite n'a **pas de limite de durée** et ne demande pas de carte bancaire : 2 000 contacts, 3 tunnels et 1 formation. Ses vraies limites sont détaillées dans [Systeme.io gratuit : les vraies limites](/articles/prix-systeme-io/#systemeio-gratuit--les-vraies-limites).
 
 ### Systeme.io prend-il une commission sur les ventes ?
 Non, aucune, même avec l'offre gratuite. Vous ne payez que les frais habituels de Stripe ou de PayPal sur chaque paiement.

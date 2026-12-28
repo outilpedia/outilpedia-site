@@ -36,7 +36,7 @@ Son offre gratuite est la plus généreuse du marché pour vendre : 2 000 contac
 
 **Ses limites :** le design est moins libre qu'avec Wix, et le blog reste basique. Ce n'est pas l'outil idéal pour un site vitrine soigné ou un blog qui vise Google.
 
-Tous les détails dans notre [avis complet sur Systeme.io](/articles/avis-systeme-io/) et le point sur [ce que permet vraiment l'offre gratuite](/articles/systeme-io-gratuit-limites/).
+Tous les détails dans notre [avis complet sur Systeme.io](/articles/avis-systeme-io/) et le point sur [ce que permet vraiment l'offre gratuite](/articles/prix-systeme-io/#systemeio-gratuit--les-vraies-limites).
 
 <p><a class="btn" href="/go/systeme/systeme-io-ou-wix" rel="sponsored nofollow" target="_blank">Créer un compte Systeme.io gratuit →</a></p>
 

@@ -76,7 +76,7 @@ L'offre gratuite est généreuse, mais deux limites ne sautent pas aux yeux sur 
 - **1 seule campagne d'e-mails.** Impossible d'en créer une deuxième. La solution : mettre toutes vos séquences dans la même campagne, dans l'ordre (bienvenue, leçons, présentation de l'offre).
 - **1 seule règle d'automatisation.** Mais une règle peut avoir **plusieurs déclencheurs** : nous avons branché nos deux tunnels sur la même règle, qui abonne les inscrits à la même campagne.
 
-Autres limites à connaître : 3 tunnels, 1 formation (500 élèves), 1 tag, 1 domaine. Le détail est dans [Systeme.io gratuit : les vraies limites](/articles/systeme-io-gratuit-limites/).
+Autres limites à connaître : 3 tunnels, 1 formation (500 élèves), 1 tag, 1 domaine. Le détail est dans [Systeme.io gratuit : les vraies limites](/articles/prix-systeme-io/#systemeio-gratuit--les-vraies-limites).
 
 ## Quand passer à une offre payante ?
 

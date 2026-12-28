@@ -90,7 +90,7 @@ Il n'y a pas une alternative à OpusClip, mais une par besoin. Pour découper au
 
 ## À lire aussi
 
-- [OpusClip gratuit : quelles limites ?](/articles/opusclip-gratuit-limites/)
+- [OpusClip gratuit : quelles limites ?](/articles/prix-opusclip/#opusclip-gratuit--les-3-limites-qui-coincent)
 - [Avis OpusClip : transformer une vidéo longue en Shorts](/articles/avis-opusclip/)
 - [Comment faire des Shorts YouTube avec l'IA](/articles/faire-shorts-youtube-ia/)
 - [Quelle IA pour créer des vidéos ? Les meilleurs outils](/articles/meilleurs-outils-ia-video/)

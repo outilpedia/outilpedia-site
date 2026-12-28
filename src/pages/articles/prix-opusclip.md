@@ -1,10 +1,11 @@
 ---
 layout: ../../layouts/Article.astro
 title: "OpusClip prix 2027 : combien coûte vraiment une minute de vidéo"
-seoTitle: "OpusClip prix 2027 : Starter, Pro et coût par minute"
+seoTitle: "OpusClip prix 2027 : gratuit, Starter, Pro et limites"
 description: "Les prix d'OpusClip en 2027 : gratuit, Starter 15 $, Pro 29 $ ou 14,50 $ à l'année. Ce que coûte une minute de vidéo traitée, et quelle offre choisir."
 category: video-et-ia
 date: 2026-12-21
+updated: 2026-12-28
 draft: false
 methode: documente
 ---
@@ -44,7 +45,15 @@ Concrètement, avec **Pro à l'année**, découper un podcast d'une heure en Sho
 - **Vous publiez une vidéo longue de temps en temps** : **Starter** au mois, que vous pouvez arrêter quand vous voulez.
 - **Vous publiez chaque semaine** (podcast, live, vidéo YouTube) : **Pro à l'année**. Les crédits non utilisés restent disponibles 2 mois.
 
-Le détail de ce que permet l'offre gratuite : [OpusClip gratuit : les limites](/articles/opusclip-gratuit-limites/).
+## OpusClip gratuit : les 3 limites qui coincent
+
+L'offre gratuite n'a pas de date de fin et ne demande pas de carte bancaire. Elle comprend 60 crédits par mois, le découpage automatique, le recadrage vertical et les sous-titres animés. C'est un bon test, pas un outil de production :
+
+1. **Le filigrane.** Tous les clips portent le logo OpusClip. Seule une offre payante le retire.
+2. **Les 3 jours.** Vos clips ne sont plus exportables après ce délai. Téléchargez-les le jour même, sinon il faut redépenser des crédits.
+3. **Pas d'édition.** Impossible de décaler le début d'un clip ou de corriger un sous-titre : vous prenez le clip tel quel, ou vous le laissez.
+
+Si le filigrane est rédhibitoire et que vous ne voulez pas payer, voyez [les alternatives à OpusClip](/articles/alternatives-opusclip/).
 
 <p><a class="btn" href="/go/opusclip/prix-opusclip-milieu" rel="sponsored nofollow" target="_blank">Essayer OpusClip gratuitement →</a></p>
 
@@ -64,6 +73,10 @@ Oui, l'offre gratuite donne 60 crédits par mois, soit 60 minutes de vidéo envo
 
 15 $ par mois pour Starter, 29 $ par mois pour Pro, ou 14,50 $ par mois pour Pro en payant 174 $ à l'année.
 
+### Comment enlever le filigrane OpusClip ?
+
+En passant à Starter ou à Pro. Il n'existe pas de façon légitime de le retirer en restant sur l'offre gratuite.
+
 ### Peut-on payer Starter à l'année ?
 
 Non. D'après la page officielle, Starter n'existe qu'au mois. Seul Pro peut être payé à l'année.
@@ -74,8 +87,6 @@ Il faut attendre le mois suivant, passer à une offre supérieure, ou acheter de
 
 ## À lire aussi
 
-- [OpusClip en français : ce qui marche et ce qui coince](/articles/opusclip-en-francais/)
 - [Avis OpusClip : transformer une vidéo longue en Shorts](/articles/avis-opusclip/)
-- [OpusClip gratuit : les limites](/articles/opusclip-gratuit-limites/)
 - [Les meilleures alternatives à OpusClip](/articles/alternatives-opusclip/)
 - [OpusClip ou Submagic : lequel choisir ?](/articles/opusclip-ou-submagic/)

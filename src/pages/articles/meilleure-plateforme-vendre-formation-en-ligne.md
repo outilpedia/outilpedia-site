@@ -69,7 +69,7 @@ Ce que le tableau montre :
 
 ## 1. Systeme.io : la meilleure pour démarrer sans budget
 
-C'est notre premier choix pour un débutant francophone. Systeme.io réunit **pages de vente, emailing, formations, paiements et affiliation** dans un seul outil, avec une offre gratuite qui permet déjà de vendre : 2 000 contacts, 3 tunnels de vente, 1 formation et **0 % de commission** sur vos ventes. Les offres payantes coûtent 17, 47 et 97 € par mois. Avant de choisir, lisez [les vraies limites de l'offre gratuite](/articles/systeme-io-gratuit-limites/).
+C'est notre premier choix pour un débutant francophone. Systeme.io réunit **pages de vente, emailing, formations, paiements et affiliation** dans un seul outil, avec une offre gratuite qui permet déjà de vendre : 2 000 contacts, 3 tunnels de vente, 1 formation et **0 % de commission** sur vos ventes. Les offres payantes coûtent 17, 47 et 97 € par mois. Avant de choisir, lisez [les vraies limites de l'offre gratuite](/articles/prix-systeme-io/#systemeio-gratuit--les-vraies-limites).
 
 **Notre avis après usage :** imbattable sur le prix. En revanche, l'outil demande vraiment une prise en main : comptez quelques heures pour comprendre la logique des tunnels et des automatisations.
 

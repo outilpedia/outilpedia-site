@@ -100,7 +100,7 @@ Pour faire des Shorts avec l'IA sans montrer son visage, partez de ce que vous a
 
 ## À lire aussi
 
-- [OpusClip gratuit : quelles limites ?](/articles/opusclip-gratuit-limites/)
+- [OpusClip gratuit : quelles limites ?](/articles/prix-opusclip/#opusclip-gratuit--les-3-limites-qui-coincent)
 - [Les meilleures alternatives à OpusClip](/articles/alternatives-opusclip/)
 - [OpusClip ou Submagic : lequel choisir ?](/articles/opusclip-ou-submagic/)
 - [Avis OpusClip : transformer une vidéo longue en Shorts](/articles/avis-opusclip/)

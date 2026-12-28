@@ -170,11 +170,11 @@ Oui. Les pages, la campagne d'e-mails et le paiement sont inclus, sans limite de
 Comptez une après-midi pour une page de capture, une page de remerciement et une première séquence d'e-mails. Ajoutez jusqu'à une journée d'attente pour la vérification du domaine : commencez donc par là.
 
 ### Quand faut-il passer à l'offre payante ?
-Quand une seule règle et une seule campagne ne suffisent plus, par exemple pour séparer les e-mails des prospects de ceux des clients. L'offre Startup coûte 17 € par mois. Le détail est dans [les vraies limites de Systeme.io gratuit](/articles/systeme-io-gratuit-limites/).
+Quand une seule règle et une seule campagne ne suffisent plus, par exemple pour séparer les e-mails des prospects de ceux des clients. L'offre Startup coûte 17 € par mois. Le détail est dans [les vraies limites de Systeme.io gratuit](/articles/prix-systeme-io/#systemeio-gratuit--les-vraies-limites).
 
 ## À lire aussi
 
-- [Systeme.io gratuit : les vraies limites, et quand passer au payant](/articles/systeme-io-gratuit-limites/)
+- [Systeme.io gratuit : les vraies limites, et quand passer au payant](/articles/prix-systeme-io/#systemeio-gratuit--les-vraies-limites)
 - [Avis Brevo : l'emailing gratuit vaut-il le coup ?](/articles/avis-brevo/)
 - [Avis Systeme.io : l'outil tout-en-un gratuit pour vendre en ligne](/articles/avis-systeme-io/)
 - [Systeme.io ou LearnyBox : lequel choisir ?](/articles/systeme-io-ou-learnybox/)

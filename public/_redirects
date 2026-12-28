@@ -24,7 +24,7 @@
 /avis-invideo  /articles/avis-invideo-ai/  301
 /invideo-ou-pictory  /articles/invideo-ou-pictory/  301
 /cloudways-ou-o2switch  /articles/cloudways-ou-o2switch/  301
-/opusclip-francais  /articles/opusclip-en-francais/  301
+/opusclip-francais  /articles/avis-opusclip/  301
 /gumroad-ou-systeme-io  /articles/gumroad-ou-systeme-io/  301
 /prix-systeme-io  /articles/prix-systeme-io/  301
 /avis-fliki  /articles/avis-fliki/  301
@@ -49,10 +49,16 @@
 /go/fliki/:src  https://fliki.ai/?via=outilpedia&utm_source=:src  302
 /pack  https://affiliation-fw.systeme.io/pack-demarrage?utm_source=outilpedia  302
 /formation-gratuite  https://affiliation-fw.systeme.io/formation-gratuite-youtube?utm_source=outilpedia  302
-# Pages Pictory regroupées le 28/12/2026.
+# Pages regroupées le 28/12/2026 (Pictory, Systeme.io, OpusClip).
 /articles/code-promo-pictory/  /articles/prix-pictory/  301
 /articles/code-promo-pictory  /articles/prix-pictory/  301
 /articles/pictory-en-francais/  /articles/avis-pictory/  301
 /articles/pictory-en-francais  /articles/avis-pictory/  301
 /articles/pictory-3-agent-video-ia/  /articles/avis-pictory/  301
 /articles/pictory-3-agent-video-ia  /articles/avis-pictory/  301
+/articles/systeme-io-gratuit-limites/  /articles/prix-systeme-io/  301
+/articles/systeme-io-gratuit-limites  /articles/prix-systeme-io/  301
+/articles/opusclip-gratuit-limites/  /articles/prix-opusclip/  301
+/articles/opusclip-gratuit-limites  /articles/prix-opusclip/  301
+/articles/opusclip-en-francais/  /articles/avis-opusclip/  301
+/articles/opusclip-en-francais  /articles/avis-opusclip/  301

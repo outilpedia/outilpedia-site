@@ -59,7 +59,7 @@ On crée un produit, on dépose le PDF, on fixe un prix : la page est en ligne. 
 
 Avec Systeme.io, vous vendez depuis **votre propre page de vente**, et Systeme.io ne prend rien sur la vente. Surtout, chaque acheteur entre dans **votre liste e-mail** : vous pouvez lui présenter votre prochain guide ou votre formation.
 
-L'offre gratuite suffit pour démarrer : 2 000 contacts, 3 tunnels de vente, 1 formation, 1 campagne d'e-mails et 1 règle d'automatisation. Le détail, et le bon moment pour passer à Startup, sont dans [Systeme.io gratuit : les vraies limites](/articles/systeme-io-gratuit-limites/).
+L'offre gratuite suffit pour démarrer : 2 000 contacts, 3 tunnels de vente, 1 formation, 1 campagne d'e-mails et 1 règle d'automatisation. Le détail, et le bon moment pour passer à Startup, sont dans [Systeme.io gratuit : les vraies limites](/articles/prix-systeme-io/#systemeio-gratuit--les-vraies-limites).
 
 **Ses limites :** la prise en main demande quelques heures (tunnels, tags, automatisations), et la TVA reste à votre charge si vous y êtes assujetti.
 
