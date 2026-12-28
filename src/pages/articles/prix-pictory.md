@@ -12,6 +12,11 @@ methode: teste
 
 Pictory affiche ses prix en dollars, ce qui ne facilite pas les comptes quand on paie en euros. Voici **le vrai coût de chaque offre**, converti en euros, avec ce qu'elle contient et l'astuce pour payer moins cher. Nous utilisons Pictory toutes les semaines pour nos propres vidéos, c'est donc aussi notre facture.
 
+<figure class="video">
+<div class="video-frame" data-yt="YGxd7D594qg"><a class="video-play" href="https://www.youtube.com/watch?v=YGxd7D594qg" title="Lire la vidéo" aria-label="Lire la vidéo : InVideo AI ou Pictory : quelle IA pour créer vos vidéos en 2027 ?"><img src="https://i.ytimg.com/vi/YGxd7D594qg/hqdefault.jpg" alt="InVideo AI ou Pictory : quelle IA pour créer vos vidéos en 2027 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : InVideo AI ou Pictory : quelle IA pour créer vos vidéos en 2027 ?</figcaption>
+</figure>
+
 ## Les prix de Pictory en bref
 
 | Offre | Au mois | À l'année | À l'année avec le code OUTILPEDIA |
