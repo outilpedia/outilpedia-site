@@ -8,7 +8,7 @@ rating: 8.5
 ratingItem: "Pictory"
 ratingCategory: MultimediaApplication
 date: 2026-11-24
-updated: 2026-12-28
+updated: 2026-12-29
 draft: false
 methode: teste
 ---
@@ -58,7 +58,7 @@ D'après notre usage au quotidien :
 
 - **La banque d'images est énorme.** On trouve presque toujours un plan adapté à la phrase, ce qui fait gagner un temps considérable.
 - **Les petits effets visuels** (mouvements, transitions, mise en valeur des mots) suffisent à rendre une vidéo dynamique sans savoir monter.
-- **Les voix ElevenLabs sont intégrées**, avec un volume de minutes inclus, et l'on peut générer des **images par IA** directement dans l'outil, avec des crédits.
+- **Les voix ElevenLabs sont intégrées**, et l'on peut générer des **images par IA** directement dans l'outil. Les deux puisent dans le même solde de crédits IA que la génération des vidéos.
 - **La synchronisation automatique** d'une voix off importée avec les scènes : un vrai gain de temps.
 - **Les sous-titres automatiques**, personnalisables, indispensables pour les vidéos regardées sans le son.
 - **Le recadrage** d'une même vidéo en format vertical pour les Shorts, TikTok ou Reels.
@@ -67,7 +67,7 @@ D'après notre usage au quotidien :
 
 - **Une forte hausse de prix en novembre 2026.** L'offre Starter est passée de 19 $ à 29 $ par mois, et l'offre Professional de 39 $ à 59 $. Le paiement annuel limite la casse : voir [le prix de chaque offre en euros](/articles/prix-pictory/). Si le prix vous freine, comparez avec nos [5 alternatives à Pictory](/articles/alternatives-pictory/).
 - **Les choix automatiques d'images ne sont pas toujours justes** : il faut repasser sur chaque scène pour remplacer les plans hors sujet.
-- **Les crédits d'images IA partent vite** si l'on en génère beaucoup.
+- **Les crédits IA partent vite** si l'on génère beaucoup d'images : le solde est partagé avec les voix premium, les révisions par l'IA et la génération des vidéos.
 - **L'interface est en anglais.** Notre [tutoriel pas à pas](/articles/tutoriel-pictory-texte-en-video/) traduit chaque étape.
 - **Pas d'application mobile** : tout se fait dans le navigateur.
 

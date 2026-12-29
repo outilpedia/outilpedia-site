@@ -5,7 +5,7 @@ seoTitle: "InVideo AI ou Pictory : lequel choisir en 2027 ?"
 description: "InVideo AI ou Pictory ? Fonctionnement, points forts, défauts et prix réels des deux outils pour choisir le bon selon votre façon de travailler."
 category: video-et-ia
 date: 2026-11-19
-updated: 2026-12-17
+updated: 2026-12-29
 draft: false
 methode: documente
 ---
@@ -21,24 +21,24 @@ On utilise Pictory au quotidien pour nos vidéos. InVideo AI, on l'a étudié en
 
 ## La différence en une phrase
 
-- **Pictory part d'un script** : en général le vôtre (son agent IA peut aussi en écrire un), que l'outil met en images, scène par scène.
+- **Pictory part de votre script ou d'une consigne** : vous collez un texte, ou vous décrivez la vidéo à son agent IA, qui prépare le script et les scènes. Vous ajustez ensuite scène par scène.
 - **InVideo AI part d'une simple consigne** : vous décrivez la vidéo voulue, l'outil écrit le script, choisit les images, ajoute la voix et monte le tout.
 
-Autrement dit : Pictory vous laisse le contrôle, InVideo AI vous fait gagner du temps.
+Autrement dit : les deux savent partir d'une idée. Pictory se distingue par le contrôle scène par scène, InVideo AI par la rapidité.
 
 ## Tableau comparatif
 
 | Critère | Pictory | InVideo AI |
 |---|---|---|
-| Point de départ | Votre script (ou un article, une URL) | Une consigne de quelques lignes |
-| Écriture du script | Par vous | Par l'IA (modifiable) |
+| Point de départ | Votre script, un article, une URL, une présentation, ou une consigne donnée à l'agent IA | Une consigne de quelques lignes |
+| Écriture du script | Par vous, ou par l'agent IA (modifiable) | Par l'IA (modifiable) |
 | Contrôle scène par scène | Excellent | Plus limité, modifications par commandes écrites |
 | Banque d'images | Très fournie | Fournie (médias iStock selon l'offre) |
-| Voix off | Voix intégrées, voix ElevenLabs à crédit, ou import de votre fichier audio | Voix IA intégrées et clonage de voix selon l'offre |
+| Voix off | Voix intégrées, voix ElevenLabs (comprises dans les crédits IA), ou import de votre fichier audio | Voix IA intégrées et clonage de voix selon l'offre |
 | Sous-titres automatiques | Oui | Oui |
 | Essai ou offre gratuite | Essai gratuit | Offre gratuite limitée, avec filigrane |
 | Prix de départ | Environ 25 $/mois en annuel (29 $ au mois) | 10 $/mois en annuel (offre Starter, 20 $ au mois) |
-| Idéal pour | Chaînes qui écrivent leurs propres scripts | Production rapide, débutants pressés |
+| Idéal pour | Chaînes qui veulent garder la main sur chaque scène, avec ou sans script prêt | Production rapide, débutants pressés |
 
 ### Les prix d'InVideo AI en détail
 
@@ -54,20 +54,22 @@ Les prix sont par utilisateur. Les tarifs annuels de Plus et Max sont des prix e
 
 ## Pictory : le contrôle, scène par scène
 
-Avec Pictory, on colle le script et l'outil le découpe en **scènes, une par phrase**. Pour chacune, il propose des images ou vidéos libres de droits, qu'on peut remplacer en un clic. On importe ensuite la voix off (par exemple générée avec <a href="/go/elevenlabs/invideo-ou-pictory-texte" rel="sponsored nofollow" target="_blank">ElevenLabs</a>) et Pictory synchronise tout. Sous-titres, musique et logo s'ajoutent en quelques clics.
+Il y a deux façons de commencer. Avec **l'agent IA de Pictory 3**, vous décrivez la vidéo (sujet, public, durée) : il prépare le script et les scènes, et vous validez avant la génération. Avec **votre propre texte** (notre méthode), on colle le script et l'outil le découpe en **scènes, une par phrase**. Pour chacune, il propose des images ou vidéos libres de droits, qu'on peut remplacer en un clic. On importe ensuite la voix off (par exemple générée avec <a href="/go/elevenlabs/invideo-ou-pictory-texte" rel="sponsored nofollow" target="_blank">ElevenLabs</a>) et Pictory synchronise tout. Sous-titres, musique et logo s'ajoutent en quelques clics.
 
-**Notre avis après usage :** Pictory, c'est vraiment bien. La banque d'images est très fournie et on peut ajouter des petits effets visuels pour dynamiser la vidéo. L'outil propose aussi des voix ElevenLabs et des images générées par IA, mais **à crédit** : pratique pour dépanner, moins pour une production régulière.
+**Notre avis après usage :** Pictory, c'est vraiment bien. La banque d'images est très fournie et on peut ajouter des petits effets visuels pour dynamiser la vidéo. L'outil propose aussi des voix ElevenLabs et des images générées par IA.
+
+**Comment marchent les crédits :** chaque offre donne un solde de crédits IA **partagé** (2 000 par mois avec Starter, ou 24 000 d'un coup en annuel). La génération des vidéos, les révisions par l'IA, les voix premium et les images générées puisent toutes dans ce même solde. Les minutes affichées par Pictory (jusqu'à 30 par mois avec Starter) sont donc des maximums. Le calcul détaillé est dans notre page sur les [prix de Pictory](/articles/prix-pictory/).
 
 **Points forts**
 
 - Vous gardez la main sur chaque scène et chaque visuel.
-- Idéal si vous écrivez vos scripts vous-même (ce qu'on recommande pour une chaîne originale).
+- Deux points de départ au choix : votre script (ce qu'on recommande pour une chaîne originale) ou une simple consigne à l'agent IA.
 - Astuce : mettez un mot-clé en majuscules dans chaque phrase, l'outil choisit de meilleurs visuels.
 
 **Points faibles**
 
-- Il faut un script prêt avant de commencer.
-- Les crédits (voix premium, images IA) s'ajoutent au prix de l'abonnement si vous en abusez.
+- Un script écrit par l'agent IA reste à relire et à personnaliser, comme avec InVideo AI.
+- Les crédits IA sont partagés entre toutes les fonctions : beaucoup d'images générées ou de voix premium, c'est moins de minutes de vidéo.
 - Prix en hausse depuis novembre 2026 : l'offre Starter est passée à 29 $ au mois.
 
 <div class="note promo">
@@ -98,13 +100,13 @@ Avec InVideo AI, on écrit par exemple : « Une vidéo de 5 minutes sur les 5 fa
 
 **Prenez Pictory si :**
 
-- vous écrivez (ou voulez écrire) vos propres scripts ;
+- vous écrivez vos scripts, ou vous voulez en faire préparer un par l'agent IA puis le retravailler ;
 - vous voulez une chaîne avec un style reconnaissable et un contrôle total sur les images ;
 - vous utilisez déjà une voix ElevenLabs.
 
 **Prenez InVideo AI si :**
 
-- vous voulez produire vite, sans écrire de script ;
+- vous voulez produire vite, et corriger par commandes écrites plutôt que scène par scène ;
 - vous débutez et voulez un premier résultat en quelques minutes ;
 - vous êtes prêt à retoucher le texte généré pour le rendre unique.
 
