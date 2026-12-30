@@ -11,6 +11,11 @@ methode: documente
 
 o2switch est l'hébergeur français le plus recommandé sur les forums. Cloudways revient dès qu'on parle de vitesse et de sites qui grossissent. Les deux sont bons, mais **ils ne vendent pas la même chose** : o2switch loue une place sur un gros serveur partagé, avec tout inclus. Cloudways vous donne votre propre serveur cloud, géré à votre place. Voici lequel prendre selon votre projet.
 
+<figure class="video">
+<div class="video-frame" data-yt="GkFbl_GhgMU"><a class="video-play" href="https://www.youtube.com/watch?v=GkFbl_GhgMU" title="Lire la vidéo" aria-label="Lire la vidéo : Cloudways ou o2switch : quel hébergement WordPress choisir en 2027 ?"><img src="https://i.ytimg.com/vi/GkFbl_GhgMU/hqdefault.jpg" alt="Cloudways ou o2switch : quel hébergement WordPress choisir en 2027 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Cloudways ou o2switch : quel hébergement WordPress choisir en 2027 ?</figcaption>
+</figure>
+
 ## La réponse en bref
 
 | | o2switch (offre Cloud) | Cloudways (DigitalOcean) |

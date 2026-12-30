@@ -81,8 +81,8 @@ Cloudways ne possède pas ses serveurs : il loue de la puissance chez de grands 
 <p><a class="btn" href="/go/cloudways/hebergement-wordpress-mutualise-ou-cloud-texte" rel="sponsored nofollow" target="_blank">Tester Cloudways gratuitement (5 jours) →</a></p>
 
 <figure class="video">
-<div class="video-frame" data-yt="GgcBs5GLMps"><a class="video-play" href="https://www.youtube.com/watch?v=GgcBs5GLMps" title="Lire la vidéo" aria-label="Lire la vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?"><img src="https://i.ytimg.com/vi/GgcBs5GLMps/hqdefault.jpg" alt="Wix ou WordPress : lequel choisir pour créer son site en 2026 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
-<figcaption>En vidéo : Wix ou WordPress : lequel choisir pour créer son site en 2026 ?</figcaption>
+<div class="video-frame" data-yt="GkFbl_GhgMU"><a class="video-play" href="https://www.youtube.com/watch?v=GkFbl_GhgMU" title="Lire la vidéo" aria-label="Lire la vidéo : Cloudways ou o2switch : quel hébergement WordPress choisir en 2027 ?"><img src="https://i.ytimg.com/vi/GkFbl_GhgMU/hqdefault.jpg" alt="Cloudways ou o2switch : quel hébergement WordPress choisir en 2027 ?" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Cloudways ou o2switch : quel hébergement WordPress choisir en 2027 ?</figcaption>
 </figure>
 
 Un exemple concret, prix compris : notre comparatif [Cloudways ou o2switch](/articles/cloudways-ou-o2switch/) met face à face le mutualisé français le plus connu et un serveur cloud géré.
