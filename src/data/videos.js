@@ -1,6 +1,7 @@
 // Vidéos de la chaîne YouTube Outilpedia, de la plus récente à la plus ancienne.
 // Pour en ajouter une : copier une ligne, mettre l'identifiant YouTube, le titre et l'article associé.
 export const VIDEOS = [
+  { id: 'VTzEcrcuSDw', title: "Lancer une chaîne YouTube sans visage en 2027 : le plan en 30 jours", article: '/articles/creer-chaine-youtube-faceless-ia/' },
   { id: 'GkFbl_GhgMU', title: "Cloudways ou o2switch : quel hébergement WordPress choisir en 2027 ?", article: '/articles/cloudways-ou-o2switch/' },
   { id: 'YGxd7D594qg', title: "InVideo AI ou Pictory : quelle IA pour créer vos vidéos en 2027 ?", article: '/articles/invideo-ou-pictory/' },
   { id: 'uMlQJ4RY5Ss', title: "Vendre un PDF ou un ebook en ligne : Systeme.io, Gumroad ou Payhip ?", article: '/articles/vendre-ebook-pdf-en-ligne/' },

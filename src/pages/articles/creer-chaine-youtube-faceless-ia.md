@@ -5,7 +5,7 @@ seoTitle: "Chaîne YouTube sans montrer son visage : 4 outils IA"
 description: "La méthode complète pour une chaîne YouTube faceless : sujets, voix off IA, montage automatique, miniatures. Outils, prix réels et budget."
 category: video-et-ia
 date: 2026-11-19
-updated: 2026-12-22
+updated: 2027-01-01
 draft: false
 ---
 
@@ -40,6 +40,11 @@ Chez Outilpedia, on produit nos vidéos de cette façon. Voici la méthode compl
 <p>🎁 <strong>Guide gratuit :</strong> les 7 erreurs qui bloquent la monétisation d'une chaîne sans visage en 2027, avec une check-list de démarrage. PDF de 6 pages, envoyé par e-mail.</p>
 <p><a class="btn" href="https://outilpedia.gumroad.com/l/guide-gratuit-youtube-2027" target="_blank" rel="noopener">Recevoir le guide gratuit →</a></p>
 </div>
+
+<figure class="video">
+<div class="video-frame" data-yt="VTzEcrcuSDw"><a class="video-play" href="https://www.youtube.com/watch?v=VTzEcrcuSDw" title="Lire la vidéo" aria-label="Lire la vidéo : Lancer une chaîne YouTube sans visage en 2027 : le plan en 30 jours"><img src="https://i.ytimg.com/vi/VTzEcrcuSDw/hqdefault.jpg" alt="Lancer une chaîne YouTube sans visage en 2027 : le plan en 30 jours" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Lancer une chaîne YouTube sans visage en 2027 : le plan en 30 jours</figcaption>
+</figure>
 
 ## Étape 1 : trouver des sujets que les gens cherchent, avec vidIQ
 

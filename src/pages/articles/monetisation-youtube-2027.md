@@ -5,7 +5,7 @@ seoTitle: "Monétisation YouTube 2027 : 8 000 h ou 20 M de vues Shorts"
 description: "Dès le 1er février 2027, YouTube double ses seuils de monétisation. Les nouvelles conditions, qui est concerné et comment s'adapter pour rester monétisé."
 category: video-et-ia
 date: 2026-12-04
-updated: 2026-12-21
+updated: 2027-01-01
 draft: false
 ---
 
@@ -80,6 +80,11 @@ Les nouveaux seuils arrivent quelques mois après une autre mise au point : en j
 **L'IA reste autorisée.** YouTube juge l'effort et l'originalité, pas l'outil. Une chaîne qui utilise l'IA pour écrire plus vite, générer une voix off ou illustrer ses vidéos peut tout à fait être monétisée, à condition d'apporter un vrai regard et de ne pas publier des vidéos interchangeables. Pensez aussi à déclarer les contenus IA réalistes au moment de la mise en ligne (section « Attributs », rubrique « Utilisation de l'IA »).
 
 ## Ce qu'on vous conseille de faire maintenant
+
+<figure class="video">
+<div class="video-frame" data-yt="VTzEcrcuSDw"><a class="video-play" href="https://www.youtube.com/watch?v=VTzEcrcuSDw" title="Lire la vidéo" aria-label="Lire la vidéo : Lancer une chaîne YouTube sans visage en 2027 : le plan en 30 jours"><img src="https://i.ytimg.com/vi/VTzEcrcuSDw/hqdefault.jpg" alt="Lancer une chaîne YouTube sans visage en 2027 : le plan en 30 jours" loading="lazy" decoding="async" width="480" height="360"><span class="video-btn" aria-hidden="true"></span></a></div>
+<figcaption>En vidéo : Lancer une chaîne YouTube sans visage en 2027 : le plan en 30 jours</figcaption>
+</figure>
 
 1. **Misez sur les vidéos longues et bien retenues.** Plus vos vidéos sont longues et regardées jusqu'au bout, plus vite vous atteignez les 8 000 heures. Une vidéo de 10 à 12 minutes regardée à moitié vaut mieux qu'une vidéo de 20 minutes abandonnée au bout de 2 minutes.
 2. **Choisissez des sujets que les gens cherchent déjà.** C'est encore plus important avec des seuils plus élevés : chaque vidéo doit avoir une vraie demande. Un outil comme <a href="/go/vidiq/monetisation-youtube-2027-texte" rel="sponsored nofollow" target="_blank">vidIQ</a> repère les vidéos qui font beaucoup plus de vues que la moyenne de leur chaîne (voir notre <a href="/articles/avis-vidiq/">avis sur vidIQ</a>).
