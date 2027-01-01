@@ -5,7 +5,7 @@ seoTitle: "Accélérer un site WordPress : 10 actions sans coder (2027)"
 description: "Site WordPress lent ? 10 actions classées par effet, avec nos mesures : 2 200 Ko réduits à 77 Ko par image, et un affichage passé de 6 à 1,6 seconde."
 category: creer-son-site
 date: 2026-12-05
-updated: 2026-12-18
+updated: 2027-01-01
 draft: false
 ---
 
@@ -94,8 +94,7 @@ PHP est le langage qui fait tourner WordPress sur le serveur. Les versions réce
 
 | Votre version | Que faire |
 |---|---|
-| 7.4 à 8.1 | Plus aucun correctif de sécurité : changez dès que possible |
-| 8.2 | Correctifs de sécurité jusqu'au **31 décembre 2026** : changez maintenant |
+| 8.2 ou plus ancienne | Plus aucun correctif de sécurité (la 8.2 s'est arrêtée le **31 décembre 2026**) : changez dès que possible |
 | 8.3 | Correctifs de sécurité jusqu'à fin 2027 : correct |
 | 8.4 ou 8.5 | À jour : 8.4 est le choix le plus sûr pour vos extensions |
 

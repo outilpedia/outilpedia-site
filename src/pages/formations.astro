@@ -1,6 +1,5 @@
 ---
 import Prix from '../components/Prix.astro';
-import { PROMO } from '../data/promo.js';
 import Base from '../layouts/Base.astro';
 
 const guides = [
@@ -38,7 +37,7 @@ const guides = [
         <span class="fm-badge">Pack complet</span>
         <h2>Les 5 guides Outilpedia réunis</h2>
         <p>Chaîne YouTube sans visage, Shorts avec l'IA, formation en ligne, WordPress et référencement Google : plus de 160 pages de méthodes, de prompts et de plans d'action.</p>
-        <p class="fm-price"><span class="fm-amount"><span class="promo-only">83,30 € <s>119 €</s></span><span class="promo-off">119 €</span></span> <small class="fm-value">(5 guides, 185 € achetés séparément)</small> <span>Voir le pack →</span></p>
+        <p class="fm-price"><span class="fm-amount"><Prix p="119 €" /></span> <small class="fm-value">(5 guides, 185 € achetés séparément)</small> <span>Voir le pack →</span></p>
       </div>
     </a>
 
@@ -67,6 +66,7 @@ const guides = [
   .fm-price { margin-top: auto !important; font-size: 24px !important; font-weight: 800; color: var(--coral) !important; display: flex; justify-content: space-between; align-items: baseline; }
   .fm-price span { font-size: 15px; color: var(--ink); }
   .fm-pack { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; text-decoration: none; color: var(--ink); margin: 0 0 40px; border: 3px solid var(--sun); }
+  .fm-pack .fm-value { font-size: 14px; font-weight: 600; color: var(--ink-soft); margin: 0 12px; flex: 1; }
   .fm-pack img { width: 100%; height: auto; display: block; }
   .fm-pack > div { padding: 22px 26px 22px 0; }
   .fm-pack h2 { font-size: 26px; margin: 12px 0 8px; }

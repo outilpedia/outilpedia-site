@@ -5,7 +5,7 @@ seoTitle: "Hostinger ou Wix en 2027 : vrais prix et lequel choisir"
 description: "Hostinger ou Wix ? Prix au renouvellement, facilité, référencement, liberté : notre comparatif honnête pour choisir selon votre projet en 2027."
 category: creer-son-site
 date: 2026-12-01
-updated: 2026-12-13
+updated: 2027-01-01
 draft: false
 methode: documente
 ---
@@ -27,15 +27,15 @@ methode: documente
 | Critère | Hostinger | Wix |
 |---|---|---|
 | Ce que c'est | Hébergeur + créateur de site IA | Créateur de site tout-en-un |
-| Prix d'entrée | À partir d'environ 3 € par mois, payé d'avance sur une longue durée | 16,80 € par mois en abonnement annuel (offre Light) |
+| Prix d'entrée | À partir de 1,99 € HT par mois (offre Premium), payé d'avance pour 4 ans | 16,80 € par mois en abonnement annuel (offre Light) |
 | Facilité de prise en main | Facile avec le créateur IA, moyenne avec WordPress | Très facile |
 | Liberté et personnalisation | Grande avec WordPress | Limitée à ce que Wix propose |
 | Possibilité de déménager | Oui avec WordPress | Non |
 | Plan gratuit | Non | Oui, avec publicités Wix et sous-domaine Wix |
-| Prix au renouvellement | Nettement plus élevé que le prix promotionnel | Stable, sans grosse surprise |
+| Prix au renouvellement | 9,99 € HT par mois pour Premium, soit 5 fois le prix promotionnel | Stable, sans grosse surprise |
 | Référencement Google | Excellent avec WordPress | Bon |
 
-*Tarifs publics constatés début décembre 2026 : vérifiez toujours le prix exact sur le site avant de payer. Les prix d'appel changent souvent selon les promotions (Black Friday, soldes) : regardez surtout le prix au renouvellement.*
+*Tarifs Hostinger relevés le 1er janvier 2027, tarifs Wix début décembre 2026 : vérifiez toujours le prix exact sur le site avant de payer. Les prix d'appel changent souvent selon les promotions (Black Friday, soldes) : regardez surtout le prix au renouvellement.*
 
 ## Hostinger : le choix du petit prix
 
@@ -43,7 +43,7 @@ methode: documente
 
 **Ses points forts :**
 
-- **un prix d'entrée très bas** : environ 3 € par mois pour l'offre Premium et un peu plus de 3 € pour l'offre Business, avec un engagement long ;
+- **un prix d'entrée très bas** : 1,99 € HT par mois pour l'offre Premium et 2,99 € HT pour l'offre Unlimited, à condition de payer 4 ans d'avance (95,52 € ou 143,52 € HT) ;
 - le choix entre **le créateur de site IA** (vous décrivez votre projet et l'outil génère un site) et **WordPress**, installé en quelques clics ;
 - un **nom de domaine offert** la première année sur les offres annuelles et plus longues ;
 - des serveurs en Europe et un support en français ;
@@ -51,7 +51,7 @@ methode: documente
 
 **Ses points faibles :**
 
-- le prix affiché est un **prix promotionnel payé d'avance** : au premier renouvellement, la facture est beaucoup plus élevée, et le paiement au mois coûte bien plus cher ;
+- le prix affiché est un **prix promotionnel payé d'avance** : au premier renouvellement, la facture est beaucoup plus élevée (9,99 € HT par mois pour Premium, 16,99 € pour Unlimited), et le paiement au mois coûte bien plus cher ;
 - avec WordPress, les mises à jour et la sécurité restent à surveiller ;
 - les performances d'un hébergement mutualisé baissent quand le site reçoit beaucoup de visiteurs.
 
@@ -80,7 +80,7 @@ methode: documente
 C'est là que la comparaison devient intéressante. Pour un petit site vitrine :
 
 - **Wix Light** coûte environ 16,80 € par mois, soit un peu plus de **200 € par an**, et ce prix ne bouge pas beaucoup d'une année à l'autre.
-- **Hostinger Premium** coûte quelques euros par mois la première période, ce qui représente **bien moins cher au départ**, mais le renouvellement peut multiplier la facture. Vérifiez toujours le **prix de renouvellement** avant de payer.
+- **Hostinger Premium** coûte 95,52 € HT pour les 4 premières années, **bien moins cher au départ**, mais le renouvellement passe à 9,99 € HT par mois, près de 120 € HT par an. Vérifiez toujours le **prix de renouvellement** avant de payer.
 
 Comparez donc le **coût total sur la durée** et pas seulement le premier prix. En échange d'un tarif de départ plus bas, vous gérez un peu plus de choses vous-même si vous choisissez WordPress.
 

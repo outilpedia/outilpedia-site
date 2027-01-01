@@ -5,6 +5,7 @@ seoTitle: "Wix, Hostinger ou Systeme.io : quel créateur de site ?"
 description: "Comparatif des créateurs de sites pour débutants : Wix, Hostinger et Systeme.io. Facilité, prix réels, limites et pour quel projet choisir chacun."
 category: creer-son-site
 date: 2026-11-21
+updated: 2027-01-01
 draft: false
 methode: documente
 ---
@@ -29,13 +30,13 @@ On a déjà créé plusieurs sites avec Wix et on utilise Systeme.io. Hostinger,
 | Facilité | Très facile, glisser-déposer libre | Très facile, assistant IA | Moyenne, demande une prise en main |
 | Design | Le plus libre et le plus soigné | Correct, modèles modernes | Basique |
 | Offre gratuite | Oui (avec publicité Wix et adresse en wixsite.com) | Non (garantie 30 jours) | Oui (2 000 contacts, 3 tunnels, 1 formation) |
-| Prix de départ | Environ 17 €/mois (Light, en annuel) | Environ 3 €/mois (engagement 48 mois) | Gratuit, puis 17 €/mois |
-| Vendre en ligne | À partir de l'offre Core/Essentiel (environ 30 €/mois) | Offre Business | Oui, dès l'offre gratuite, 0 % de commission |
+| Prix de départ | Environ 17 €/mois (Light, en annuel) | 1,99 € HT/mois (engagement 48 mois), puis 9,99 € HT | Gratuit, puis 17 €/mois |
+| Vendre en ligne | À partir de l'offre Core/Essentiel (environ 30 €/mois) | Offre Unlimited (2,99 € HT/mois sur 48 mois) | Oui, dès l'offre gratuite, 0 % de commission |
 | Nom de domaine | Offert 1 an avec un forfait annuel | Offert selon l'offre | À acheter ou connecter |
 | Emailing intégré | Basique | Non | Complet (séquences, automatisations) |
 | Idéal pour | Image de marque, site vitrine | Petit budget, blog | Business en ligne, produits numériques |
 
-*Prix vérifiés le 21 novembre 2026. Attention : les prix d'appel des hébergeurs supposent souvent un engagement long et augmentent au renouvellement.*
+*Prix Hostinger vérifiés le 1er janvier 2027, les autres le 21 novembre 2026. Attention : les prix d'appel des hébergeurs supposent souvent un engagement long et augmentent au renouvellement.*
 
 ## Wix : le plus simple pour un beau site vitrine
 
@@ -64,7 +65,7 @@ Hostinger est d'abord un hébergeur, mais son **créateur de sites** est inclus 
 
 **Points forts :**
 
-- le prix le plus bas du marché (environ 3 €/mois) ;
+- le prix le plus bas du marché (1,99 € HT/mois) ;
 - hébergement, domaine et adresses email professionnelles réunis ;
 - garantie satisfait ou remboursé de 30 jours ;
 - serveurs rapides, y compris en France.

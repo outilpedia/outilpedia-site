@@ -5,7 +5,7 @@ seoTitle: "Wix ou WordPress : lequel choisir en 2027 ?"
 description: "Wix ou WordPress ? Facilité, prix réels, liberté, référencement, vente en ligne : le comparatif honnête pour choisir selon votre projet et votre niveau."
 category: creer-son-site
 date: 2026-11-24
-updated: 2026-12-11
+updated: 2027-01-01
 draft: false
 methode: documente
 ---
@@ -27,7 +27,7 @@ C'est la question que tout le monde se pose avant de créer son site : **Wix ou 
 | Critère | Wix | WordPress |
 |---|---|---|
 | Facilité de prise en main | Très facile | Moyenne |
-| Prix | Environ 17 à 41 € par mois (abonnement annuel) | Logiciel gratuit + hébergement (de 3 € à 14 $ par mois environ) |
+| Prix | Environ 17 à 41 € par mois (abonnement annuel) | Logiciel gratuit + hébergement (de 2 € à 14 $ par mois environ) |
 | Liberté et personnalisation | Limitée à ce que Wix propose | Quasi illimitée (des milliers de thèmes et d'extensions) |
 | Propriété du site | Vous louez le site chez Wix | Vous possédez tout, vous pouvez déménager |
 | Changer d'hébergeur | Impossible | Possible à tout moment |
@@ -81,7 +81,7 @@ C'est la question que tout le monde se pose avant de créer son site : **Wix ou 
 
 Un WordPress lent fait fuir les visiteurs. Deux options :
 
-- **un hébergement mutualisé** (environ 3 € par mois en promotion) : suffisant pour démarrer, mais attention au prix au renouvellement ;
+- **un hébergement mutualisé** (environ 2 à 3 € par mois en promotion) : suffisant pour démarrer, mais attention au prix au renouvellement ;
 - **un serveur cloud géré** comme **Cloudways** (à partir de 14 $ par mois, sans engagement) : beaucoup plus rapide, et la technique (sécurité, sauvegardes, cache) est gérée pour vous. Un essai de 5 jours sans carte bancaire permet de tester.
 
 <p><a class="btn" href="/go/cloudways/wix-ou-wordpress-texte" rel="sponsored nofollow" target="_blank">Créer un site WordPress sur Cloudways (essai gratuit) →</a></p>

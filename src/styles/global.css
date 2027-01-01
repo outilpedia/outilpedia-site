@@ -319,3 +319,8 @@ html.promo-ended .promo-only { display: none !important; }
 .methode a{font-weight:700;text-decoration:none;color:inherit}
 .methode-teste{background:#e7f6ec;color:#1d6b3a}
 .methode-doc{background:#eef1f8;color:#2f3f6b}
+
+/* Petits écrans : couper proprement les mots très longs des intertitres au lieu de dépasser du cadre. */
+@media (max-width: 480px) {
+  .prose h1, .prose h2, .prose h3 { overflow-wrap: break-word; hyphens: auto; hyphenate-limit-chars: 12 5 4; }
+}

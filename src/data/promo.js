@@ -2,7 +2,7 @@
 // Après END, la page masque l'offre toute seule (classe promo-ended sur <html>).
 // À la fin de l'offre : mettre ACTIVE à false, ou retirer ce mécanisme.
 export const PROMO = {
-  ACTIVE: true,
+  ACTIVE: false,
   END: '2026-12-31T22:59:00Z', // 31/12 à 23 h 59 (heure de Paris)
   PCT: 30,
   LABEL: 'Offre de Noël',

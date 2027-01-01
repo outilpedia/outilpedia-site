@@ -5,7 +5,7 @@ seoTitle: "Hébergement mutualisé ou cloud pour WordPress : que choisir ?"
 description: "Hébergement mutualisé (Hostinger) ou cloud géré (Cloudways) pour un site WordPress : différences, prix réels, avantages et pour qui."
 category: creer-son-site
 date: 2026-11-22
-updated: 2026-12-14
+updated: 2027-01-01
 draft: false
 methode: documente
 ---
@@ -45,7 +45,7 @@ Vous voulez lancer un site **WordPress** (blog, site d'affiliation, boutique Woo
 
 ## Le mutualisé : parfait pour démarrer
 
-Chez Hostinger, par exemple, les packs sont payés d'avance, et le tarif mensuel correspond au prix total du pack divisé par le nombre de mois inclus. Les offres d'entrée affichent environ 3 à 4 € par mois.
+Chez Hostinger, par exemple, les packs sont payés d'avance, et le tarif mensuel correspond au prix total du pack divisé par le nombre de mois inclus. Les offres d'entrée affichent 1,99 à 2,99 € HT par mois sur 4 ans, puis 9,99 à 16,99 € HT au renouvellement (relevé le 1er janvier 2027).
 
 **Ses points forts :**
 
